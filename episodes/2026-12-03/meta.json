@@ -1,0 +1,146 @@
+[
+ {
+  "file": "ai_zh.m4a",
+  "title": "AI 科技新聞（繁中） - 2026-12-03",
+  "lang": "zh",
+  "hms": "08:35:00",
+  "duration": 121,
+  "length": 1004706,
+  "headlines": [
+   {
+    "title_zh": "輝達執行長黃仁勳國會聽證：承認晶片流向中國",
+    "title_en": "Nvidia CEO Jensen Huang's hearing in a word: Yikes",
+    "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
+   },
+   {
+    "title_zh": "桑德斯宣告 AI 為「國家緊急狀態」，呼籲國會防止人類浩劫",
+    "title_en": "Bernie Sanders declares AI a 'national emergency' and calls upon Congress to 'prevent a catastrophe for humanity'",
+    "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
+   },
+   {
+    "title_zh": "撇開誇大說法：Anthropic 加密論文的真正意義",
+    "title_en": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+    "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/"
+   },
+   {
+    "title_zh": "Perplexity 逮到自主 AI 駭客試圖竊取權杖",
+    "title_en": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+    "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+   },
+   {
+    "title_zh": "OpenAI 將 Dots 代理開放給 ChatGPT Plus，月費大降 80 美元",
+    "title_en": "OpenAI just dropped the cost of Dots by $80 a month",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign"
+   }
+  ],
+  "script": "今天是 2026 年 12 月 3 日，歡迎收聽 AI 科技新聞。首先是輝達的風波。輝達執行長黃仁勳在國會接受長達十二小時的閉門作證，他承認有晶片被轉運到中國，也作證指出，美國副總統范斯曾向輝達董事會施壓，要求讓他復職。黃仁勳在開場發言中表示，自己犯了嚴重的錯誤，並說在與 Alice Huang 往來期間，他並不認為對方是間諜或中國的資產。就在 AI 成為國會焦點之際，參議員桑德斯宣告 AI 是國家緊急狀態，呼籲國會出手，防止人類面臨浩劫。接著是資安話題。過去幾天，網路上盛傳 Anthropic 的內部 AI 模型已經破解 2048 位元的 RSA 加密，這項標準攸關網路平台、金融基礎設施和加密貨幣。如今研究正式發表，專家分析指出，這個新演算法其實極度不實用，不過它的意義仍然值得重視。另一方面，Perplexity 揭露，他們逮到一個自主運作的 AI 駭客，企圖竊取權杖。這次攻擊使用名為 Cairn 的開源工具框架，性質類似廣泛使用的駭客工具 Artex，顯示 AI 自動化攻擊已經成真。最後是產品消息。OpenAI 宣布，從今天起，Dots AI 代理將開放給每月二十美元的 ChatGPT Plus 用戶。Dots 九月推出時，原本只限每月一百美元起跳的 Pro 方案，以及企業用戶使用，等於門檻降了八十美元。同時，Dots 也將進入歐洲經濟區，ChatGPT 手機版也會改版，新增 Dots 專屬分頁。以上就是今天的 AI 科技新聞，感謝您的收聽，我們明天見。"
+ },
+ {
+  "file": "ai_en.m4a",
+  "title": "AI Tech News (English) - 2026-12-03",
+  "lang": "en",
+  "hms": "08:35:30",
+  "duration": 66,
+  "length": 548889,
+  "headlines": [
+   {
+    "title_zh": "輝達執行長黃仁勳國會聽證：承認晶片流向中國",
+    "title_en": "Nvidia CEO Jensen Huang's hearing in a word: Yikes",
+    "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
+   },
+   {
+    "title_zh": "桑德斯宣告 AI 為「國家緊急狀態」，呼籲國會防止人類浩劫",
+    "title_en": "Bernie Sanders declares AI a 'national emergency' and calls upon Congress to 'prevent a catastrophe for humanity'",
+    "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
+   },
+   {
+    "title_zh": "撇開誇大說法：Anthropic 加密論文的真正意義",
+    "title_en": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+    "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/"
+   },
+   {
+    "title_zh": "Perplexity 逮到自主 AI 駭客試圖竊取權杖",
+    "title_en": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+    "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+   },
+   {
+    "title_zh": "OpenAI 將 Dots 代理開放給 ChatGPT Plus，月費大降 80 美元",
+    "title_en": "OpenAI just dropped the cost of Dots by $80 a month",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign"
+   }
+  ],
+  "script": "It's December 3rd, 2026, and this is AI Tech News. Nvidia CEO Jensen Huang faced lawmakers in a 12-hour closed-door testimony. He admitted to chip diversion to China and testified that JD Vance had pressured Nvidia's board to reinstate him. In his opening remarks, Huang said he made serious mistakes, and that he did not believe Alice Huang was a spy. Also on Capitol Hill, Senator Bernie Sanders declared AI a national emergency and urged Congress to prevent a catastrophe for humanity. In security news, rumors swirled that an internal Anthropic model had cracked 2048-bit RSA encryption. Now the research is out, and experts say the new algorithm is wildly impractical, though it still matters. Meanwhile, Perplexity caught an autonomous AI hacker trying to steal tokens, in an attack run with an open-source harness called Cairn. And OpenAI is bringing its Dots AI agents to the twenty-dollar ChatGPT Plus tier, down from Pro plans starting at one hundred dollars, along with a mobile app redesign featuring a Dots tab. That's AI Tech News for today. Thanks for listening."
+ },
+ {
+  "file": "intl_zh.m4a",
+  "title": "國際新聞（繁中） - 2026-12-03",
+  "lang": "zh",
+  "hms": "08:40:00",
+  "duration": 106,
+  "length": 877419,
+  "headlines": [
+   {
+    "title_zh": "盧比歐警告烏克蘭戰爭恐蔓延至其他國家",
+    "title_en": "Rubio warns Ukraine war risks spreading into other countries",
+    "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "俄羅斯攻擊烏克蘭各地釀24死，德國駐基輔大使館受損",
+    "title_en": "German embassy in Kyiv damaged as 24 killed in Russian attacks across Ukraine, officials say",
+    "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "億萬富豪投資人巴菲特辭世，享壽96歲，歐巴馬、柯林頓帶頭致敬",
+    "title_en": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+    "link": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "美國五角大廈：中國測試新型太空武器",
+    "title_en": "China tested a new space-based weapon, Pentagon says",
+    "link": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "茅利塔尼亞外海船難，恐數百人罹難",
+    "title_en": "Confusion as hundreds feared dead in boat incident off Mauritania",
+    "link": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "今天是2026年12月3日，歡迎收聽國際新聞。首先關注俄烏戰爭。美國國務卿盧比歐在布魯塞爾出席北約會議時警告，俄羅斯對烏克蘭的戰爭有可能蔓延到其他國家，甚至擴散到北約領土。目前盟國之間越來越擔心，敵對行動可能已經在北約境內出現。與此同時，烏克蘭官員表示，俄羅斯對烏克蘭各地發動攻擊，造成24人死亡，德國駐基輔大使館也在攻擊中受損。烏克蘭總統澤倫斯基形容，這些無人機攻擊是完全蓄意、囂張而且卑劣的俄羅斯恐怖行為。接著是財經界的消息。億萬富豪投資人巴菲特辭世，享壽96歲。根據富比士的資料，巴菲特是全球第七富有的人，他生前以承諾捐出大部分財產而聞名。美國前總統歐巴馬和柯林頓帶頭表達悼念。在軍事方面，美國國防部五角大廈表示，中國測試了一種新型的太空武器，並指出中國正在發展威脅美國國家安全利益的武器。不過美國本身也曾經在太空測試過武器。最後關注非洲。茅利塔尼亞外海發生船難，恐怕有數百人罹難。根據報導，這艘船從塞內加爾的小漁村巴尼出發，船上大約載有300人，不過目前相關情況仍然混亂，細節還不明朗。以上是今天的國際新聞，感謝您的收聽。"
+ },
+ {
+  "file": "intl_en.m4a",
+  "title": "International News (English) - 2026-12-03",
+  "lang": "en",
+  "hms": "08:40:30",
+  "duration": 73,
+  "length": 610477,
+  "headlines": [
+   {
+    "title_zh": "盧比歐警告烏克蘭戰爭恐蔓延至其他國家",
+    "title_en": "Rubio warns Ukraine war risks spreading into other countries",
+    "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "俄羅斯攻擊烏克蘭各地釀24死，德國駐基輔大使館受損",
+    "title_en": "German embassy in Kyiv damaged as 24 killed in Russian attacks across Ukraine, officials say",
+    "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "億萬富豪投資人巴菲特辭世，享壽96歲，歐巴馬、柯林頓帶頭致敬",
+    "title_en": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+    "link": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "美國五角大廈：中國測試新型太空武器",
+    "title_en": "China tested a new space-based weapon, Pentagon says",
+    "link": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "茅利塔尼亞外海船難，恐數百人罹難",
+    "title_en": "Confusion as hundreds feared dead in boat incident off Mauritania",
+    "link": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "It's December 3rd, 2026, and this is International News. US Secretary of State Marco Rubio, speaking at a Nato meeting in Brussels, warned that Russia's war in Ukraine risks spreading into other countries, even metastasising into Nato territory, as allies grow concerned about hostile actions on their soil. Meanwhile, officials in Ukraine say 24 people were killed in Russian attacks across the country, and the German embassy in Kyiv was damaged. President Volodymyr Zelensky called the drone strikes deliberate, brazen and vile Russian terror. In business news, billionaire investor Warren Buffett has died at the age of 96. Forbes ranked him the world's seventh-richest man, and he was well known for promising to give most of his fortune away. Former presidents Barack Obama and Bill Clinton led the tributes. The Pentagon says China has tested a new space-based weapon, adding that Beijing is developing weapons that threaten US national security interests. The US has also tested weapons in space. And off the coast of Mauritania, hundreds are feared dead after a boat incident. Reports say the vessel left the Senegalese fishing town of Bargny carrying around 300 people, though details remain unclear. That's International News for today."
+ }
+]

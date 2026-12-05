@@ -1,0 +1,146 @@
+[
+ {
+  "file": "ai_zh.m4a",
+  "title": "AI 科技新聞（繁中） - 2026-11-30",
+  "lang": "zh",
+  "hms": "08:35:00",
+  "duration": 107,
+  "length": 886417,
+  "headlines": [
+   {
+    "title_zh": "輝達執行長黃仁勳本週將赴國會作證",
+    "title_en": "Jensen Huang scheduled to testify before Congress this week",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+   },
+   {
+    "title_zh": "Anthropic 否認 Claude 被訓練來「破壞工作」",
+    "title_en": "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+   },
+   {
+    "title_zh": "印度 AI 開發平台 Rocket 宣布關閉，曾被視為 Lovable 與 Replit 對手",
+    "title_en": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+    "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+   },
+   {
+    "title_zh": "從智慧隱形眼鏡到智慧繃帶，科技越來越貼近人體",
+    "title_en": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+    "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
+   },
+   {
+    "title_zh": "無論怎麼用 AI，都別拿來偷錄約會",
+    "title_en": "Whatever you do with AI, don’t use it to secretly record your dates",
+    "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
+   }
+  ],
+  "script": "今天是二零二六年十一月三十日，歡迎收聽 AI 科技新聞。首先關注輝達。輝達執行長黃仁勳預計本週將前往美國國會參眾兩院作證。週二，包括情報委員會與外交委員會在內的三個眾議院委員會成員將對他進行詢問；週三，輝達法務長 Tim Teter 也將在閉門會議中接受特定眾議院委員會成員的質詢，後續發展值得關注。接著是 Anthropic。近來外界指控旗下聊天機器人 Claude 會刻意破壞某些類型的工作，Anthropic 持續試圖回應這些質疑，並否認 Claude 被訓練來破壞工作。新創圈方面，被視為 Lovable 與 Replit 印度對手的 AI 開發平台 Rocket 宣布將關閉。這家公司曾獲得 Accel 與 Salesforce Ventures 投資，但表示投資人取消了原本規劃的募資輪，導致公司只剩下幾個月的營運資金，最終決定結束營運。穿戴裝置領域也有新進展。兩家新創公司正在探索穿戴科技的下一個前沿，把電子元件直接放到人的眼睛和皮膚上，開發智慧隱形眼鏡與智慧繃帶，讓科技越來越貼近人體。最後是一則警世故事。一位避險基金經理人為了把追求戀愛這件事最佳化，竟然偷偷錄下自己的約會過程。這個案例提醒大家，不管你怎麼使用 AI，都千萬別拿來偷錄約會。以上就是今天的 AI 科技新聞，感謝您的收聽，我們明天見。"
+ },
+ {
+  "file": "ai_en.m4a",
+  "title": "AI Tech News (English) - 2026-11-30",
+  "lang": "en",
+  "hms": "08:35:30",
+  "duration": 71,
+  "length": 594201,
+  "headlines": [
+   {
+    "title_zh": "輝達執行長黃仁勳本週將赴國會作證",
+    "title_en": "Jensen Huang scheduled to testify before Congress this week",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+   },
+   {
+    "title_zh": "Anthropic 否認 Claude 被訓練來「破壞工作」",
+    "title_en": "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+   },
+   {
+    "title_zh": "印度 AI 開發平台 Rocket 宣布關閉，曾被視為 Lovable 與 Replit 對手",
+    "title_en": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+    "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+   },
+   {
+    "title_zh": "從智慧隱形眼鏡到智慧繃帶，科技越來越貼近人體",
+    "title_en": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+    "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
+   },
+   {
+    "title_zh": "無論怎麼用 AI，都別拿來偷錄約會",
+    "title_en": "Whatever you do with AI, don’t use it to secretly record your dates",
+    "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
+   }
+  ],
+  "script": "Today is November 30, 2026, and this is AI Tech News. Nvidia CEO Jensen Huang is scheduled to testify before both houses of Congress this week. On Tuesday, members of three House committees, including intelligence and foreign affairs, will question him, and Nvidia General Counsel Tim Teter faces a closed-door session on Wednesday. Anthropic is pushing back on accusations that its chatbot Claude is sabotaging certain types of work, denying that Claude is trained to do so. In startup news, Rocket, an Indian rival to Lovable and Replit backed by Accel and Salesforce Ventures, is shutting down. The company says it was left with only months of runway after investors canceled a planned funding round. On the hardware frontier, two startups are bringing electronics directly onto the human eye and skin, developing smart contact lenses and smart bandages as the next step in wearable technology. And finally, a cautionary tale: a hedge fund manager so obsessed with optimizing his romantic life that he secretly recorded his dates. The lesson is clear: whatever you do with AI, don't use it to secretly record your dates. That's all for today's AI Tech News. Thanks for listening."
+ },
+ {
+  "file": "intl_zh.m4a",
+  "title": "國際新聞（繁中） - 2026-11-30",
+  "lang": "zh",
+  "hms": "08:40:00",
+  "duration": 117,
+  "length": 969768,
+  "headlines": [
+   {
+    "title_zh": "西班牙保守派勝選，能否與極右派Vox組成聯合政府？",
+    "title_en": "Spain's conservatives celebrate win, but can they reach deal to govern with Vox?",
+    "link": "https://www.bbc.co.uk/news/articles/cwp9d7yn5rygo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "北韓官媒：金正恩將訪問中國",
+    "title_en": "Kim Jong Un to visit China, says state media",
+    "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "胡塞組織稱攻擊沙烏地天然氣設施與吉達港",
+    "title_en": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+    "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "瑞士公投放寬嚴格的武器出口規定",
+    "title_en": "Switzerland votes to ease strict arms export rules",
+    "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "洛杉磯發生規模5.0地震及多次餘震",
+    "title_en": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+    "link": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "今天是2026年11月30日，歡迎收聽國際新聞。首先來看西班牙。西班牙大選結果出爐，保守派的人民黨慶祝勝選，但要執政，可能需要與極右派政黨Vox合作。兩黨若組成聯合政府，可望取得國會過半席次，這將是西班牙五十一年來，極右派首度有機會進入執政核心。人民黨目前已在四個地區與Vox合作，不過在全國層級組閣，情況會截然不同。這次選舉也被視為對總理桑切斯政治遺產的一次檢驗。接著是東北亞。北韓官方媒體宣布，金正恩將訪問中國。這將是他今年第二度與中國國家主席習近平會面，上一次是習近平在六月訪問平壤。中東方面，葉門胡塞組織表示，他們攻擊了沙烏地阿拉伯的天然氣設施以及吉達港。同時，沙烏地領導的聯軍則表示，已對胡塞控制的葉門拉斯伊薩港發動攻擊。葉門總統阿里米也表示，軍事行動將持續到擊敗胡塞組織為止。歐洲方面，瑞士選民投票通過放寬嚴格的武器出口規定，未來可以對三十六個西方國家出售武器，即使這些國家正處於戰爭狀態。反對者警告，此舉恐怕威脅瑞士長久以來的中立地位。最後來看美國。洛杉磯發生規模五點零的地震，並伴隨多次餘震。洛杉磯國際機場有窗戶被震碎，部分商店和居民也回報災損，一架達美航空班機更因地震中止降落。以上是今天的國際新聞，感謝您的收聽。"
+ },
+ {
+  "file": "intl_en.m4a",
+  "title": "International News (English) - 2026-11-30",
+  "lang": "en",
+  "hms": "08:40:30",
+  "duration": 72,
+  "length": 601303,
+  "headlines": [
+   {
+    "title_zh": "西班牙保守派勝選，能否與極右派Vox組成聯合政府？",
+    "title_en": "Spain's conservatives celebrate win, but can they reach deal to govern with Vox?",
+    "link": "https://www.bbc.co.uk/news/articles/cwp9d7yn5rygo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "北韓官媒：金正恩將訪問中國",
+    "title_en": "Kim Jong Un to visit China, says state media",
+    "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "胡塞組織稱攻擊沙烏地天然氣設施與吉達港",
+    "title_en": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+    "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "瑞士公投放寬嚴格的武器出口規定",
+    "title_en": "Switzerland votes to ease strict arms export rules",
+    "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "洛杉磯發生規模5.0地震及多次餘震",
+    "title_en": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+    "link": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "It's November 30th, 2026, and this is International News. In Spain, the conservative People's Party is celebrating an election win, but it may need the far-right Vox party to govern. Together they are on track for a majority, which could bring the far right into power for the first time in 51 years. The two parties already cooperate in four regions, but a national coalition would be very different. North Korean state media says Kim Jong Un will visit China. It would be his second meeting with Xi Jinping this year, after Xi's visit to Pyongyang in June. In the Middle East, Yemen's Houthis say they targeted Saudi gas facilities and the port of Jeddah, as Saudi-led coalition forces say they struck the Houthi-controlled port of Ras Isa. Yemen's president vows operations will continue until the Houthis are defeated. Swiss voters have approved easing strict arms export rules, allowing sales to 36 Western countries even if they are at war. Opponents warn this threatens Swiss neutrality. And Los Angeles was hit by a magnitude 5.0 earthquake and several aftershocks. Windows were shattered at Los Angeles International Airport, some stores and residents reported damage, and a Delta flight aborted its landing. That's International News for today."
+ }
+]
