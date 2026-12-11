@@ -1,0 +1,146 @@
+[
+ {
+  "file": "ai_zh.m4a",
+  "title": "AI 科技新聞（繁中） - 2026-12-07",
+  "lang": "zh",
+  "hms": "08:35:00",
+  "duration": 117,
+  "length": 970692,
+  "headlines": [
+   {
+    "title_zh": "OpenAI 與 Anthropic 表示新發現的密碼學漏洞「並非立即威脅」",
+    "title_en": "OpenAI and Anthropic say newfound cryptography vulnerabilities 'aren't an immediate threat'",
+    "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+   },
+   {
+    "title_zh": "美國司法部長 Todd Blanche 認為 Nvidia 未犯任何罪行",
+    "title_en": "Attorney General Todd Blanche doesn't think Nvidia committed any crimes",
+    "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+   },
+   {
+    "title_zh": "YouTube 取消 AI 音樂的營利資格",
+    "title_en": "YouTube is demonetizing AI music",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+   },
+   {
+    "title_zh": "蘋果可能打造 AI 代理專屬的 App Store",
+    "title_en": "Apple could build an App Store for AI agents",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+   },
+   {
+    "title_zh": "Vibe coding 新創 Anything 估值破億美元一年後關閉 AI 應用程式建構服務",
+    "title_en": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+    "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+   }
+  ],
+  "script": "今天是 2026 年 12 月 7 日，歡迎收聽 AI 科技新聞。首先，OpenAI 與 Anthropic 針對近期一項密碼學研究發表聯合聲明。這項研究據報已引起美國聯邦安全機構的警覺，不過兩家公司表示，這些新發現的漏洞並不構成立即的威脅。接著來看 Nvidia。美國司法部長 Todd Blanche 在週日接連登上多個新聞節目為 Nvidia 辯護，表示他不認為這家公司犯下任何罪行。另一方面，綜藝節目週六夜現場也拿黃仁勳出席參議院聽證會的場面大開玩笑，被形容是兩黨聯手的猛烈炮轟。音樂產業方面，YouTube 宣布將取消旗下各平台上 AI 生成音樂的營利資格。在此之前，Tidal 和 Deezer 等串流平台也已經把大部分完全由 AI 生成的音樂排除在版稅分配之外。YouTube 同時推出新的肖像偵測工具，用來標記盜用歌手聲音的 AI 模仿者。科技巨頭動態，根據彭博社記者 Mark Gurman 的最新報導，蘋果正加速把 Siri 打造成完全具備代理能力的 AI 聊天機器人，並整合第三方服務。原本外界推測這些第三方擴充功能會在 App Store 有專屬區塊，但最新消息顯示，蘋果可能更進一步，打造一個專門給 AI 代理的應用程式商店。最後是新創圈的消息。主打 vibe coding 的新創公司 Anything，在估值達到一億美元僅僅一年後，宣布關閉旗下的 AI 應用程式建構服務，並建議現有客戶轉移到競爭對手 Replit。以上就是今天的 AI 科技新聞，感謝您的收聽，我們明天見。"
+ },
+ {
+  "file": "ai_en.m4a",
+  "title": "AI Tech News (English) - 2026-12-07",
+  "lang": "en",
+  "hms": "08:35:30",
+  "duration": 73,
+  "length": 607539,
+  "headlines": [
+   {
+    "title_zh": "OpenAI 與 Anthropic 表示新發現的密碼學漏洞「並非立即威脅」",
+    "title_en": "OpenAI and Anthropic say newfound cryptography vulnerabilities 'aren't an immediate threat'",
+    "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+   },
+   {
+    "title_zh": "美國司法部長 Todd Blanche 認為 Nvidia 未犯任何罪行",
+    "title_en": "Attorney General Todd Blanche doesn't think Nvidia committed any crimes",
+    "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+   },
+   {
+    "title_zh": "YouTube 取消 AI 音樂的營利資格",
+    "title_en": "YouTube is demonetizing AI music",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+   },
+   {
+    "title_zh": "蘋果可能打造 AI 代理專屬的 App Store",
+    "title_en": "Apple could build an App Store for AI agents",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+   },
+   {
+    "title_zh": "Vibe coding 新創 Anything 估值破億美元一年後關閉 AI 應用程式建構服務",
+    "title_en": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+    "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+   }
+  ],
+  "script": "It's December 7, 2026, and this is AI Tech News. First, OpenAI and Anthropic released a joint statement on recent cryptography research that reportedly set off alarms at federal security agencies. The two companies say the newfound vulnerabilities aren't an immediate threat. Next, U.S. Attorney General Todd Blanche appeared on multiple Sunday news shows to defend Nvidia, saying he doesn't think the company committed any crimes. Meanwhile, Saturday Night Live lampooned Jensen Huang's Senate hearing. In music, YouTube is demonetizing AI-generated music across its platforms, following similar steps by Tidal and Deezer. It's also launching a likeness detection tool to flag AI imitators that copy artists' voices. Over at Apple, Bloomberg's Mark Gurman reports the company may go beyond giving Siri's third-party extensions their own App Store section, potentially building a dedicated store for AI agents as it races to make Siri fully agentic. And finally, vibe-coding startup Anything is shutting down its AI app builder just a year after reaching a one hundred million dollar valuation. It's recommending customers migrate to rival Replit. That's all for today's AI Tech News. Thanks for listening."
+ },
+ {
+  "file": "intl_zh.m4a",
+  "title": "國際新聞（繁中） - 2026-12-07",
+  "lang": "zh",
+  "hms": "08:40:00",
+  "duration": 110,
+  "length": 911407,
+  "headlines": [
+   {
+    "title_zh": "艾森科特宣布組成政府，將取代內坦雅胡出任以色列總理",
+    "title_en": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
+    "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "美軍證實荷莫茲海峽附近F-16遭友軍誤擊墜毀",
+    "title_en": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+    "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "澤倫斯基警告英國：俄羅斯「痛恨你們」",
+    "title_en": "Zelensky warns UK that Russia 'hates you'",
+    "link": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "巴基斯坦礦場遭武裝攻擊八死，指控印度情報機構幕後主導",
+    "title_en": "Pakistan accuses India's spy agency of masterminding copper mine attack",
+    "link": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "世衛警告剛果民主共和國暴力衝突加劇伊波拉疫情",
+    "title_en": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+    "link": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "今天是二〇二六年十二月七日，歡迎收聽國際新聞。首先來看以色列。前軍方首長艾森科特宣布，已經組成政府，將取代內坦雅胡出任總理。他表示，自己別無選擇，只能先成立一個緊急政府，之後再繼續協商、擴大執政聯盟。極右派政治人物班格維爾隨即抨擊，指艾森科特和恐怖主義支持者合作。另外也有分析人士認為，艾森科特領導的新政府，對巴勒斯坦人來說恐怕只是有管理的占領，難以帶來真正改變。接著是中東軍事消息。美軍證實，一架在荷莫茲海峽附近墜毀的F-16戰機，是遭到另一架美國軍機誤擊的友軍誤擊事件。飛行員成功彈射逃生，並由一艘無人船救起。烏克蘭總統澤倫斯基訪問英國期間發出警告，表示俄羅斯痛恨英國，未來將加強混合式攻擊，甚至鎖定金融市場下手。南亞方面，巴基斯坦俾路支省的雷克迪克礦業計畫遭到武裝分子攻擊，造成八人死亡，其中包括三名外國人，另有數十人一度遭挾持為人質。巴基斯坦指控印度情報機構是幕後主使，不過印度駁斥這項說法毫無根據。最後是公共衛生消息。世界衛生組織秘書長警告，剛果民主共和國的武裝衝突，正在讓疫情中心的伊波拉防疫工作嚴重受阻，使疫情更加惡化。以上是今天的國際新聞，感謝您的收聽。"
+ },
+ {
+  "file": "intl_en.m4a",
+  "title": "International News (English) - 2026-12-07",
+  "lang": "en",
+  "hms": "08:40:30",
+  "duration": 72,
+  "length": 601372,
+  "headlines": [
+   {
+    "title_zh": "艾森科特宣布組成政府，將取代內坦雅胡出任以色列總理",
+    "title_en": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
+    "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "美軍證實荷莫茲海峽附近F-16遭友軍誤擊墜毀",
+    "title_en": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+    "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "澤倫斯基警告英國：俄羅斯「痛恨你們」",
+    "title_en": "Zelensky warns UK that Russia 'hates you'",
+    "link": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "巴基斯坦礦場遭武裝攻擊八死，指控印度情報機構幕後主導",
+    "title_en": "Pakistan accuses India's spy agency of masterminding copper mine attack",
+    "link": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "世衛警告剛果民主共和國暴力衝突加劇伊波拉疫情",
+    "title_en": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+    "link": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "It's December 7th, 2026, and this is International News. In Israel, former military chief Gadi Eisenkot says he has formed an emergency government to replace Benjamin Netanyahu as prime minister, and will keep negotiating to broaden his coalition. Far-right politician Itamar Ben-Gvir accused him of joining with terror supporters, while analysts say the new government offers little change for Palestinians. Near the Strait of Hormuz, the US military says an F-16 fighter jet was downed by friendly fire after being accidentally targeted by another US aircraft. The pilot ejected and was rescued by a drone boat. Visiting the United Kingdom, Ukrainian President Volodymyr Zelensky warned that Russia hates Britain and will step up hybrid attacks, including targeting financial markets. In Pakistan, eight people, including three foreigners, were killed in a militant attack on the Reko Diq mining project in Balochistan, where dozens were held hostage. Pakistan blamed India's spy agency, which India rejected as baseless. And the head of the World Health Organization warns that armed conflict in the Democratic Republic of Congo is derailing the Ebola response at the outbreak's epicentre. That's International News for today."
+ }
+]

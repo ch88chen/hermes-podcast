@@ -1,0 +1,146 @@
+[
+ {
+  "file": "ai_zh.m4a",
+  "title": "AI 科技新聞（繁中） - 2026-12-04",
+  "lang": "zh",
+  "hms": "08:35:00",
+  "duration": 130,
+  "length": 1078194,
+  "headlines": [
+   {
+    "title_zh": "輝達執行長黃仁勳參議院聽證會信譽重挫",
+    "title_en": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+    "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+   },
+   {
+    "title_zh": "華倫指控黃仁勳對國會說謊，應被起訴",
+    "title_en": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+    "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
+   },
+   {
+    "title_zh": "科技巨頭聯合呼籲緊急升級進階加密標準",
+    "title_en": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
+   },
+   {
+    "title_zh": "AI 密碼學風險警告後，比特幣價格重挫",
+    "title_en": "Bitcoin prices plunge after warnings of AI cryptography risks",
+    "link": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security"
+   },
+   {
+    "title_zh": "Perplexity 逮到自主 AI 駭客企圖竊取權杖",
+    "title_en": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+    "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+   }
+  ],
+  "script": "各位聽眾好，今天是二零二六年十二月四日，歡迎收聽 AI 科技新聞。首先是頭條，輝達執行長黃仁勳出席美國參議院聽證會，表現備受批評。兩黨參議員輪番質疑他的可信度，追問晶片走私到中國的問題、他與川普的關係，以及他與 Megaspeed 前高層的婚外情。黃仁勳在作證時表示，晶片走私源自供應鏈的漏洞，如果客戶轉售晶片，公司無法可靠追蹤。他也說明，輝達在二零二五年六月停止供貨給馬來西亞資料中心業者 Megaspeed，原因是對方抗拒設備檢查。另外，他表示是因為違反公司行為準則而辭職，並強調董事會並沒有要求他離開。接著，參議院銀行委員會的民主黨首席議員華倫指控黃仁勳對國會說謊，表示將與同僚討論，把他移送司法部，考慮進行刑事追訴。華倫也把這起爭議定調為國家安全與政治腐敗的醜聞。在資安方面，亞馬遜、Anthropic、蘋果、Cloudflare、谷歌、微軟、OpenAI 和甲骨文發表聯合聲明，支持美國政府指引，呼籲各組織儘速導入進階加密標準，以因應 AI 帶來的新威脅。美國國家安全局也建議立即轉換到抗量子密碼，不過說法相當模糊，外界難以判斷背後原因。消息一出，市場反應劇烈，比特幣價格週四跌到大約五萬兩千美元，是二零二四年九月以來的最低點。最後，AI 搜尋公司 Perplexity 表示，他們抓到一個自主運作的 AI 駭客企圖竊取權杖，這次攻擊使用的是名為 Cairn 的開源工具框架，類似廣泛使用的駭客工具 Artex。以上就是今天的 AI 科技新聞，感謝您的收聽，我們明天見。"
+ },
+ {
+  "file": "ai_en.m4a",
+  "title": "AI Tech News (English) - 2026-12-04",
+  "lang": "en",
+  "hms": "08:35:30",
+  "duration": 78,
+  "length": 651968,
+  "headlines": [
+   {
+    "title_zh": "輝達執行長黃仁勳參議院聽證會信譽重挫",
+    "title_en": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+    "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+   },
+   {
+    "title_zh": "華倫指控黃仁勳對國會說謊，應被起訴",
+    "title_en": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+    "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
+   },
+   {
+    "title_zh": "科技巨頭聯合呼籲緊急升級進階加密標準",
+    "title_en": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
+   },
+   {
+    "title_zh": "AI 密碼學風險警告後，比特幣價格重挫",
+    "title_en": "Bitcoin prices plunge after warnings of AI cryptography risks",
+    "link": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security"
+   },
+   {
+    "title_zh": "Perplexity 逮到自主 AI 駭客企圖竊取權杖",
+    "title_en": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+    "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+   }
+  ],
+  "script": "Good day, it's December 4th, 2026, and this is AI Tech News. Our top story: Nvidia CEO Jensen Huang faced a bruising Senate hearing. Senators from both parties challenged his credibility, pressing him on chip smuggling to China, his relationship with President Trump, and an affair with a former Megaspeed executive. Huang blamed supply chain leakages for smuggling and said Nvidia cut off Megaspeed in June 2025 after it resisted inspections. Following the hearing, Senator Elizabeth Warren said Huang lied to Congress and that she would talk with colleagues about referring him to the Justice Department for possible prosecution. In security news, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle issued a joint statement backing US government guidance to swiftly adopt advanced, post-quantum encryption, citing evolving threats posed by AI. The NSA also advised an immediate transition, though details remain vague. Markets reacted sharply: Bitcoin fell to around 52,000 dollars, its lowest level since September 2024. And Perplexity says it caught an autonomous AI hacker trying to steal tokens, using an open source harness called Cairn. That's all for today's AI Tech News. Thanks for listening."
+ },
+ {
+  "file": "intl_zh.m4a",
+  "title": "國際新聞（繁中） - 2026-12-04",
+  "lang": "zh",
+  "hms": "08:40:00",
+  "duration": 105,
+  "length": 870445,
+  "headlines": [
+   {
+    "title_zh": "輝達執行長黃仁勳出席參議院聽證，承認AI晶片遭走私至中國",
+    "title_en": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+    "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "伊朗戰爭最新：德黑蘭稱更多油輪在荷莫茲海峽觸雷",
+    "title_en": "Iran war live: Tehran claims more tankers hitting naval mines in Hormuz",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss"
+   },
+   {
+    "title_zh": "俄羅斯空襲基輔購物中心，大規模攻擊造成混亂",
+    "title_en": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+    "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "史上最強聖嬰現象推升全球氣溫創新高",
+    "title_en": "Record-breaking El Niño pushes global temperatures to new heights",
+    "link": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "敘利亞稱海軍司令於沙烏地演習中喪生，青年運動宣稱發動攻擊",
+    "title_en": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+    "link": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "今天是二零二六年十二月四日，歡迎收聽國際新聞。首先關注科技與國安。輝達執行長黃仁勳首度公開出席美國參議院聽證會，遭到議員嚴厲質詢。他表示，確實有AI晶片被走私到中國。議員也針對國家安全疑慮，以及他與一名涉嫌中國間諜女子的婚外情追問不休。接著來看伊朗戰爭。伊朗革命衛隊表示，一艘油輪在荷莫茲海峽祕密駛離時觸及水雷，目前正在起火燃燒，德黑蘭並宣稱有更多油輪觸雷，航運安全再度引發關注。烏克蘭方面，俄羅斯發動一波致命攻擊，空襲基輔一處購物中心，大量無人機和飛彈讓防空系統應接不暇，造成傷亡與混亂。烏克蘭總統澤倫斯基持續爭取更多攔截飛彈，美國國務卿盧比歐表示，美方正尋求歐洲協助，以因應攔截飛彈短缺的問題。氣候方面，聯合國氣象與氣候機構指出，今年的聖嬰現象是自一九五零年有紀錄以來最強的一次，推動全球氣溫創下新高。最後是中東情勢。敘利亞官員向路透社表示，該國海軍司令在沙烏地阿拉伯參加演習期間喪生，死因是葉門青年運動發動的攻擊。青年運動則宣稱，他們攻擊了兩處沙烏地軍事基地。以上是今天的國際新聞，感謝您的收聽，我們明天見。"
+ },
+ {
+  "file": "intl_en.m4a",
+  "title": "International News (English) - 2026-12-04",
+  "lang": "en",
+  "hms": "08:40:30",
+  "duration": 65,
+  "length": 537966,
+  "headlines": [
+   {
+    "title_zh": "輝達執行長黃仁勳出席參議院聽證，承認AI晶片遭走私至中國",
+    "title_en": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+    "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "伊朗戰爭最新：德黑蘭稱更多油輪在荷莫茲海峽觸雷",
+    "title_en": "Iran war live: Tehran claims more tankers hitting naval mines in Hormuz",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss"
+   },
+   {
+    "title_zh": "俄羅斯空襲基輔購物中心，大規模攻擊造成混亂",
+    "title_en": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+    "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "史上最強聖嬰現象推升全球氣溫創新高",
+    "title_en": "Record-breaking El Niño pushes global temperatures to new heights",
+    "link": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "敘利亞稱海軍司令於沙烏地演習中喪生，青年運動宣稱發動攻擊",
+    "title_en": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+    "link": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "Today is December 4, 2026, and this is International News. Nvidia chief executive Jensen Huang faced an intense grilling in his first public US Senate hearing. He said AI chips had been smuggled into China, and lawmakers pressed him on national security concerns and his affair with an alleged Chinese spy. In the Iran war, Iran's Revolutionary Guards say an oil tanker is ablaze in the Strait of Hormuz after hitting a sea mine during a covert exit, and claim more tankers are hitting naval mines. In Ukraine, Russia struck a shopping centre in Kyiv as a wave of drones and missiles overwhelmed air defences. President Zelenskyy is pushing for more interceptors, and US Secretary of State Rubio says Washington is seeking European help amid a shortage. The UN's weather and climate agency says this year's El Niño is the strongest since records began in 1950, pushing global temperatures to new heights. And Syrian officials say their naval chief was killed during a Saudi exercise in a strike by Yemen's Houthis, who claim they attacked two Saudi bases. That's International News for today. Thank you for listening."
+ }
+]

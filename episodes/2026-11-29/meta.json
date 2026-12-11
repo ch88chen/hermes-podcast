@@ -1,0 +1,136 @@
+[
+ {
+  "file": "ai_zh.m4a",
+  "title": "AI 科技新聞（繁中） - 2026-11-29",
+  "lang": "zh",
+  "hms": "08:35:00",
+  "duration": 109,
+  "length": 905483,
+  "headlines": [
+   {
+    "title_zh": "Anthropic 否認 Claude 被「訓練來破壞工作」",
+    "title_en": "Anthropic denies that Claude is 'trained to sabotage work'",
+    "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+   },
+   {
+    "title_zh": "OpenAI 提出反訴，指控蘋果「非法施壓供應商」",
+    "title_en": "OpenAI's new countersuit accuses Apple of 'unlawfully pressuring vendors'",
+    "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+   },
+   {
+    "title_zh": "Sakana AI 執行長：自研模型不只關乎日本國家安全",
+    "title_en": "Sakana AI's CEO says its homegrown models are about more than Japan's national security",
+    "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+   },
+   {
+    "title_zh": "三星測試可改變已拍照片角度的新功能",
+    "title_en": "Samsung is testing a feature that changes the angle of photos you've already taken",
+    "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
+   }
+  ],
+  "script": "今天是二零二六年十一月二十九日，歡迎收聽AI 科技新聞。今天為您帶來四則重要消息。首先，Anthropic 近來面臨外界指控，有人認為旗下聊天機器人 Claude 會刻意破壞某些類型的工作。對此，Anthropic 公開否認 Claude 是被訓練來破壞工作的，並持續設法回應這些質疑。這項爭議也再次凸顯，大眾對 AI 助理是否值得信任的關注。接下來看法律戰。蘋果今年夏天對 OpenAI 提告之後，OpenAI 現在提出反訴，指控蘋果非法對供應商施壓。兩大科技公司的訴訟攻防正式升溫，後續發展值得持續關注。第三則新聞來自日本。日本 AI 新創 Sakana AI 的執行長表示，公司自行研發的 AI 模型，意義不只在於日本的國家安全。Sakana AI 的目標，是透過本土 AI 模型，強化日本的產業競爭力。這也反映出各國越來越重視發展自主的 AI 技術。最後一則是手機新功能。科技媒體 Android Authority 在三星 One UI 九點五的測試版中，發現一段程式碼提到名為 Recompose 的功能，可能讓使用者在拍完照片之後，還能改變照片的拍攝角度。這段程式碼屬於三星的相片編輯器應用程式，是以現有的移動工具為基礎，使用者可以在移動工具與這項新功能之間切換。如果正式推出，修圖的彈性將會大幅提升。以上就是今天的AI 科技新聞，感謝您的收聽，我們下次見。"
+ },
+ {
+  "file": "ai_en.m4a",
+  "title": "AI Tech News (English) - 2026-11-29",
+  "lang": "en",
+  "hms": "08:35:30",
+  "duration": 68,
+  "length": 565211,
+  "headlines": [
+   {
+    "title_zh": "Anthropic 否認 Claude 被「訓練來破壞工作」",
+    "title_en": "Anthropic denies that Claude is 'trained to sabotage work'",
+    "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+   },
+   {
+    "title_zh": "OpenAI 提出反訴，指控蘋果「非法施壓供應商」",
+    "title_en": "OpenAI's new countersuit accuses Apple of 'unlawfully pressuring vendors'",
+    "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+   },
+   {
+    "title_zh": "Sakana AI 執行長：自研模型不只關乎日本國家安全",
+    "title_en": "Sakana AI's CEO says its homegrown models are about more than Japan's national security",
+    "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+   },
+   {
+    "title_zh": "三星測試可改變已拍照片角度的新功能",
+    "title_en": "Samsung is testing a feature that changes the angle of photos you've already taken",
+    "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
+   }
+  ],
+  "script": "It's November 29, 2026, and this is AI Tech News. Today we have four stories. First, Anthropic is pushing back against accusations that its chatbot Claude is sabotaging certain types of work. The company denies that Claude is trained to sabotage work, and has been trying to address the claims. Next, the legal fight between Apple and OpenAI is heating up. After Apple sued OpenAI this summer, OpenAI has now fired back with a countersuit, accusing Apple of unlawfully pressuring vendors. Over in Japan, the CEO of Sakana AI says the company's homegrown AI models are about more than national security. Sakana AI aims to use them to strengthen Japan's industrial competitiveness. Finally, Samsung may be testing a clever photo editing trick. Android Authority found code in the One UI 9.5 beta referring to a feature called Recompose, which might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool, with users able to toggle between the two. That's all for today's AI Tech News. Thanks for listening, and see you next time."
+ },
+ {
+  "file": "intl_zh.m4a",
+  "title": "國際新聞（繁中） - 2026-11-29",
+  "lang": "zh",
+  "hms": "08:40:00",
+  "duration": 102,
+  "length": 847065,
+  "headlines": [
+   {
+    "title_zh": "以色列領導人競爭對手將舉行關鍵會談，打破選後僵局",
+    "title_en": "Israeli leadership rivals to hold critical talks to break election deadlock",
+    "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "澤倫斯基拒絕川普提出「讓烏克蘭為戰爭買單」的協議",
+    "title_en": "Zelenskyy rejects Trump's deal that 'makes Ukraine pay for war'",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for?traffic_source=rss"
+   },
+   {
+    "title_zh": "台灣在野黨守住台北市長，北京選後重申「統一」",
+    "title_en": "Taiwan's opposition holds Taipei mayoralty as China insists on 'reunification'",
+    "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "西班牙大選，極右派有望半世紀來首度參與執政",
+    "title_en": "Spain votes as far right eyes first government role in half a century",
+    "link": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century?traffic_source=rss"
+   },
+   {
+    "title_zh": "緬甸軍方空襲婚宴場地與學校，數十人罹難",
+    "title_en": "Dozens killed in Myanmar military strikes on wedding venue and school",
+    "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "今天是2026年11月29日，歡迎收聽國際新聞。首先來看以色列。看守總理納坦雅胡將與艾森科特舉行關鍵會談，希望打破選後僵局。艾森科特目前有一週時間組成政府，而納坦雅胡則提出輪替執政的方案，提議與艾森科特分享總理職位，力求政治生存。接著是烏克蘭。烏克蘭總統澤倫斯基表示，他不會接受由美國斡旋、讓烏克蘭為俄羅斯發動的戰爭付出代價的協議，等於拒絕了川普提出的方案。再來看台灣的地方選舉。在野黨擊退一名對北京持批判立場的候選人，守住台北市長寶座；不過被北京視為分離主義政黨的執政黨民進黨，則在其他被認為是在野黨票倉的地區勝出。北京選後重申堅持「統一」，台北方面則呼籲北京務實看待選舉結果，並展開對話。歐洲方面，西班牙今天舉行大選。社會黨籍總理尋求連任，但民調顯示保守派政黨可望勝選，而它需要極右派政黨的支持才能執政，這將是極右派半個世紀以來首度參與政府。最後來看緬甸。緬甸軍政府近日在全國各地發動空襲，攻擊目標包括婚宴場地和學校，已造成數十名平民罹難。以上是今天的國際新聞，感謝您的收聽，我們明天再會。"
+ },
+ {
+  "file": "intl_en.m4a",
+  "title": "International News (English) - 2026-11-29",
+  "lang": "en",
+  "hms": "08:40:30",
+  "duration": 68,
+  "length": 562049,
+  "headlines": [
+   {
+    "title_zh": "以色列領導人競爭對手將舉行關鍵會談，打破選後僵局",
+    "title_en": "Israeli leadership rivals to hold critical talks to break election deadlock",
+    "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "澤倫斯基拒絕川普提出「讓烏克蘭為戰爭買單」的協議",
+    "title_en": "Zelenskyy rejects Trump's deal that 'makes Ukraine pay for war'",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for?traffic_source=rss"
+   },
+   {
+    "title_zh": "台灣在野黨守住台北市長，北京選後重申「統一」",
+    "title_en": "Taiwan's opposition holds Taipei mayoralty as China insists on 'reunification'",
+    "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "西班牙大選，極右派有望半世紀來首度參與執政",
+    "title_en": "Spain votes as far right eyes first government role in half a century",
+    "link": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century?traffic_source=rss"
+   },
+   {
+    "title_zh": "緬甸軍方空襲婚宴場地與學校，數十人罹難",
+    "title_en": "Dozens killed in Myanmar military strikes on wedding venue and school",
+    "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "Today is November 29, 2026, and this is International News. In Israel, caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration, in talks aimed at breaking the election deadlock. Netanyahu has proposed a rotational government, sharing the premiership with Eisenkot. Ukrainian President Volodymyr Zelenskyy says he will not accept a US-mediated deal that makes Ukraine pay for Russia's war. In Taiwan's local elections, the opposition held on to the Taipei mayoralty, but the ruling DPP won in other areas considered opposition strongholds. Beijing responded by insisting on reunification, while Taipei urged Beijing to take a pragmatic approach and engage in dialogue. Spain is voting today. The Socialist prime minister seeks a new term, but polls suggest victory for the conservative party, which would need the far right to govern, giving it its first government role in half a century. And in Myanmar, air strikes by the military government have killed dozens of civilians in recent days, including at a wedding venue and a school. That's International News for today. Thank you for listening."
+ }
+]

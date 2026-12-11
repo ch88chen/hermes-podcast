@@ -1,0 +1,146 @@
+[
+ {
+  "file": "ai_zh.m4a",
+  "title": "AI 科技新聞（繁中） - 2026-12-10",
+  "lang": "zh",
+  "hms": "08:35:00",
+  "duration": 106,
+  "length": 877926,
+  "headlines": [
+   {
+    "title_zh": "輝達財報文件揭露多項業務警訊",
+    "title_en": "Nvidia just issued a slew of new warnings about problems with its business",
+    "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+   },
+   {
+    "title_zh": "輝達將執行長黃仁勳薪資降至一美元",
+    "title_en": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+    "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
+   },
+   {
+    "title_zh": "參議員霍利提出資料中心暫停興建法案，為共和黨首例",
+    "title_en": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+    "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
+   },
+   {
+    "title_zh": "Google 全球推出工作用 Gemini AI 代理與 Minis",
+    "title_en": "Google is rolling out its Gemini AI agent for work",
+    "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+   },
+   {
+    "title_zh": "OpenAI 為 ChatGPT 新增暴力風險對話介入機制",
+    "title_en": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+   }
+  ],
+  "script": "今天是二零二六年十二月十日，歡迎收聽 AI 科技新聞。首先來看輝達。輝達最新提交的十 Q 季度報告中，充滿了對自身業務問題的警告與坦承，範圍涵蓋出口合規、中國市場銷售，以及新興雲端業者客戶的困境。另外，輝達在週三收盤後提交的八 K 文件中宣布，執行長黃仁勳的薪資將降到一美元，一直持續到本財年結束。接著是政策面。美國參議員霍利提出一項資料中心暫停興建法案，這是第一個由共和黨人提出的同類法案。期中選舉結果顯示，資料中心在選民之間相當不受歡迎，共和黨議員未來可能面臨更多來自選區的壓力。再來是 Google。Google 正在全球推出工作用的 Gemini AI 代理，它在雲端執行，可以在 Google Workspace 產品以及像 Slack 這類連結服務中完成任務。Google 也宣布，使用者將能打造名為 Minis 的專門 AI 代理，供個人或團隊使用。最後是 OpenAI。OpenAI 說明了 ChatGPT 的新防護機制，針對持續展現令人擔憂的暴力興趣的對話進行介入，包括自動在對話中發出警告、結束對話，以及暫停使用者的帳號存取。OpenAI 表示，在測試中，啟用這些防護的帳號，發送被判定為可能危害他人的訊息減少了百分之四十三。以上就是今天的 AI 科技新聞，感謝您的收聽，我們明天見。"
+ },
+ {
+  "file": "ai_en.m4a",
+  "title": "AI Tech News (English) - 2026-12-10",
+  "lang": "en",
+  "hms": "08:35:30",
+  "duration": 72,
+  "length": 601772,
+  "headlines": [
+   {
+    "title_zh": "輝達財報文件揭露多項業務警訊",
+    "title_en": "Nvidia just issued a slew of new warnings about problems with its business",
+    "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+   },
+   {
+    "title_zh": "輝達將執行長黃仁勳薪資降至一美元",
+    "title_en": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+    "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
+   },
+   {
+    "title_zh": "參議員霍利提出資料中心暫停興建法案，為共和黨首例",
+    "title_en": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+    "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
+   },
+   {
+    "title_zh": "Google 全球推出工作用 Gemini AI 代理與 Minis",
+    "title_en": "Google is rolling out its Gemini AI agent for work",
+    "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+   },
+   {
+    "title_zh": "OpenAI 為 ChatGPT 新增暴力風險對話介入機制",
+    "title_en": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+   }
+  ],
+  "script": "It's December 10, 2026, and this is AI Tech News. Nvidia's latest 10-Q filing is packed with warnings about its business, covering export compliance, China sales, and troubles among neocloud customers. In a separate 8-K filed after Wednesday's closing bell, Nvidia said CEO Jensen Huang's salary will be reduced to one dollar through the end of the fiscal year. In Washington, Senator Josh Hawley introduced a data center moratorium bill, the first such proposal from a Republican, as midterm results showed how unpopular data centers are with voters. Google is rolling out its Gemini agent globally. The work-focused agent runs in the cloud and can complete tasks inside Google Workspace and connected services like Slack, and users will be able to build specialized agents called Minis for themselves or their teams. Finally, OpenAI detailed new ChatGPT safeguards for conversations showing persistent and concerning interest in violence, including in-chat warnings, ending conversations, and pausing account access. OpenAI says accounts with the protections enabled sent forty three percent fewer messages flagged as a potential risk of harm to others. That's all for today's AI Tech News. Thanks for listening."
+ },
+ {
+  "file": "intl_zh.m4a",
+  "title": "國際新聞（繁中） - 2026-12-10",
+  "lang": "zh",
+  "hms": "08:40:00",
+  "duration": 91,
+  "length": 754374,
+  "headlines": [
+   {
+    "title_zh": "以色列國會預料通過新政府，艾森柯特將取代納坦雅胡出任總理",
+    "title_en": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+    "link": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "美國聯準會升息，並暗示2027年可能進一步升息",
+    "title_en": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+    "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "盧比歐批烏克蘭總統澤倫斯基質疑川普支持是「忘恩負義」",
+    "title_en": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+    "link": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "新加坡樟宜機場遭駭，170萬名旅客資料外洩",
+    "title_en": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+    "link": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "印度特倫甘納邦全力防堵致命尼帕病毒擴散",
+    "title_en": "Indian state races to fight spread of deadly Nipah virus",
+    "link": "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "今天是2026年12月10日，歡迎收聽國際新聞。首先來看以色列。以色列國會預料將在星期四的信任投票中通過新政府，由加迪艾森柯特取代納坦雅胡出任總理。艾森柯特只需要取得簡單多數，就能讓這位以色列任期最長的總理下台。接著是美國。美國聯準會宣布升息，並暗示2027年很可能還會進一步升息。在此之前，川普總統曾批評升息非常不公平，認為降低利率有助於政府償還債務。美國和烏克蘭之間的關係也持續緊張。美國國務卿盧比歐批評烏克蘭總統澤倫斯基忘恩負義，原因是澤倫斯基在一場訪問中指控川普政府並不希望烏克蘭贏得對俄羅斯的戰爭。在亞洲，新加坡樟宜機場遭到駭客入侵，約170萬名旅客的資料被竊取。機場方面提醒旅客，要特別留意詐騙電話和電子郵件，提高警覺。最後來看印度。印度特倫甘納邦正全力對抗致命的尼帕病毒擴散，目前至少已有五人死亡，將近700人被隔離，當地正加緊防疫。以上是今天的國際新聞，感謝您的收聽，我們明天見。"
+ },
+ {
+  "file": "intl_en.m4a",
+  "title": "International News (English) - 2026-12-10",
+  "lang": "en",
+  "hms": "08:40:30",
+  "duration": 70,
+  "length": 582140,
+  "headlines": [
+   {
+    "title_zh": "以色列國會預料通過新政府，艾森柯特將取代納坦雅胡出任總理",
+    "title_en": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+    "link": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "美國聯準會升息，並暗示2027年可能進一步升息",
+    "title_en": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+    "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "盧比歐批烏克蘭總統澤倫斯基質疑川普支持是「忘恩負義」",
+    "title_en": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+    "link": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "新加坡樟宜機場遭駭，170萬名旅客資料外洩",
+    "title_en": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+    "link": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "印度特倫甘納邦全力防堵致命尼帕病毒擴散",
+    "title_en": "Indian state races to fight spread of deadly Nipah virus",
+    "link": "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "Today is December 10, 2026. This is International News. In Israel, parliament is expected to approve a new government on Thursday, with Gadi Eisenkot replacing Benjamin Netanyahu as prime minister. Eisenkot needs only a simple majority in the confidence vote to oust Israel's longest-serving leader. In the United States, the Federal Reserve has raised interest rates and signaled further rises are likely in 2027. The move comes after President Trump called higher rates very unfair, saying lower rates would help the government pay down its debt. Tensions between Washington and Kyiv are growing. Secretary of State Marco Rubio called Ukrainian President Zelensky ungrateful, after Zelensky said in an interview that the Trump administration does not want Ukraine to win the war against Russia. In Singapore, the data of 1.7 million passengers was stolen in a hack of Changi Airport. The airport is warning travelers to watch out for scam calls and emails. And in India, Telangana state is racing to contain the deadly Nipah virus. At least five people have died, and nearly 700 have been placed in quarantine. That's International News for today. Thank you for listening."
+ }
+]

@@ -1,0 +1,146 @@
+[
+ {
+  "file": "ai_zh.m4a",
+  "title": "AI 科技新聞（繁中） - 2026-12-02",
+  "lang": "zh",
+  "hms": "08:35:00",
+  "duration": 126,
+  "length": 1045320,
+  "headlines": [
+   {
+    "title_zh": "黃仁勳國會作證為對中晶片策略辯護，否認違反國安規定",
+    "title_en": "Huang defends China chip strategy, denies national security violations",
+    "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/"
+   },
+   {
+    "title_zh": "Anthropic 延後新模型訓練，Amodei 呼籲立法放緩前沿 AI",
+    "title_en": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+    "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+   },
+   {
+    "title_zh": "亞馬遜發表首款開放權重模型 Ergo",
+    "title_en": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+    "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+   },
+   {
+    "title_zh": "OpenAI 反告蘋果竊取營業秘密",
+    "title_en": "OpenAI countersues Apple for allegedly stealing trade secrets",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
+   },
+   {
+    "title_zh": "輝達揭曉與 SpaceX 共同設計的太空 AI 伺服器",
+    "title_en": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+    "link": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space"
+   }
+  ],
+  "script": "今天是二零二六年十二月二日，歡迎收聽「AI 科技新聞」。首先，輝達執行長黃仁勳前往美國國會作證，為公司向中國銷售 AI 晶片的策略辯護，並否認違反出口管制。他在開場發言中坦承自己犯了嚴重錯誤，但表示在與 Alice Huang 往來時，並不認為對方是間諜或中國的情報資產。輝達同時宣布強化管控，新設首席合規長、首席安全長，以及全球情報與國家安全副總裁等職位，並加入追蹤要求，打擊晶片走私與轉運。接著是 AI 監管議題。Anthropic 將下一代模型的預訓練延後六週，執行長 Amodei 也提出立法構想，包括限制用 AI 開發下一代模型的速度。不過批評者認為，該公司的遊說行動與外流的法案草稿透露出不同的訊息。幾個小時後，OpenAI 的 Sam Altman 和 Greg Brockman 也呼籲限制超級智慧，但沒有提到政府角色或執行機制。第三則，亞馬遜發表首款自行開發的開放權重模型 Ergo，定位為美國製模型，讓企業不必把提示詞與資料交給專有模型業者。第四則，OpenAI 對蘋果提出反訴，指控蘋果透過一名前 OpenAI 員工竊取機密資訊，還妨礙競爭，並以威脅和脅迫手段破壞供應商關係。在此之前，蘋果已先控告 OpenAI 竊取營業秘密。最後，輝達與 SpaceX 共同設計了名為 Kyber Galaxy 的太空 AI 伺服器，可連接七十二顆 Rubin 繪圖處理器與三十六顆 Vera 中央處理器，運算密度與地面伺服器相當，體積卻只有三分之一，相關衛星預計明年發射。以上就是今天的「AI 科技新聞」，感謝您的收聽。"
+ },
+ {
+  "file": "ai_en.m4a",
+  "title": "AI Tech News (English) - 2026-12-02",
+  "lang": "en",
+  "hms": "08:35:30",
+  "duration": 77,
+  "length": 643682,
+  "headlines": [
+   {
+    "title_zh": "黃仁勳國會作證為對中晶片策略辯護，否認違反國安規定",
+    "title_en": "Huang defends China chip strategy, denies national security violations",
+    "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/"
+   },
+   {
+    "title_zh": "Anthropic 延後新模型訓練，Amodei 呼籲立法放緩前沿 AI",
+    "title_en": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+    "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+   },
+   {
+    "title_zh": "亞馬遜發表首款開放權重模型 Ergo",
+    "title_en": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+    "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+   },
+   {
+    "title_zh": "OpenAI 反告蘋果竊取營業秘密",
+    "title_en": "OpenAI countersues Apple for allegedly stealing trade secrets",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
+   },
+   {
+    "title_zh": "輝達揭曉與 SpaceX 共同設計的太空 AI 伺服器",
+    "title_en": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+    "link": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space"
+   }
+  ],
+  "script": "Today is December 2, 2026, and this is AI Tech News. First, Nvidia CEO Jensen Huang testified before Congress, defending the company's sales of AI chips to China and denying export control violations. In his opening remarks he said he made serious mistakes, but did not believe Alice Huang was a spy. Nvidia is also adding a Chief Compliance Officer and new tracking requirements to fight smuggling. Next, Anthropic has delayed pretraining its next model by six weeks, as CEO Dario Amodei proposed laws including a speed limit on frontier AI. Hours later, OpenAI's leaders called for limits on superintelligence, though without a government role or enforcement. Amazon has released Ergo, its first internally developed open-weight model, pitched as a U.S. option that lets enterprises avoid sharing prompts and data with proprietary model makers. In the courts, OpenAI has countersued Apple, claiming Apple stole confidential information through a former OpenAI employee and hindered competition. Finally, Nvidia and SpaceX co-designed a Kyber Galaxy AI server for space, linking 72 Rubin GPUs and 36 Vera CPUs in one third of the usual volume, with satellites launching next year. That's AI Tech News for today."
+ },
+ {
+  "file": "intl_zh.m4a",
+  "title": "國際新聞（繁中） - 2026-12-02",
+  "lang": "zh",
+  "hms": "08:40:00",
+  "duration": 110,
+  "length": 909577,
+  "headlines": [
+   {
+    "title_zh": "輝達執行長黃仁勳赴美國國會作證，稱不認為曾向涉嫌中國間諜洩露敏感資訊",
+    "title_en": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+    "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "金正恩對中國展開國事訪問，習近平承諾「堅定支持」",
+    "title_en": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
+    "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "俄羅斯白天大規模空襲烏克蘭，重要橋梁遭擊中，基輔五人喪生",
+    "title_en": "Russia strikes key Ukrainian bridge in major daytime attack",
+    "link": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "以色列極端分子縱火焚燒約旦河西岸教堂，美國特使譴責",
+    "title_en": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+    "link": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "茅利塔尼亞外海船隻翻覆，逾220名移民罹難",
+    "title_en": "More than 220 migrants die after boat capsizes off Mauritania, official says",
+    "link": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "今天是二零二六年十二月二日，歡迎收聽國際新聞。首先關注科技與國安議題。輝達執行長黃仁勳出席美國國會兩個委員會的閉門質詢，針對是否曾向一名涉嫌為中國從事間諜活動的人士提供敏感資訊，黃仁勳表示，他不認為自己曾經洩露相關資訊。這場質詢在國會山莊舉行，備受外界關注。接著來看東北亞情勢。北韓領導人金正恩對中國展開國事訪問，中國國家主席習近平在訪問首日承諾，將給予北韓堅定支持。這是兩人今年第二度會面，習近平曾在六月前往平壤訪問。外界也關注，這次訪問是否可能為美國與北韓之間的互動鋪路。烏克蘭方面，俄羅斯在白天發動大規模攻擊，發射彈道飛彈和巡弋飛彈，擊中烏克蘭一座重要橋梁。首都基輔有五人喪生，超過五十人受傷。中東方面，以色列極端分子在約旦河西岸縱火焚燒兩座教堂，其中一座嚴重受損，攻擊者還留下寫著聖戰的塗鴉。美國特使對此提出譴責，形容這是令人作嘔的行為。最後是一則令人心痛的消息。根據官方說法，一艘移民船在茅利塔尼亞外海翻覆，造成超過兩百二十名移民罹難。這條前往西班牙加那利群島的移民路線相當危險，近來接連發生類似悲劇。以上是今天的國際新聞，感謝您的收聽，我們明天再見。"
+ },
+ {
+  "file": "intl_en.m4a",
+  "title": "International News (English) - 2026-12-02",
+  "lang": "en",
+  "hms": "08:40:30",
+  "duration": 65,
+  "length": 540536,
+  "headlines": [
+   {
+    "title_zh": "輝達執行長黃仁勳赴美國國會作證，稱不認為曾向涉嫌中國間諜洩露敏感資訊",
+    "title_en": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+    "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "金正恩對中國展開國事訪問，習近平承諾「堅定支持」",
+    "title_en": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
+    "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "俄羅斯白天大規模空襲烏克蘭，重要橋梁遭擊中，基輔五人喪生",
+    "title_en": "Russia strikes key Ukrainian bridge in major daytime attack",
+    "link": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "以色列極端分子縱火焚燒約旦河西岸教堂，美國特使譴責",
+    "title_en": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+    "link": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "茅利塔尼亞外海船隻翻覆，逾220名移民罹難",
+    "title_en": "More than 220 migrants die after boat capsizes off Mauritania, official says",
+    "link": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "Today is December 2nd, 2026, and this is International News. Nvidia chief executive Jensen Huang has told members of two US congressional committees that he does not believe he gave sensitive information to an alleged Chinese spy. The questioning took place behind closed doors on Capitol Hill. In Beijing, Chinese President Xi Jinping vowed firm support for North Korean leader Kim Jong Un on the first day of Kim's state visit. It is their second meeting this year, after Xi traveled to Pyongyang in June. In Ukraine, Russia struck a key bridge in a major daytime attack using ballistic and cruise missiles. Five people were killed in Kyiv and more than fifty were injured. In the occupied West Bank, Israeli extremists set fire to two churches, heavily damaging one and leaving graffiti reading holy war. A US envoy condemned what he called disgusting acts. And off the coast of Mauritania, more than two hundred twenty migrants died after their boat capsized, according to an official. It is the latest tragedy on the dangerous migration route to Spain's Canary Islands. That's International News for today. Thank you for listening."
+ }
+]
