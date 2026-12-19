@@ -1,0 +1,146 @@
+[
+ {
+  "file": "ai_zh.m4a",
+  "title": "AI 科技新聞（繁中） - 2026-12-08",
+  "lang": "zh",
+  "hms": "08:35:00",
+  "duration": 110,
+  "length": 915538,
+  "headlines": [
+   {
+    "title_zh": "輝達與北京監管機構秘密協議，助中國 AI 實驗室迎頭趕上",
+    "title_en": "Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up",
+    "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+   },
+   {
+    "title_zh": "輝達、微軟與 OpenAI 聯手推動 AI 代理互通",
+    "title_en": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+   },
+   {
+    "title_zh": "法官駁回封存 ChatGPT 對話請求，OpenAI 尋求駁回校園槍擊訴訟",
+    "title_en": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+    "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
+   },
+   {
+    "title_zh": "特斯拉與 SpaceX 因估值分歧取消合併",
+    "title_en": "Tesla, SpaceX call off merger over disagreements on valuation",
+    "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+   },
+   {
+    "title_zh": "Instinct 與 DoorDash 合作推出 AI 代理外送",
+    "title_en": "Instinct and DoorDash team up for agent-led deliveries",
+    "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
+   }
+  ],
+  "script": "今天是二零二六年十二月八日，歡迎收聽 AI 科技新聞。首先來看頭條。DeepSeek 表示，它在二零二四年訓練一款前沿大型語言模型時，使用了受到輝達與中國政府之間一項秘密協議所涵蓋的技術。這項消息顯示，這份協議幫助了中國的 AI 實驗室迎頭趕上，也勢必引發外界對晶片出口與監管的更多關注。接下來，OpenAI、輝達、微軟和 Notion 共同支持一項新計畫，目標是讓不同平台上的 AI 代理能夠互相連結。這幾家公司在週一宣布，承諾採用新的與既有的「互通情境」標準，讓不同的 AI 代理之間可以分享技能、外掛程式和指令。這可能會讓使用者在各種 AI 工具之間切換時更加順暢。在法律方面，OpenAI 正尋求駁回與加拿大 Tumbler Ridge 校園槍擊案相關的訴訟，並否認負有法律責任。就在幾天前，一位聯邦法官才駁回了 OpenAI 希望將部分 ChatGPT 對話內容封存的請求，案件後續發展值得關注。企業動態方面，特斯拉與 SpaceX 因為在估值上無法取得共識，宣布取消合併計畫。特斯拉也表示，將解散當初為處理這次合併而成立的特別委員會。最後，想讓 AI 幫你點一份墨西哥捲餅嗎？Instinct 與 DoorDash 宣布合作，推動由 AI 代理主導的外送服務，可能把餐點外送的自動化帶到新的層次。以上就是今天的 AI 科技新聞，感謝您的收聽，我們明天見。"
+ },
+ {
+  "file": "ai_en.m4a",
+  "title": "AI Tech News (English) - 2026-12-08",
+  "lang": "en",
+  "hms": "08:35:30",
+  "duration": 70,
+  "length": 587630,
+  "headlines": [
+   {
+    "title_zh": "輝達與北京監管機構秘密協議，助中國 AI 實驗室迎頭趕上",
+    "title_en": "Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up",
+    "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+   },
+   {
+    "title_zh": "輝達、微軟與 OpenAI 聯手推動 AI 代理互通",
+    "title_en": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+   },
+   {
+    "title_zh": "法官駁回封存 ChatGPT 對話請求，OpenAI 尋求駁回校園槍擊訴訟",
+    "title_en": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+    "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
+   },
+   {
+    "title_zh": "特斯拉與 SpaceX 因估值分歧取消合併",
+    "title_en": "Tesla, SpaceX call off merger over disagreements on valuation",
+    "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+   },
+   {
+    "title_zh": "Instinct 與 DoorDash 合作推出 AI 代理外送",
+    "title_en": "Instinct and DoorDash team up for agent-led deliveries",
+    "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
+   }
+  ],
+  "script": "It's December 8th, 2026, and this is AI Tech News. Our top story: DeepSeek says it used technology covered by a secret deal between Nvidia and the Chinese government to train a frontier language model in 2024, a revelation suggesting the arrangement helped Chinese AI labs catch up. Next, OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative to connect AI agents across platforms. The companies commit to adopting Interoperable Context standards, letting different agents share skills, plugins, and instructions. In legal news, OpenAI is seeking to dismiss lawsuits over the Tumbler Ridge school shooting, denying legal responsibility. That comes days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal. Meanwhile, Tesla and SpaceX have called off their planned merger over disagreements on valuation, and Tesla says it is dissolving the special committee formed to handle the deal. Finally, want AI to order a burrito for you? A new partnership between Instinct and DoorDash aims to bring agent-led automation to food delivery. That's all for today's AI Tech News. Thanks for listening."
+ },
+ {
+  "file": "intl_zh.m4a",
+  "title": "國際新聞（繁中） - 2026-12-08",
+  "lang": "zh",
+  "hms": "08:40:00",
+  "duration": 108,
+  "length": 893763,
+  "headlines": [
+   {
+    "title_zh": "德國極右派另類選擇黨逼近執政，東部薩克森－安哈特邦議員舉行關鍵投票",
+    "title_en": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
+    "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "美國政府若停擺，五角大廈準備自歐洲撤軍並暫停援助烏克蘭",
+    "title_en": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+    "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "阿薩德政權垮台兩年，敘利亞從樂觀轉向現實",
+    "title_en": "Two years after Assad, optimism gives way to realism in Syria",
+    "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "華爾街啟動每日23小時交易",
+    "title_en": "New 23-hour-a-day Wall Street trading kicks off",
+    "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "失蹤12年的馬航MH370恢復搜尋，家屬仍抱希望",
+    "title_en": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
+    "link": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "今天是二零二六年十二月八日，歡迎收聽國際新聞。首先來看德國。極右派政黨另類選擇黨，正逼近取得首個邦級政府的執政權，東部薩克森－安哈特邦的議員正在舉行關鍵投票，反對陣營則急於設法阻止另類選擇黨組成政府。接著是美國。美國國防部正準備在聯邦政府停擺的情況下，從歐洲撤出部隊，並暫停對烏克蘭的援助。這項做法的目的，是要向民主、共和兩黨施壓，促使雙方在十二月十一日的期限前，就預算達成協議。再來看中東。敘利亞前總統阿薩德下台已經兩年，當地的樂觀氣氛逐漸被現實取代。雖然敘利亞現在可能比過去更穩定、更安全，但許多民眾表示，現在的生活比阿薩德家族統治時期還要辛苦。財經方面，華爾街新的每日二十三小時交易制度正式上路。美國有五家證券交易所正朝每週五天、每天二十三小時交易的方向邁進，讓亞洲主要金融中心的投資人，可以在自己的上班時間更方便地買賣美股，藉此吸引國際投資人。最後，馬來西亞航空MH370班機的搜尋行動重新展開。這架客機在二零一四年失蹤，當年引發航空史上規模最大的搜尋行動之一。事隔十二年，乘客家屬仍然懷抱希望，期盼能找到答案。以上是今天的國際新聞，感謝您的收聽。"
+ },
+ {
+  "file": "intl_en.m4a",
+  "title": "International News (English) - 2026-12-08",
+  "lang": "en",
+  "hms": "08:40:30",
+  "duration": 70,
+  "length": 587046,
+  "headlines": [
+   {
+    "title_zh": "德國極右派另類選擇黨逼近執政，東部薩克森－安哈特邦議員舉行關鍵投票",
+    "title_en": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
+    "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "美國政府若停擺，五角大廈準備自歐洲撤軍並暫停援助烏克蘭",
+    "title_en": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+    "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "阿薩德政權垮台兩年，敘利亞從樂觀轉向現實",
+    "title_en": "Two years after Assad, optimism gives way to realism in Syria",
+    "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "華爾街啟動每日23小時交易",
+    "title_en": "New 23-hour-a-day Wall Street trading kicks off",
+    "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "失蹤12年的馬航MH370恢復搜尋，家屬仍抱希望",
+    "title_en": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
+    "link": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "Today is December 8, 2026, and this is International News. In Germany, the far-right AfD is close to forming its first regional government, as lawmakers in the eastern state of Saxony-Anhalt hold a pivotal vote. Opponents are scrambling to stop it. In the United States, the Pentagon is preparing to pull troops from Europe and halt aid to Ukraine if the government shuts down. The move is intended to pressure Democrats and Republicans to agree on a budget before the December 11 deadline. In Syria, two years after the fall of Assad, optimism is giving way to realism. The country may be more stable and secure, but many Syrians say life is now harder than it was under the Assads. On Wall Street, new 23-hour-a-day trading has kicked off. Five US exchanges are moving toward round-the-clock trading five days a week, letting investors in key Asian financial hubs trade US shares during their own working day. And the search for Malaysia Airlines flight MH370, which vanished in 2014, has resumed. The disappearance sparked one of the largest search operations in aviation history, and families are still clinging to hope. That's International News for today."
+ }
+]

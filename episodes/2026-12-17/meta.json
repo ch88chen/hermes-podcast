@@ -1,0 +1,146 @@
+[
+ {
+  "file": "ai_zh.m4a",
+  "title": "AI 科技新聞（繁中） - 2026-12-17",
+  "lang": "zh",
+  "hms": "08:35:00",
+  "duration": 118,
+  "length": 985435,
+  "headlines": [
+   {
+    "title_zh": "四州起訴AI巨頭，要求停止「超危險」的AI開發",
+    "title_en": "States sue AI giants to halt 'ultrahazardous' AI development",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
+   },
+   {
+    "title_zh": "前研究員指控OpenAI與Anthropic為競爭放寬安全標準",
+    "title_en": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+    "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+   },
+   {
+    "title_zh": "Google推出首款前沿資安模型Titanium",
+    "title_en": "Google launches Titanium, its first dedicated frontier cyber model",
+    "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+   },
+   {
+    "title_zh": "與FTC達成十億美元和解後，Google將允許學校關閉搜尋中的AI功能",
+    "title_en": "Google will let schools switch off AI in Search after $1B FTC settlement",
+    "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+   },
+   {
+    "title_zh": "Meta的Muse現可生成圖片與影片，並登上美國AI眼鏡",
+    "title_en": "Meta's Muse can now make images and videos, and arrives on Meta AI glasses in the US",
+    "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+   }
+  ],
+  "script": "今天是2026年12月17日，歡迎收聽AI科技新聞。首先，美國有四個州對多家大型AI公司提起訴訟，對象包括OpenAI、Anthropic、Google、Meta和SpaceX，目的是阻止越來越強大的AI模型開發，認為這些技術對公共安全構成威脅。這四位州檢察長表示，他們不需要等待新的立法，而是援引長期存在的過失責任與公共妨害等法律來處理。同時，OpenAI與Anthropic的前研究員也提出宣誓證詞，指控商業壓力、員工的財務誘因以及激烈競爭，讓這兩家公司放寬了自身的安全標準，引發外界質疑它們是否有能力自我監督。接著看資安領域，Google推出首款專門的前沿資安模型Titanium。Google表示，這個模型能力強大，已協助研究人員在關鍵系統中找出零時差漏洞。另外，Google與美國聯邦貿易委員會達成十億美元的和解，將允許學校管理者選擇沒有AI功能的搜尋版本。Google先前曾聲稱，AI和搜尋整合得太深，無法讓學校單獨關閉AI功能，如今立場已經改變。最後是Meta的消息，Meta的Muse助理現在可以生成圖片和影片，並分享到Meta旗下的各個應用程式，有媒體提醒，假期期間可能會出現大量粗製濫造的AI內容。此外，Muse也開始以測試版形式登上美國的Meta AI智慧眼鏡，使用者可以設定自訂喚醒詞，存取連結的應用程式與服務，並在不同裝置之間延續對話。以上就是今天的AI科技新聞，感謝您的收聽，我們明天見。"
+ },
+ {
+  "file": "ai_en.m4a",
+  "title": "AI Tech News (English) - 2026-12-17",
+  "lang": "en",
+  "hms": "08:35:30",
+  "duration": 75,
+  "length": 623390,
+  "headlines": [
+   {
+    "title_zh": "四州起訴AI巨頭，要求停止「超危險」的AI開發",
+    "title_en": "States sue AI giants to halt 'ultrahazardous' AI development",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
+   },
+   {
+    "title_zh": "前研究員指控OpenAI與Anthropic為競爭放寬安全標準",
+    "title_en": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+    "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+   },
+   {
+    "title_zh": "Google推出首款前沿資安模型Titanium",
+    "title_en": "Google launches Titanium, its first dedicated frontier cyber model",
+    "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+   },
+   {
+    "title_zh": "與FTC達成十億美元和解後，Google將允許學校關閉搜尋中的AI功能",
+    "title_en": "Google will let schools switch off AI in Search after $1B FTC settlement",
+    "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+   },
+   {
+    "title_zh": "Meta的Muse現可生成圖片與影片，並登上美國AI眼鏡",
+    "title_en": "Meta's Muse can now make images and videos, and arrives on Meta AI glasses in the US",
+    "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+   }
+  ],
+  "script": "It's December 17, 2026, and this is AI Tech News. Four states are suing major AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, to halt development of increasingly powerful models they call a threat to public safety. The attorneys general say they don't need new laws, invoking long-standing negligence and public nuisance statutes instead. Adding to the pressure, sworn statements from former OpenAI and Anthropic researchers allege that commercial pressure, financial incentives, and fierce competition led the companies to bend their own safety standards. On the security front, Google launched Titanium, its first dedicated frontier cyber model, which the company says helped researchers uncover zero-day vulnerabilities in critical systems. Google also agreed to let schools switch off AI features in Search following a one billion dollar settlement with the Federal Trade Commission, reversing its earlier claim that the two were too deeply integrated to separate. Finally, Meta's Muse agent can now generate images and videos to share across Meta's apps, and it is rolling out in beta on Meta's AI glasses in the US, with a custom wake word and conversations that continue across devices. That's all for today's AI Tech News."
+ },
+ {
+  "file": "intl_zh.m4a",
+  "title": "國際新聞（繁中） - 2026-12-17",
+  "lang": "zh",
+  "hms": "08:40:00",
+  "duration": 102,
+  "length": 849528,
+  "headlines": [
+   {
+    "title_zh": "川普在期限前幾分鐘否決艾普斯坦檔案法案",
+    "title_en": "Trump vetoes Epstein files bill minutes before deadline",
+    "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "以色列砲火誤擊敘利亞南部聯合國陣地，四名維和人員喪生",
+    "title_en": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+    "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "美國特使庫許納與威特科夫出席烏俄最大規模戰俘交換",
+    "title_en": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+    "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "美國最高法院將審理卡羅爾控告川普誹謗案判決",
+    "title_en": "US Supreme Court to review E Jean Carroll judgement against Trump",
+    "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "印美宣布5000億美元貿易協定，關鍵細節仍不明",
+    "title_en": "India-US trade deal: What do both sides gain from the $500bn pact?",
+    "link": "https://www.bbc.co.uk/news/articles/cmge3ld1vvxdo?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "今天是2026年12月17日，歡迎收聽國際新聞。首先來看美國。美國總統川普在午夜期限前幾分鐘，否決了一項有關艾普斯坦檔案的法案。這項法案如果生效，將強制川普政府公開更多與已故性犯罪者艾普斯坦相關的檔案，並讓受害者有權取得與自身相關的完整紀錄，包括聯邦調查局的報告。接著是中東。根據聯合國機構表示，敘利亞南部戈蘭高地的一處聯合國陣地遭到以色列砲火擊中，造成四名來自尼泊爾的維和人員喪生。以色列軍方表示，這次砲擊是誤擊。再來看烏俄戰爭。烏克蘭與俄羅斯在週二到週三期間，於白俄羅斯交換了超過兩千名戰俘，這是俄羅斯開戰以來規模最大的一次戰俘交換。美國特使庫許納與威特科夫也到場出席。另外，美國最高法院將審理作家卡羅爾控告川普誹謗案的判決。川普在2024年被判須支付卡羅爾8300萬美元，作為誹謗她的賠償。最後是經貿消息。印度與美國宣布達成一項規模高達5000億美元的貿易協定，不過在關稅、市場准入以及雙方實際利益等關鍵細節上，目前仍然不明朗，外界持續關注後續發展。以上是今天的國際新聞，感謝您的收聽，我們明天再見。"
+ },
+ {
+  "file": "intl_en.m4a",
+  "title": "International News (English) - 2026-12-17",
+  "lang": "en",
+  "hms": "08:40:30",
+  "duration": 67,
+  "length": 555415,
+  "headlines": [
+   {
+    "title_zh": "川普在期限前幾分鐘否決艾普斯坦檔案法案",
+    "title_en": "Trump vetoes Epstein files bill minutes before deadline",
+    "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "以色列砲火誤擊敘利亞南部聯合國陣地，四名維和人員喪生",
+    "title_en": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+    "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "美國特使庫許納與威特科夫出席烏俄最大規模戰俘交換",
+    "title_en": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+    "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "美國最高法院將審理卡羅爾控告川普誹謗案判決",
+    "title_en": "US Supreme Court to review E Jean Carroll judgement against Trump",
+    "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "印美宣布5000億美元貿易協定，關鍵細節仍不明",
+    "title_en": "India-US trade deal: What do both sides gain from the $500bn pact?",
+    "link": "https://www.bbc.co.uk/news/articles/cmge3ld1vvxdo?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "Today is December 17, 2026, and this is International News. US President Donald Trump has vetoed a bill minutes before the midnight deadline that would have compelled his administration to release more files connected to the late sex offender Jeffrey Epstein. The bill would also have given victims the right to obtain full records about themselves, including FBI reports. In southern Syria, four Nepalese UN peacekeepers were killed when Israeli artillery fire hit a UN position in the Golan Heights. The Israeli military says the strike was inadvertent. In Belarus, more than 2,000 prisoners of war were exchanged between Ukraine and Russia on Tuesday and Wednesday, the largest swap since the war began. US envoys Jared Kushner and Steve Witkoff attended. The US Supreme Court has agreed to review the judgement ordering Trump to pay 83 million dollars to writer E Jean Carroll for defaming her, a ruling issued in 2024. And India and the United States have announced a 500 billion dollar trade deal, though key details on tariffs, market access and benefits remain unclear. That's International News for today. Thank you for listening."
+ }
+]

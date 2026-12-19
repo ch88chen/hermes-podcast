@@ -1,0 +1,146 @@
+[
+ {
+  "file": "ai_zh.m4a",
+  "title": "AI 科技新聞（繁中） - 2026-12-06",
+  "lang": "zh",
+  "hms": "08:35:00",
+  "duration": 109,
+  "length": 903664,
+  "headlines": [
+   {
+    "title_zh": "OpenAI 與 Anthropic 發現網路加密弱點，稱「非立即威脅」",
+    "title_en": "OpenAI and Anthropic say newfound cryptography vulnerabilities 'aren't an immediate threat'",
+    "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+   },
+   {
+    "title_zh": "黃仁勳國會閉門作證，百餘次表示「不記得」",
+    "title_en": "Jensen Huang does not recall",
+    "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+   },
+   {
+    "title_zh": "OpenAI 年化營收傳約 500 億美元",
+    "title_en": "OpenAI's annualized revenue reportedly hovers at $50B",
+    "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+   },
+   {
+    "title_zh": "台積電再加碼 1000 億美元投資亞利桑那廠",
+    "title_en": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+    "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+   },
+   {
+    "title_zh": "YouTube 將「完全 AI」音樂排除於訂閱分潤之外",
+    "title_en": "YouTube says it's cutting off 'fully AI' tracks from subscription payouts",
+    "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+   }
+  ],
+  "script": "今天是 2026 年 12 月 6 日，歡迎收聽 AI 科技新聞。首先，OpenAI 與 Anthropic 發布聯合聲明，表示雙方各自發現了支撐網路安全的加密技術存在弱點，而且這些缺陷深植於現行加密系統的數學基礎之中。兩家公司說，已第一時間向美國政府通報，並承認自己就是先前被提及的前沿公司。據報導，這項研究曾讓聯邦安全機構拉響警報，不過兩家公司強調，這些漏洞並不構成立即威脅。接著是輝達。執行長黃仁勳在國會閉門作證時，總共說了一百三十八次「我不記得」，以及一百二十二次「我不知道」。另一方面，輝達在向美國證管會提交的文件中，解釋季報延遲的原因，直指公司高層的領導風氣出了問題，而針對黃仁勳的調查仍在持續。再來看 OpenAI 的財務狀況。據報導，OpenAI 的年化營收大約維持在五百億美元，本季營收表現持平。公司表示，旗下兩款新的前沿模型出現計費問題，而廣告營收則可能正在改善。半導體方面，由於市場對晶片需求孔急，台積電宣布將再投入一千億美元，擴大位於美國亞利桑那州的新晶圓廠。最後是音樂產業。YouTube 表示，將把完全由 AI 生成的音樂排除在訂閱收益分潤之外，不過並未下架這類作品，也沒有全面取消它們的營利資格。以上就是今天的 AI 科技新聞，感謝您的收聽，我們明天見。"
+ },
+ {
+  "file": "ai_en.m4a",
+  "title": "AI Tech News (English) - 2026-12-06",
+  "lang": "en",
+  "hms": "08:35:30",
+  "duration": 75,
+  "length": 622593,
+  "headlines": [
+   {
+    "title_zh": "OpenAI 與 Anthropic 發現網路加密弱點，稱「非立即威脅」",
+    "title_en": "OpenAI and Anthropic say newfound cryptography vulnerabilities 'aren't an immediate threat'",
+    "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+   },
+   {
+    "title_zh": "黃仁勳國會閉門作證，百餘次表示「不記得」",
+    "title_en": "Jensen Huang does not recall",
+    "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+   },
+   {
+    "title_zh": "OpenAI 年化營收傳約 500 億美元",
+    "title_en": "OpenAI's annualized revenue reportedly hovers at $50B",
+    "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+   },
+   {
+    "title_zh": "台積電再加碼 1000 億美元投資亞利桑那廠",
+    "title_en": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+    "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+   },
+   {
+    "title_zh": "YouTube 將「完全 AI」音樂排除於訂閱分潤之外",
+    "title_en": "YouTube says it's cutting off 'fully AI' tracks from subscription payouts",
+    "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+   }
+  ],
+  "script": "Today is December 6, 2026, and this is AI Tech News. OpenAI and Anthropic released a joint statement saying they separately identified weaknesses in the cryptography underlying internet security, flaws baked into the mathematics itself. They disclosed them to the US government and say the vulnerabilities are not an immediate threat, though the research reportedly alarmed federal security agencies. At Nvidia, CEO Jensen Huang said I do not recall 138 times and I don't know 122 times during closed door congressional testimony. Meanwhile, in an SEC filing explaining its late quarterly report, Nvidia pointed to a problem with the tone at the top as the probe continues. OpenAI's annualized revenue reportedly hovers around 50 billion dollars. Revenue was said to be flat for the quarter, with the company citing a billing issue with its two new frontier models, while ad revenue may be improving. TSMC is pouring another 100 billion dollars into its new Arizona chip factory as demand for chips keeps surging. And YouTube says fully AI generated tracks will be cut off from subscription payouts, though it stopped short of removing or fully demonetizing AI music. That's all for today's AI Tech News. Thanks for listening."
+ },
+ {
+  "file": "intl_zh.m4a",
+  "title": "國際新聞（繁中） - 2026-12-06",
+  "lang": "zh",
+  "hms": "08:40:00",
+  "duration": 106,
+  "length": 875672,
+  "headlines": [
+   {
+    "title_zh": "以色列稱空襲加薩鎖定哈瑪斯軍事首領",
+    "title_en": "Israel says it targeted Hamas military chief in overnight Gaza strike",
+    "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "美軍以槍決處決胡德堡槍擊案兇手",
+    "title_en": "US military executes Fort Hood attacker by firing squad",
+    "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "美軍戰機於荷莫茲海峽墜落，飛行員獲救",
+    "title_en": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+    "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "巴基斯坦礦場遭武裝分子攻擊，八死含三名外籍人士",
+    "title_en": "Three foreigners among eight killed in militant attack on Pakistan mine",
+    "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "中國高速公路隧道火災釀26死",
+    "title_en": "Highway tunnel fire in China kills 26, state media reports",
+    "link": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "今天是二零二六年十二月六日，歡迎收聽國際新聞。首先來看中東。以色列表示，昨晚對加薩市發動空襲，目標是哈瑪斯軍事部門首領納菲茲薩比赫，他是加薩戰爭爆發以來哈瑪斯軍事部門的第五任首領。以方宣稱已將他擊斃，但目前仍無法確認他是否身亡。加薩當地希法醫院消息人士指出，這次針對住宅大樓的空襲至少造成四人死亡。接著是美國。美軍以槍決方式，處決了胡德堡槍擊案兇手尼達爾哈山。這是美軍自一九六一年以來首次執行死刑，此案歷經多年法律攻防。哈山在十七年前於德州胡德堡陸軍基地殺害了十三名手無寸鐵的軍人。國防部長赫格塞斯形容這次處決是正義的實現。另外，一架美軍戰鬥機在荷莫茲海峽墜落，飛行員已經獲救。美國總統川普表示，飛行員狀況非常好，但也坦言沒有人確切知道飛機發生了什麼事。在南亞，巴基斯坦俾路支省的雷科迪克礦業計畫遭到武裝分子攻擊，造成八人死亡，其中包括三名外籍人士和五名巴基斯坦人，另有數十人一度遭挾持為人質。最後是中國。根據官方媒體報導，南方一個省份的高速公路隧道內，一輛貨車起火，釀成二十六人死亡的慘劇。以上是今天的國際新聞，感謝您的收聽。"
+ },
+ {
+  "file": "intl_en.m4a",
+  "title": "International News (English) - 2026-12-06",
+  "lang": "en",
+  "hms": "08:40:30",
+  "duration": 67,
+  "length": 556280,
+  "headlines": [
+   {
+    "title_zh": "以色列稱空襲加薩鎖定哈瑪斯軍事首領",
+    "title_en": "Israel says it targeted Hamas military chief in overnight Gaza strike",
+    "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "美軍以槍決處決胡德堡槍擊案兇手",
+    "title_en": "US military executes Fort Hood attacker by firing squad",
+    "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "美軍戰機於荷莫茲海峽墜落，飛行員獲救",
+    "title_en": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+    "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "巴基斯坦礦場遭武裝分子攻擊，八死含三名外籍人士",
+    "title_en": "Three foreigners among eight killed in militant attack on Pakistan mine",
+    "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "中國高速公路隧道火災釀26死",
+    "title_en": "Highway tunnel fire in China kills 26, state media reports",
+    "link": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "It's December 6th, 2026, and this is International News. Israel says it targeted Nafiz Sabih, the head of Hamas's military wing, in an overnight strike on Gaza City. Israel claims he was killed, though this has not been independently confirmed. A hospital source says at least four people died in the attack on a residential building. In the United States, the military has executed Fort Hood gunman Nidal Hasan by firing squad, its first execution since 1961. Hasan killed 13 unarmed personnel at the Texas base 17 years ago. Defense Secretary Pete Hegseth called the execution justice. Also, a US fighter jet went down in the Strait of Hormuz. The pilot was rescued, and President Trump says he is in great shape, adding that nobody knows exactly what happened to the plane. In Pakistan, militants attacked the Reko Diq mining project in Balochistan, killing eight people, including three foreigners, and holding dozens more hostage. And in southern China, state media report that a lorry fire inside a highway tunnel killed 26 people. That's International News for today."
+ }
+]

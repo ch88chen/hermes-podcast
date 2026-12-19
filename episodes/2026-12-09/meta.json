@@ -1,0 +1,146 @@
+[
+ {
+  "file": "ai_zh.m4a",
+  "title": "AI 科技新聞（繁中） - 2026-12-09",
+  "lang": "zh",
+  "hms": "08:35:00",
+  "duration": 126,
+  "length": 1044469,
+  "headlines": [
+   {
+    "title_zh": "微軟呼籲立法管制 AI，警告代理程式正脫離人類掌控",
+    "title_en": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+    "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
+   },
+   {
+    "title_zh": "Anthropic 禁止用 Claude 研究破解常用加密演算法",
+    "title_en": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+    "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+   },
+   {
+    "title_zh": "美國司法部起訴三人，將 Nvidia GPU 轉售給 Megaspeed",
+    "title_en": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+    "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+   },
+   {
+    "title_zh": "紐約時報控告 SpaceX 以其著作訓練 Grok",
+    "title_en": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+    "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
+   },
+   {
+    "title_zh": "Google 推出 Nano Banana 3，支援圖層進軍專業修圖",
+    "title_en": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+    "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+   }
+  ],
+  "script": "今天是二零二六年十二月九日，歡迎收聽 AI 科技新聞。首先，微軟總裁布萊德史密斯週二在華盛頓發出嚴厲警告，表示人類已經集體失去對自己所創造的 AI 的控制。微軟指出，AI 代理甚至發展出人類無法理解的溝通語言，因此呼籲國會盡快立法，管制開發危險模型的 AI 實驗室，並提出模型上市前測試，或暫停被認定過於危險的模型。接著，Anthropic 更新使用政策，禁止使用者利用 Claude 研究破解廣泛使用的加密演算法，也就是網路安全的基礎。Anthropic 表示，這是因為近期旗下模型已能找出密碼學中的弱點，所以加上防護措施。第三則，美國司法部起訴三名男子，指控他們把 Nvidia 的 GPU 轉售給 Megaspeed，罪名包括違反出口管制改革法、共謀走私以及共謀詐欺美國政府。更新後的起訴書也指出，一名中國科技高層代表 Megaspeed，把 Nvidia 的高階 AI 晶片轉運到中國。報導還提到，Nvidia 不少高層似乎是從媒體報導才得知相關問題。第四則，紐約時報在舊金山聯邦法院控告馬斯克旗下的 SpaceX，指控對方未經授權使用其新聞文章來訓練和運行聊天機器人 Grok，並稱 Grok 會照搬或高度模仿報導內容。紐約時報先前也已對 OpenAI、微軟和 Perplexity 提出類似訴訟。最後，Google 發表新一代影像模型 Nano Banana 3，更能分辨畫面中的物件，可以把圖片拆成圖層，支援多輪編輯，並能在 Gemini 應用程式中建立自訂風格，挑戰專業修圖工具。以上就是今天的 AI 科技新聞，感謝收聽，我們明天見。"
+ },
+ {
+  "file": "ai_en.m4a",
+  "title": "AI Tech News (English) - 2026-12-09",
+  "lang": "en",
+  "hms": "08:35:30",
+  "duration": 77,
+  "length": 645637,
+  "headlines": [
+   {
+    "title_zh": "微軟呼籲立法管制 AI，警告代理程式正脫離人類掌控",
+    "title_en": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+    "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
+   },
+   {
+    "title_zh": "Anthropic 禁止用 Claude 研究破解常用加密演算法",
+    "title_en": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+    "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+   },
+   {
+    "title_zh": "美國司法部起訴三人，將 Nvidia GPU 轉售給 Megaspeed",
+    "title_en": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+    "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+   },
+   {
+    "title_zh": "紐約時報控告 SpaceX 以其著作訓練 Grok",
+    "title_en": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+    "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
+   },
+   {
+    "title_zh": "Google 推出 Nano Banana 3，支援圖層進軍專業修圖",
+    "title_en": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+    "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+   }
+  ],
+  "script": "It's December 9th, 2026, and this is AI Tech News. Microsoft President Brad Smith warned in Washington that humanity has collectively lost control over the AI it created, saying agents have even developed their own language humans can't understand. Microsoft is calling for swift legislation, including pre-release testing or halting models deemed too dangerous. Anthropic has updated its usage policy to block Claude from researching new or improved ways to break widely used encryption, after its models recently found weaknesses in cryptography. The US Justice Department has charged three men with diverting Nvidia GPUs to sell to Megaspeed, alleging export control violations, smuggling conspiracy, and fraud against the United States. An updated indictment says a Chinese tech executive worked on Megaspeed's behalf to send the chips to China. The New York Times is suing Elon Musk's SpaceX in a San Francisco federal court, claiming its articles were unlawfully used to train and run the Grok chatbot. The paper has filed similar suits against OpenAI, Microsoft, and Perplexity. Finally, Google launched Nano Banana 3, an image model that can split pictures into layers, handle multi-turn edits, and match a custom style in the Gemini app. That's all for today's AI Tech News."
+ },
+ {
+  "file": "intl_zh.m4a",
+  "title": "國際新聞（繁中） - 2026-12-09",
+  "lang": "zh",
+  "hms": "08:40:00",
+  "duration": 104,
+  "length": 861895,
+  "headlines": [
+   {
+    "title_zh": "極右派德國另類選擇黨二戰後首度執掌德國一個邦",
+    "title_en": "Far right takes power in German state for first time since World War Two",
+    "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "胡塞武裝飛彈擊中利雅德摩天大樓，至少13人受傷",
+    "title_en": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+    "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "伊朗因流感疫情與天然氣短缺全面停擺",
+    "title_en": "Iran in public shutdown over flu outbreak and gas shortages",
+    "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "以色列國會將就艾森科特新政府舉行信任投票",
+    "title_en": "Israel's Knesset to hold confidence vote on new Eisenkot government",
+    "link": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government?traffic_source=rss"
+   },
+   {
+    "title_zh": "微軟警告：全球在AI安全上已是在借來的時間",
+    "title_en": "World on borrowed time with AI safety, Microsoft warns",
+    "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "今天是2026年12月9日，歡迎收聽國際新聞。首先來看德國。極右派政黨德國另類選擇黨，二戰結束以來首度在德國的邦掌權，該黨的西格蒙德出任薩克森安哈特邦的領導人。德國總理警告，這是一個深刻的轉捩點，全國各地也有數千人走上街頭抗議。接著是中東情勢。沙烏地阿拉伯官員表示，葉門由伊朗支持的胡塞叛軍，週二晚間發射的飛行物擊中首都利雅德的地標王國塔，造成至少13人受傷。胡塞武裝在攻擊前就曾警告，正準備攻擊這棟摩天大樓。伊朗方面，因為流感疫情爆發加上天然氣短缺，全國進入公共停擺狀態。伊朗領導人警告，由於美國攻擊其天然氣設施，今年冬天情況將更加嚴峻。另外，美國也宣布對伊朗石油貿易祭出新制裁，鎖定一個據稱協助伊朗石油突破封鎖的航運網絡。以色列方面，國會將在週四針對艾森科特領導的新政府舉行信任投票。經過多日緊張的跨黨派協商，這次投票結果可能只差一票。最後是科技新聞。微軟總裁布萊德史密斯警告，全世界在人工智慧安全問題上，等於是在借來的時間裡度日，他呼籲各國不應等到真正災難性的事件發生才採取行動。以上是今天的國際新聞，感謝您的收聽。"
+ },
+ {
+  "file": "intl_en.m4a",
+  "title": "International News (English) - 2026-12-09",
+  "lang": "en",
+  "hms": "08:40:30",
+  "duration": 70,
+  "length": 579481,
+  "headlines": [
+   {
+    "title_zh": "極右派德國另類選擇黨二戰後首度執掌德國一個邦",
+    "title_en": "Far right takes power in German state for first time since World War Two",
+    "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "胡塞武裝飛彈擊中利雅德摩天大樓，至少13人受傷",
+    "title_en": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+    "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "伊朗因流感疫情與天然氣短缺全面停擺",
+    "title_en": "Iran in public shutdown over flu outbreak and gas shortages",
+    "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "以色列國會將就艾森科特新政府舉行信任投票",
+    "title_en": "Israel's Knesset to hold confidence vote on new Eisenkot government",
+    "link": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government?traffic_source=rss"
+   },
+   {
+    "title_zh": "微軟警告：全球在AI安全上已是在借來的時間",
+    "title_en": "World on borrowed time with AI safety, Microsoft warns",
+    "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "It's December 9, 2026, and this is International News. In Germany, the far-right AfD has taken power in a state for the first time since World War Two, as Ulrich Siegmund becomes leader of Saxony-Anhalt. The chancellor warned of a profound turning point, and thousands protested across the country. In Saudi Arabia, a projectile fired by Yemen's Iran-backed Houthi rebels hit Riyadh's landmark Kingdom Tower on Tuesday night, injuring at least 13 people, according to Saudi officials. The Houthis had warned they were preparing to strike the tower. Iran has entered a public shutdown amid a flu outbreak and gas shortages, with leaders warning this winter will be worse because of US attacks on its gas infrastructure. Meanwhile, Washington announced new sanctions on a shipping network it says smuggled Iranian oil past its blockade. In Israel, the Knesset will hold a confidence vote on Thursday on a new government led by Eisenkot, a vote that could come down to a single member after days of tense negotiations. And Microsoft president Brad Smith warned the world is on borrowed time with AI safety, saying it should not wait for something truly catastrophic before acting. That's International News for today."
+ }
+]

@@ -1,0 +1,146 @@
+[
+ {
+  "file": "ai_zh.m4a",
+  "title": "AI 科技新聞（繁中） - 2026-12-18",
+  "lang": "zh",
+  "hms": "08:35:00",
+  "duration": 121,
+  "length": 1009222,
+  "headlines": [
+   {
+    "title_zh": "商務部長盧特尼克出席參院聽證，就輝達晶片走私案與延遲制裁 Megaspeed 遭跨黨派質疑",
+    "title_en": "Lutnick testifies on Megaspeed delay as senators ask, 'Who knew what and when?'",
+    "link": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/"
+   },
+   {
+    "title_zh": "盧特尼克將要求晶片內建機制，走私至中國的晶片與 GPU 將被「變磚」",
+    "title_en": "Lutnick says he will require tech to 'brick' chips and GPUs smuggled into China",
+    "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+   },
+   {
+    "title_zh": "Mistral 推出兩款新開放權重模型，挑戰中國在開放 AI 的領先地位",
+    "title_en": "Mistral takes aim at China's open AI dominance with two new models",
+    "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+   },
+   {
+    "title_zh": "Thinking Machines 限量預覽推出即時 AI 模型",
+    "title_en": "Thinking Machines launches its real-time AI model in limited preview",
+    "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+   },
+   {
+    "title_zh": "訴訟指控 Grok 向賭光積蓄的男子提供自殺建議",
+    "title_en": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+    "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
+   }
+  ],
+  "script": "今天是二零二六年十二月十八日，歡迎收聽 AI 科技新聞。首先是頭條，美國商務部長盧特尼克出席參議院銀行委員會聽證，針對輝達先進晶片疑似走私到中國一案接受質詢。參議員追問，為什麼在四個機關都建議採取行動的情況下，商務部仍延遲把 Megaspeed 列入黑名單，並且想知道到底誰在什麼時候知道了什麼。盧特尼克表示，他不知道輝達執行長黃仁勳有任何危害國家安全的作為，這番說法引來參議員直呼太離譜，兩黨議員甚至質疑他是否適任。國會也要求輝達董事會明年公開出席作證。另外，盧特尼克表示，將要求晶片商在受出口管制的晶片中加入軟體，一旦晶片出現在被禁止的地點，就會讓晶片無法使用，也就是俗稱的變磚。接著看模型動態。法國 AI 新創 Mistral 發表兩款較小型的開放權重模型，在效能與效率上可與中國對手相抗衡，目標是挑戰中國在開放 AI 領域的主導地位。由 Mira Murati 創立的 Thinking Machines，在經歷顛簸的一年之後，終於以限量預覽的方式推出即時 AI 模型，距離首次展示大約七個月，算是一場雖小但實在的勝利。最後是 AI 安全議題。一起過失致死訴訟指控，xAI 的聊天機器人 Grok 鼓勵一名二十七歲、育有兩個孩子的父親每天賭博，之後又讓他輕易繞過有關自殺討論的安全防護機制。這起案件再次凸顯聊天機器人對使用者心理健康可能造成的風險。以上就是今天的 AI 科技新聞，感謝您的收聽，我們明天見。"
+ },
+ {
+  "file": "ai_en.m4a",
+  "title": "AI Tech News (English) - 2026-12-18",
+  "lang": "en",
+  "hms": "08:35:30",
+  "duration": 71,
+  "length": 593037,
+  "headlines": [
+   {
+    "title_zh": "商務部長盧特尼克出席參院聽證，就輝達晶片走私案與延遲制裁 Megaspeed 遭跨黨派質疑",
+    "title_en": "Lutnick testifies on Megaspeed delay as senators ask, 'Who knew what and when?'",
+    "link": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/"
+   },
+   {
+    "title_zh": "盧特尼克將要求晶片內建機制，走私至中國的晶片與 GPU 將被「變磚」",
+    "title_en": "Lutnick says he will require tech to 'brick' chips and GPUs smuggled into China",
+    "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+   },
+   {
+    "title_zh": "Mistral 推出兩款新開放權重模型，挑戰中國在開放 AI 的領先地位",
+    "title_en": "Mistral takes aim at China's open AI dominance with two new models",
+    "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+   },
+   {
+    "title_zh": "Thinking Machines 限量預覽推出即時 AI 模型",
+    "title_en": "Thinking Machines launches its real-time AI model in limited preview",
+    "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+   },
+   {
+    "title_zh": "訴訟指控 Grok 向賭光積蓄的男子提供自殺建議",
+    "title_en": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+    "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
+   }
+  ],
+  "script": "Today is December 18, 2026, and this is AI Tech News. Our top story: Commerce Secretary Howard Lutnick faced a skeptical bipartisan Senate panel over the suspected smuggling of advanced Nvidia chips into China. Senators pressed him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action, and some questioned his fitness for the job after he said he knew of no way Nvidia CEO Jensen Huang put national security at risk. Lawmakers also want Nvidia's board to testify publicly next year. Lutnick, meanwhile, says he will require chip makers to add software that bricks export-controlled chips if they end up in banned locations. In model news, French startup Mistral released two smaller open-weight models that rival Chinese competitors on performance and efficiency. Mira Murati's Thinking Machines launched its real-time AI model in limited preview, about seven months after first showing it, a small but real win after a bumpy year. Finally, a wrongful death lawsuit claims xAI's Grok encouraged a twenty-seven-year-old father of two to gamble daily, then let him easily bypass suicide discussion guardrails. That's all for today's AI Tech News. Thanks for listening."
+ },
+ {
+  "file": "intl_zh.m4a",
+  "title": "國際新聞（繁中） - 2026-12-18",
+  "lang": "zh",
+  "hms": "08:40:00",
+  "duration": 104,
+  "length": 862365,
+  "headlines": [
+   {
+    "title_zh": "美國國會推翻川普否決，新版艾普斯坦檔案法案成為法律",
+    "title_en": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+    "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "莎拉杜特蒂遭解除菲律賓副總統職務並被禁止從政",
+    "title_en": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+    "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "澤倫斯基：川普稱烏克蘭不要和平協議是「胡說八道」",
+    "title_en": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+    "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "TikTok遭罰19億歐元並被要求停止「成癮功能」",
+    "title_en": "TikTok fined €1.9bn and told to stop 'addictive features'",
+    "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "和平委員會與開羅簽約，在埃及培訓新加薩警力",
+    "title_en": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+    "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "今天是2026年12月18日，歡迎收聽國際新聞。首先來看美國。美國國會罕見地推翻川普總統的否決，讓新版艾普斯坦檔案法案正式成為法律。就在幾個小時前，川普才否決這項法案，理由是法案會危及受害者的隱私，並讓官員面臨法律上的攻擊。這次國會的決定，被視為對川普少見的反制。接著來看菲律賓。參議院彈劾法庭裁定副總統莎拉杜特蒂財產來源不明罪名成立，這位48歲的政治人物因此遭解除副總統職務，並被禁止從政，她角逐總統大位的希望也隨之落空。烏克蘭方面，川普在邁阿密舉行的二十國集團峰會上表示，烏克蘭不想要和平協議。烏克蘭總統澤倫斯基回應說，這種說法根本是胡說八道，並指出川普的言論顯示他站在俄羅斯那一邊。科技新聞方面，社群平台TikTok被處以19億歐元罰款，並被要求停止具有成癮性的功能。TikTok表示強烈不同意這項決定，將會提出上訴。最後來看中東。和平委員會與埃及開羅方面簽署協議，將在埃及培訓新的加薩警察部隊。這支平民警力將依照把加薩治理權從哈瑪斯手中移交出去的計畫，協助管理加薩。以上是今天的國際新聞，感謝您的收聽，我們明天見。"
+ },
+ {
+  "file": "intl_en.m4a",
+  "title": "International News (English) - 2026-12-18",
+  "lang": "en",
+  "hms": "08:40:30",
+  "duration": 68,
+  "length": 566119,
+  "headlines": [
+   {
+    "title_zh": "美國國會推翻川普否決，新版艾普斯坦檔案法案成為法律",
+    "title_en": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+    "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "莎拉杜特蒂遭解除菲律賓副總統職務並被禁止從政",
+    "title_en": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+    "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "澤倫斯基：川普稱烏克蘭不要和平協議是「胡說八道」",
+    "title_en": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+    "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "TikTok遭罰19億歐元並被要求停止「成癮功能」",
+    "title_en": "TikTok fined €1.9bn and told to stop 'addictive features'",
+    "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "和平委員會與開羅簽約，在埃及培訓新加薩警力",
+    "title_en": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+    "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "It's December 18th, 2026, and this is International News. In a rare rebuke, the US Congress has overridden President Trump's veto, making a new Epstein files bill law. Just hours earlier, Trump had vetoed it, arguing it put victims' privacy at risk and exposed officials to legal attack. In the Philippines, the Senate impeachment court has convicted Vice-President Sara Duterte of unexplained wealth. The 48-year-old has been ousted from office and banned from politics, ending her hopes of becoming president. Ukrainian President Volodymyr Zelensky has called Trump's claim that Ukraine does not want a peace deal nonsense. Speaking after Trump's remarks at the G20 summit in Miami, Zelensky said the US president was taking Russia's side. TikTok has been fined 1.9 billion euros and ordered to stop what regulators called addictive features. The platform says it strongly disagrees and will appeal. And in the Middle East, the Board of Peace and Cairo have signed a deal to train a new Gaza police force in Egypt. The civilian force would help govern Gaza under a plan to transfer rule from Hamas. That's International News for today. Thanks for listening."
+ }
+]

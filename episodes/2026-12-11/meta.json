@@ -1,0 +1,146 @@
+[
+ {
+  "file": "ai_zh.m4a",
+  "title": "AI 科技新聞（繁中） - 2026-12-11",
+  "lang": "zh",
+  "hms": "08:35:00",
+  "duration": 106,
+  "length": 877831,
+  "headlines": [
+   {
+    "title_zh": "黃仁勳提出防堵輝達晶片走私計畫，將保留 AI 雲端系統所有權",
+    "title_en": "Jensen Huang says Nvidia will 'retain ownership' of AI cloud systems to combat chip smuggling",
+    "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+   },
+   {
+    "title_zh": "輝達緊縮效應擴大，Nscale 暫停為 Anthropic 興建的資料中心",
+    "title_en": "Nscale's Anthropic data center on hold as Nvidia's austerity bites",
+    "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+   },
+   {
+    "title_zh": "Google 工程師因「魯莽的 AI 開發步調」公開辭職",
+    "title_en": "Google engineer resigns over 'reckless pace of AI development'",
+    "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+   },
+   {
+    "title_zh": "華倫參議員磨刀霍霍，準備嚴管 AI 產業",
+    "title_en": "Elizabeth Warren is sharpening her knives for the AI industry",
+    "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
+   },
+   {
+    "title_zh": "Windows 重大漏洞遭大規模利用，駭客群起攻擊",
+    "title_en": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+    "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
+   }
+  ],
+  "script": "今天是二零二六年十二月十一日，歡迎收聽 AI 科技新聞。首先來看輝達。執行長黃仁勳本月第三度到美國國會作證，他在為眾議院情報委員會閉門聽證準備的發言中表示，輝達將對提供給區域雲端業者的電腦系統保留所有權，藉此防堵晶片走私。不過市場似乎不太買單，黃仁勳在十一月二十三日受到英雄式歡迎後帶動的股價漲幅，不到三週已經幾乎全數回吐。輝達的緊縮效應也開始外溢。資料中心業者 Nscale 表示，正在為 Anthropic 興建的一座資料中心將暫停施工，顯示 AI 基礎建設熱潮出現降溫跡象。接著是 Google 的內部風波。在公司服務十四年的工程師 Jeff Klingner 公開辭職，他批評 Google 背離了過去不開發 AI 武器的立場，也不滿公司魯莽的 AI 開發步調。政策方面，即將接任參議院銀行委員會主席的民主黨參議員伊莉莎白華倫，準備運用她的權力來約束 AI 產業。她表示，企業和高層不應該逃避 AI 模型造成傷害的民事與刑事責任，甚至不排除以坐牢來施壓。最後是資安警訊。一個名為 NemesIIS 的 Windows 重大漏洞，正遭到數十個攻擊者大規模利用，已有數千個組織受害，而且很多單位可能根本還不知道自己中招，建議企業盡快檢查系統。以上就是今天的 AI 科技新聞，感謝您的收聽，我們明天見。"
+ },
+ {
+  "file": "ai_en.m4a",
+  "title": "AI Tech News (English) - 2026-12-11",
+  "lang": "en",
+  "hms": "08:35:30",
+  "duration": 72,
+  "length": 603825,
+  "headlines": [
+   {
+    "title_zh": "黃仁勳提出防堵輝達晶片走私計畫，將保留 AI 雲端系統所有權",
+    "title_en": "Jensen Huang says Nvidia will 'retain ownership' of AI cloud systems to combat chip smuggling",
+    "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+   },
+   {
+    "title_zh": "輝達緊縮效應擴大，Nscale 暫停為 Anthropic 興建的資料中心",
+    "title_en": "Nscale's Anthropic data center on hold as Nvidia's austerity bites",
+    "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+   },
+   {
+    "title_zh": "Google 工程師因「魯莽的 AI 開發步調」公開辭職",
+    "title_en": "Google engineer resigns over 'reckless pace of AI development'",
+    "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+   },
+   {
+    "title_zh": "華倫參議員磨刀霍霍，準備嚴管 AI 產業",
+    "title_en": "Elizabeth Warren is sharpening her knives for the AI industry",
+    "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
+   },
+   {
+    "title_zh": "Windows 重大漏洞遭大規模利用，駭客群起攻擊",
+    "title_en": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+    "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
+   }
+  ],
+  "script": "It's December 11, 2026, and this is AI Tech News. Nvidia CEO Jensen Huang, testifying in Congress for the third time this month, says Nvidia will retain ownership of the computer systems it supplies to regional cloud providers, a new policy aimed at stopping chip smuggling. Meanwhile, Nvidia's stock has given back virtually all the gains from Huang's hero's welcome in late November. Nvidia's austerity is also rippling outward. Nscale says it is halting construction on a data center being built for Anthropic. At Google, engineer Jeff Klingner has publicly resigned after fourteen years, citing the company's break with its stance on building AI weapons and what he calls the reckless pace of AI development. In Washington, Senator Elizabeth Warren, the incoming chair of the Senate Banking Committee, says companies and executives should not escape civil and criminal accountability for harms their AI models cause, even raising the threat of prison. Finally, a security warning. A critical Windows vulnerability known as NemesIIS is under mass exploitation by dozens of adversaries. Thousands of organizations have already been hit, and many may not even know it. That's all for today's AI Tech News. Thanks for listening."
+ },
+ {
+  "file": "intl_zh.m4a",
+  "title": "國際新聞（繁中） - 2026-12-11",
+  "lang": "zh",
+  "hms": "08:40:00",
+  "duration": 119,
+  "length": 989057,
+  "headlines": [
+   {
+    "title_zh": "基輔市中心汽車炸彈爆炸，三名烏克蘭高階軍官喪生",
+    "title_en": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+    "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "川普祝賀以色列新總理艾森科特，納坦雅胡誓言繼續奮戰",
+    "title_en": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+    "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "黃仁勳證詞激怒美國議員，儘管承諾改革輝達晶片銷售",
+    "title_en": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+    "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "卡尼：加拿大悄悄建立首個對外情報機構",
+    "title_en": "Canada has been quietly building its first ever foreign spy service, Carney says",
+    "link": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "印度特倫甘納邦全力防堵致命立百病毒擴散",
+    "title_en": "Indian state races to fight spread of deadly Nipah virus",
+    "link": "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "今天是2026年12月11日，歡迎收聽國際新聞。首先關注烏克蘭。基輔市中心發生汽車炸彈爆炸，造成多名烏克蘭高階軍事人物喪生，其中包括准將瑟爾琴科，他是十二年來陣亡位階最高的烏克蘭軍人。半島電視台報導，這起爆炸共造成四人死亡、一人受傷，警方已展開大規模調查。接著來看以色列。前軍方首長艾森科特正式接任總理，取代納坦雅胡，並誓言要改變國家方向；納坦雅胡則表示將繼續奮戰。美國總統川普致電祝賀，並邀請艾森科特訪問白宮。不過，就在新政府上任之際，以色列軍隊在加薩與約旦河西岸發動致命攻擊，外界擔心領導人更替，恐怕難以改善當地局勢。在美國，輝達執行長黃仁勳到國會作證，雖然承諾全面改革晶片銷售方式，仍引發議員不滿。就在幾天前，他才承認輝達的人工智慧晶片曾被走私到中國，加深了國家安全方面的疑慮。加拿大方面，總理卡尼表示，加拿大一直在悄悄建立首個對外情報機構。加拿大是七大工業國中，唯一沒有類似美國中情局或英國軍情六處機構的國家，過去主要仰賴盟友提供情報。分析人士認為，與川普政府關係緊張，促使渥太華降低對美國情報的依賴。最後來看印度。特倫甘納邦正全力對抗致命的立百病毒擴散，目前至少已有五人死亡，將近七百人被隔離。以上是今天的國際新聞，感謝您的收聽。"
+ },
+ {
+  "file": "intl_en.m4a",
+  "title": "International News (English) - 2026-12-11",
+  "lang": "en",
+  "hms": "08:40:30",
+  "duration": 76,
+  "length": 636402,
+  "headlines": [
+   {
+    "title_zh": "基輔市中心汽車炸彈爆炸，三名烏克蘭高階軍官喪生",
+    "title_en": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+    "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "川普祝賀以色列新總理艾森科特，納坦雅胡誓言繼續奮戰",
+    "title_en": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+    "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "黃仁勳證詞激怒美國議員，儘管承諾改革輝達晶片銷售",
+    "title_en": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+    "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "卡尼：加拿大悄悄建立首個對外情報機構",
+    "title_en": "Canada has been quietly building its first ever foreign spy service, Carney says",
+    "link": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "印度特倫甘納邦全力防堵致命立百病毒擴散",
+    "title_en": "Indian state races to fight spread of deadly Nipah virus",
+    "link": "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "It's December 11th, 2026, and this is International News. A car bomb in central Kyiv has killed senior Ukrainian military figures, including Brigadier General Serhiy Sirchenko, the highest-ranking Ukrainian soldier killed in 12 years. Al Jazeera reports four people died in the blast, prompting a major police investigation. In Israel, Gadi Eisenkot has taken office as prime minister after ousting Benjamin Netanyahu, who vows to fight on. US President Donald Trump congratulated Eisenkot and invited him to the White House. Meanwhile, Israel launched deadly attacks in Gaza and the West Bank, raising doubts the leadership change will improve the situation on the ground. In Washington, Nvidia chief Jensen Huang angered US lawmakers with his testimony, despite promising to overhaul the company's chip sales. It comes days after he admitted Nvidia's AI chips were smuggled into China. Canadian Prime Minister Mark Carney says Canada has quietly been building its first foreign spy service. It is the only G7 nation without one, and analysts say strained ties with the US are a factor. And in India, Telangana state is racing to contain the deadly Nipah virus. At least five people have died and nearly 700 are in quarantine. That's International News for today."
+ }
+]

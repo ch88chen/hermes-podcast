@@ -1,0 +1,146 @@
+[
+ {
+  "file": "ai_zh.m4a",
+  "title": "AI 科技新聞（繁中） - 2026-12-15",
+  "lang": "zh",
+  "hms": "08:35:00",
+  "duration": 99,
+  "length": 819027,
+  "headlines": [
+   {
+    "title_zh": "Anthropic 調查近 49 萬名 Claude 使用者：最大訴求是 AI 安全",
+    "title_en": "Claude users' biggest request is AI safety",
+    "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+   },
+   {
+    "title_zh": "出版商指控 Meta 策劃大規模掃描書籍計畫訓練 AI",
+    "title_en": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+    "link": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning"
+   },
+   {
+    "title_zh": "研究發現俄羅斯方塊等電玩可阻礙 AI 網路攻擊",
+    "title_en": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+    "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+   },
+   {
+    "title_zh": "Stack Overflow 執行長堅稱平台沒有走向衰亡",
+    "title_en": "Stack Overflow's boss insists it isn't dying",
+    "link": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex"
+   },
+   {
+    "title_zh": "網路流傳的 AI 維京人影片背後另有隱情",
+    "title_en": "There's more to the AI viking slop that's circulating the internet",
+    "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
+   }
+  ],
+  "script": "今天是 2026 年 12 月 15 日，歡迎收聽 AI 科技新聞。首先，Anthropic 針對四十九萬零七十四位 Claude 和 Claude Code 使用者進行調查，詢問 AI 如何影響他們的生活，以及他們對公司有什麼期待。結果顯示，使用者最大的訴求就是 AI 安全。接下來，出版商指控 Meta 曾策劃一項名為 Project Vellum 的書籍掃描計畫。根據 Politico 報導，在針對 Meta 的著作權訴訟中曝光的內部文件顯示，Meta 為了在訓練 AI 模型時避開盜版疑慮，打算購買數百萬本實體書，再用工業掃描機進行掃描，過程中書本可能因此被毀。資安方面，研究人員找到一個意想不到的工具，發現像俄羅斯方塊這類電玩遊戲，竟然能夠阻礙 AI 驅動的網路攻擊，為對抗日益嚴重的威脅提供新思路。再來，Stack Overflow 執行長 Prashanth Chandrasekar 堅稱平台並沒有走向衰亡。如今 AI 代理已經寫出大量程式碼，他也談到 AI 如何徹底改變 Stack Overflow 的定位與服務對象。最後，網路上流傳大量 AI 生成的維京人影片，觀察人士指出，這些影片呼應了長期出現在極右派政治運動周邊的維京意象，值得大家留意。以上就是今天的 AI 科技新聞，感謝您的收聽，我們明天見。"
+ },
+ {
+  "file": "ai_en.m4a",
+  "title": "AI Tech News (English) - 2026-12-15",
+  "lang": "en",
+  "hms": "08:35:30",
+  "duration": 70,
+  "length": 586330,
+  "headlines": [
+   {
+    "title_zh": "Anthropic 調查近 49 萬名 Claude 使用者：最大訴求是 AI 安全",
+    "title_en": "Claude users' biggest request is AI safety",
+    "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+   },
+   {
+    "title_zh": "出版商指控 Meta 策劃大規模掃描書籍計畫訓練 AI",
+    "title_en": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+    "link": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning"
+   },
+   {
+    "title_zh": "研究發現俄羅斯方塊等電玩可阻礙 AI 網路攻擊",
+    "title_en": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+    "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+   },
+   {
+    "title_zh": "Stack Overflow 執行長堅稱平台沒有走向衰亡",
+    "title_en": "Stack Overflow's boss insists it isn't dying",
+    "link": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex"
+   },
+   {
+    "title_zh": "網路流傳的 AI 維京人影片背後另有隱情",
+    "title_en": "There's more to the AI viking slop that's circulating the internet",
+    "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
+   }
+  ],
+  "script": "It's December 15, 2026, and this is AI Tech News. Anthropic surveyed 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company. The top request? AI safety. Next, publishers allege Meta planned a book-scanning operation called Project Vellum. According to Politico, internal documents from copyright lawsuits show Meta aimed to buy millions of physical books and run them through industrial scanners to train its AI, potentially destroying them, in an effort to avoid piracy concerns. In cybersecurity, researchers found an unusual tool against AI-powered attacks: video games like Tetris, which they say can hinder AI cyberattacks. Meanwhile, Stack Overflow CEO Prashanth Chandrasekar insists the site isn't dying, even as coding agents now write an enormous amount of code. He discussed how AI has radically changed what Stack Overflow is and who it's for. Finally, AI-generated Viking videos are spreading online, and observers note they echo Viking-inspired imagery that lingers around far-right political movements. That's all for today's AI Tech News. Thanks for listening."
+ },
+ {
+  "file": "intl_zh.m4a",
+  "title": "國際新聞（繁中） - 2026-12-15",
+  "lang": "zh",
+  "hms": "08:40:00",
+  "duration": 109,
+  "length": 906930,
+  "headlines": [
+   {
+    "title_zh": "中國甘肅地震釀61死，救難人員在嚴寒中搜救",
+    "title_en": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+    "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "以色列新內閣批准調查2023年10月7日襲擊事件",
+    "title_en": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+    "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "印度煤礦爆炸，逾50名礦工恐受困地底",
+    "title_en": "Race to find survivors as dozens feared trapped in India coal mine",
+    "link": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "俄羅斯同意對烏克蘭追加節日停火",
+    "title_en": "Russia agrees additional holiday pause in hostilities against Ukraine",
+    "link": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine?traffic_source=rss"
+   },
+   {
+    "title_zh": "塞爾維亞爆炸死亡人數升至14人，數千人仍流離失所",
+    "title_en": "Serbia explosion death toll rises to 14 as thousands still displaced",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "今天是2026年12月15日，歡迎收聽國際新聞。首先來看中國，甘肅省發生規模5.8的地震，目前已造成61人死亡。地震震垮了許多建築和民宅，據信還有數十人受困，救難人員正在下雪的嚴寒天氣中持續搜救。接著是以色列，總理艾森柯特領導的新內閣，已經批准成立官方調查委員會，調查2023年10月7日的襲擊事件。這是以色列首度調查當局有哪些疏失，讓哈瑪斯主導的致命攻擊得以發生。另外，美國總統川普下週將在佛羅里達接見這位新總理，這也是雙方首次會面。印度方面，西孟加拉邦一座煤礦發生爆炸，超過50名礦工恐怕受困地底。家屬聚集在礦場附近，爆炸過了24小時仍無法聯繫上受困者，現場焦慮和憤怒的情緒不斷升高。俄烏戰事方面，俄羅斯同意追加第三次節日暫停敵對行動，美國支持的停火安排持續進行，不過整體和平進程仍然停滯不前。最後來看塞爾維亞，巴里奇發生的爆炸事件，死亡人數已經上升到14人，超過1700人受傷，還有數千人無家可歸。爆炸原因目前仍不清楚，官方呼籲民眾不要揣測。近來歐洲多座軍火工廠接連發生火災和爆炸，也引發外界對蓄意破壞的擔憂。以上是今天的國際新聞，感謝您的收聽。"
+ },
+ {
+  "file": "intl_en.m4a",
+  "title": "International News (English) - 2026-12-15",
+  "lang": "en",
+  "hms": "08:40:30",
+  "duration": 73,
+  "length": 614077,
+  "headlines": [
+   {
+    "title_zh": "中國甘肅地震釀61死，救難人員在嚴寒中搜救",
+    "title_en": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+    "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "以色列新內閣批准調查2023年10月7日襲擊事件",
+    "title_en": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+    "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "印度煤礦爆炸，逾50名礦工恐受困地底",
+    "title_en": "Race to find survivors as dozens feared trapped in India coal mine",
+    "link": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "俄羅斯同意對烏克蘭追加節日停火",
+    "title_en": "Russia agrees additional holiday pause in hostilities against Ukraine",
+    "link": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine?traffic_source=rss"
+   },
+   {
+    "title_zh": "塞爾維亞爆炸死亡人數升至14人，數千人仍流離失所",
+    "title_en": "Serbia explosion death toll rises to 14 as thousands still displaced",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "Today is December 15, 2026, and this is International News. In China, a magnitude 5.8 earthquake in Gansu province has killed 61 people. Dozens are believed trapped under collapsed buildings and homes, and rescuers are searching in snowy, freezing conditions. In Israel, the new cabinet under Prime Minister Gadi Eisenkot has approved an official inquiry into the October 7, 2023 attack. It is the first time Israel will investigate the authorities' failures that enabled the Hamas-led assault. Eisenkot is also set to meet President Trump in Florida next week. In India, more than 50 workers are feared trapped after an explosion at a coal mine in West Bengal. Relatives are gathering near the site, with anger growing as there has been no contact 24 hours after the blast. Russia has agreed to a third holiday pause in hostilities against Ukraine, as US-backed pauses continue, though wider peace efforts remain stalled. And in Serbia, the death toll from an explosion in Barič has risen to 14, with more than 1,700 injured and thousands still displaced. The cause remains unclear, amid a spate of blasts at European arms factories raising sabotage concerns. That's International News for today."
+ }
+]

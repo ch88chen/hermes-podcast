@@ -1,0 +1,146 @@
+[
+ {
+  "file": "ai_zh.m4a",
+  "title": "AI 科技新聞（繁中） - 2026-12-19",
+  "lang": "zh",
+  "hms": "08:35:00",
+  "duration": 126,
+  "length": 1043484,
+  "headlines": [
+   {
+    "title_zh": "OpenAI 為 ChatGPT 加入即時視訊對話功能",
+    "title_en": "OpenAI adds live video chat to ChatGPT",
+    "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+   },
+   {
+    "title_zh": "盧特尼克表示將要求科技業讓走私至中國的晶片與 GPU「變磚」",
+    "title_en": "Lutnick says he will require tech to 'brick' chips and GPUs smuggled into China",
+    "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+   },
+   {
+    "title_zh": "Anthropic 希望科學家驗證 Claude 數以萬計的生物學「發現」",
+    "title_en": "Anthropic wants scientists to test Claude's thousands of biology 'discoveries'",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
+   },
+   {
+    "title_zh": "Mistral 推出兩款新模型，挑戰中國在開放 AI 的主導地位",
+    "title_en": "Mistral takes aim at China's open AI dominance with 2 new models",
+    "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+   },
+   {
+    "title_zh": "FTC 與司法部：反向人才收購須接受反壟斷審查",
+    "title_en": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+    "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+   }
+  ],
+  "script": "今天是 2026 年 12 月 19 日，歡迎收聽 AI 科技新聞。首先，OpenAI 為 ChatGPT 加入即時視訊對話功能。使用者現在可以透過手機鏡頭，讓 ChatGPT 看到周遭環境，並根據畫面內容回答問題，讓 AI 助理的互動方式更貼近真實生活。接下來是晶片出口管制的消息。美國商務部長盧特尼克表示，將要求晶片業者在受出口管制的晶片中加入軟體，一旦晶片流入被禁止的地區，例如中國，就會讓晶片無法使用，也就是俗稱的「變磚」。這項說法是在一場參議院聽證會上提出的。聽證會聚焦於輝達先進晶片疑似被走私到中國的問題，盧特尼克試圖轉移責任，但效果不彰，兩黨參議員都質疑他是否適任，他同時也力挺輝達執行長黃仁勳。第三則，Anthropic 表示，旗下 Claude AI 代理已經產生數以萬計的潛在生物學發現。公司希望人類科學家協助在真實世界中驗證這些推測，並提供最高一億美元的研究補助，鼓勵科學家投入。第四則，法國 AI 新創 Mistral 發表兩款規模較小、但能力強大的開放權重模型，據稱在效能與效率上足以和中國對手抗衡，顯示 Mistral 有意在 AI 前沿競爭中取得領先。最後，美國聯邦貿易委員會與司法部發布政策聲明，指出所謂的反向人才收購，也就是大型企業同時吸收新創公司人才與技術的交易，仍然必須申報並接受反壟斷審查。這類交易在 AI 時代相當常見，這項聲明可能影響科技巨頭未來的併購策略。以上就是今天的 AI 科技新聞，感謝您的收聽，我們明天見。"
+ },
+ {
+  "file": "ai_en.m4a",
+  "title": "AI Tech News (English) - 2026-12-19",
+  "lang": "en",
+  "hms": "08:35:30",
+  "duration": 75,
+  "length": 622695,
+  "headlines": [
+   {
+    "title_zh": "OpenAI 為 ChatGPT 加入即時視訊對話功能",
+    "title_en": "OpenAI adds live video chat to ChatGPT",
+    "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+   },
+   {
+    "title_zh": "盧特尼克表示將要求科技業讓走私至中國的晶片與 GPU「變磚」",
+    "title_en": "Lutnick says he will require tech to 'brick' chips and GPUs smuggled into China",
+    "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+   },
+   {
+    "title_zh": "Anthropic 希望科學家驗證 Claude 數以萬計的生物學「發現」",
+    "title_en": "Anthropic wants scientists to test Claude's thousands of biology 'discoveries'",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
+   },
+   {
+    "title_zh": "Mistral 推出兩款新模型，挑戰中國在開放 AI 的主導地位",
+    "title_en": "Mistral takes aim at China's open AI dominance with 2 new models",
+    "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+   },
+   {
+    "title_zh": "FTC 與司法部：反向人才收購須接受反壟斷審查",
+    "title_en": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+    "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+   }
+  ],
+  "script": "It's December 19, 2026, and this is AI Tech News. OpenAI has added live video chat to ChatGPT. Users can now point their phone camera at their surroundings and get answers based on what ChatGPT sees. In Washington, Commerce Secretary Howard Lutnick says he will require chipmakers to add software to export-controlled chips that would make them unusable if they end up in banned locations such as China. The proposal came during a tense Senate hearing over suspected smuggling of advanced Nvidia chips, where senators from both parties questioned his fitness for the job. Anthropic says its Claude AI agents have generated tens of thousands of potential discoveries in biology. The company is offering up to 100 million dollars in grants to encourage human scientists to test these conjectures in the real world. French startup Mistral has released two smaller open-weight models that it says rival Chinese competitors on performance and efficiency, as it aims to lead at the AI frontier. And finally, the Federal Trade Commission and the Department of Justice issued a policy statement saying reverse acquihires, deals where a company takes both talent and technology from a startup, still need to be reported and go through antitrust review. That's AI Tech News for today. Thanks for listening."
+ },
+ {
+  "file": "intl_zh.m4a",
+  "title": "國際新聞（繁中） - 2026-12-19",
+  "lang": "zh",
+  "hms": "08:40:00",
+  "duration": 101,
+  "length": 842387,
+  "headlines": [
+   {
+    "title_zh": "曼吉歐內因殺害醫療保險公司執行長被判逾35年徒刑",
+    "title_en": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+    "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "俄方稱烏克蘭攻擊通往克里米亞的大橋",
+    "title_en": "Ukraine strikes Russian bridge to Crimea, Russia says",
+    "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "日本通過大幅提高國防支出，稱中國為最大戰略挑戰",
+    "title_en": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+    "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "聯合國未能選出新任秘書長，將任命臨時領導人",
+    "title_en": "UN to appoint caretaker leader after failing to pick new secretary-general",
+    "link": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss"
+   },
+   {
+    "title_zh": "菲律賓前副總統莎拉杜特蒂接受彈劾定罪",
+    "title_en": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
+    "link": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "今天是2026年12月19日，歡迎收聽國際新聞。首先來看美國。路易吉曼吉歐內因為在2024年於紐約殺害聯合健康保險執行長布萊恩湯普森，被判處超過35年徒刑。宣判前，湯普森的家屬含淚出庭陳述，曼吉歐內本人也發表了詳細的道歉。接著是俄烏戰事。俄羅斯表示，烏克蘭攻擊了連接俄羅斯與克里米亞的大橋。俄國交通部說，火車服務一度暫停，不過目前損害程度還不清楚。在亞洲，日本政府通過大幅提高國防支出的計畫，理由是面臨強烈的危機感。這份計畫把中國列為日本最大的戰略挑戰，北京隨即指控東京威脅區域和平。再來看聯合國。由於未能選出新任秘書長，而古特瑞斯的任期將在12月31日結束，聯合國將任命一位臨時領導人。外交人士透露，凱瑟琳波拉德已被提名擔任代理秘書長。最後是菲律賓。前副總統莎拉杜特蒂表示，她接受彈劾定罪的結果，並呼籲支持者不要上街抗議。不過她也聲稱，這場彈劾審判是被操弄的，並說會等到明年再決定下一步。這項定罪也讓她失去參選2028年總統的資格，而她原本是呼聲最高的人選。以上是今天的國際新聞，感謝您的收聽。"
+ },
+ {
+  "file": "intl_en.m4a",
+  "title": "International News (English) - 2026-12-19",
+  "lang": "en",
+  "hms": "08:40:30",
+  "duration": 76,
+  "length": 629415,
+  "headlines": [
+   {
+    "title_zh": "曼吉歐內因殺害醫療保險公司執行長被判逾35年徒刑",
+    "title_en": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+    "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "俄方稱烏克蘭攻擊通往克里米亞的大橋",
+    "title_en": "Ukraine strikes Russian bridge to Crimea, Russia says",
+    "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "日本通過大幅提高國防支出，稱中國為最大戰略挑戰",
+    "title_en": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+    "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "聯合國未能選出新任秘書長，將任命臨時領導人",
+    "title_en": "UN to appoint caretaker leader after failing to pick new secretary-general",
+    "link": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss"
+   },
+   {
+    "title_zh": "菲律賓前副總統莎拉杜特蒂接受彈劾定罪",
+    "title_en": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
+    "link": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "It's December 19th, 2026, and this is International News. In New York, Luigi Mangione has been sentenced to more than 35 years in prison for killing UnitedHealthcare chief executive Brian Thompson in 2024. Before the sentence, Thompson's family gave tearful testimony, and Mangione offered a detailed apology. Russia says Ukraine has struck the bridge linking Russia to Crimea. Train services were temporarily suspended, according to Russia's transport ministry, though the extent of the damage remains unclear. Japan has approved a major boost in defence spending, citing a strong sense of crisis. The plan names China as Japan's greatest strategic challenge, prompting Beijing to accuse Tokyo of threatening regional peace. At the United Nations, members have failed to choose a new secretary-general before Antonio Guterres's term ends on December 31st. Diplomats say Catherine Pollard has been put forward as interim UN chief. And in the Philippines, former vice-president Sara Duterte says she accepts her impeachment conviction and has asked supporters not to protest, though she claims the trial was rigged. The conviction disqualifies her from the 2028 presidential race, in which she was the frontrunner. That's International News for today."
+ }
+]

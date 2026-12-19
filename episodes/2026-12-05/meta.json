@@ -1,0 +1,146 @@
+[
+ {
+  "file": "ai_zh.m4a",
+  "title": "AI 科技新聞（繁中） - 2026-12-05",
+  "lang": "zh",
+  "hms": "08:35:00",
+  "duration": 115,
+  "length": 959063,
+  "headlines": [
+   {
+    "title_zh": "輝達在新提交的SEC文件中檢討高層，黃仁勳調查持續進行",
+    "title_en": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+   },
+   {
+    "title_zh": "華倫指黃仁勳對國會說謊，應遭起訴",
+    "title_en": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+    "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
+   },
+   {
+    "title_zh": "OpenAI年化營收傳維持在500億美元左右",
+    "title_en": "OpenAI's annualized revenue reportedly hovers at $50B",
+    "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+   },
+   {
+    "title_zh": "台積電加碼1000億美元投資亞利桑那廠",
+    "title_en": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+    "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+   },
+   {
+    "title_zh": "DoorDash遭駭客以「自動化AI工具」入侵",
+    "title_en": "DoorDash systems were hacked using 'automated AI tools'",
+    "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+   }
+  ],
+  "script": "歡迎收聽AI科技新聞，今天是二零二六年十二月五日。首先來看輝達。輝達在最新提交給美國證券交易委員會的文件中，解釋季報延遲的原因，直指問題出在高層的領導風氣，而針對執行長黃仁勳的調查仍在持續。黃仁勳日前在參議院銀行委員會接受為期兩天的質詢，兩黨參議員輪番質疑他的可信度，焦點包括晶片走私到中國、他與川普的關係，以及他與一名前Megaspeed主管的婚外情。黃仁勳在聽證會上將走私歸咎於供應鏈的漏洞，表示客戶轉售後公司無法可靠追蹤晶片。委員會民主黨首席議員華倫則指控黃仁勳對國會說謊，應該被起訴，並表示會與同僚討論是否移送司法部。不過川普總統在聽證會後對記者表示，他認為這當中沒有犯罪行為，暫時仍力挺黃仁勳。接著是OpenAI。根據報導，OpenAI的年化營收大約維持在五百億美元，本季營收幾乎沒有成長。公司表示，兩款新的前沿模型出現計費問題，而廣告營收可能正在改善。半導體方面，由於市場對晶片需求旺盛，台積電宣布將再投入一千億美元，擴大在美國亞利桑那州的新廠。最後是資安消息。外送平台DoorDash揭露，十一月遭到網路攻擊，駭客利用自動化AI工具入侵系統，導致使用者的地址與聯絡資訊外洩，受影響的使用者已經直接收到通知。以上就是今天的AI科技新聞，感謝您的收聽，我們明天見。"
+ },
+ {
+  "file": "ai_en.m4a",
+  "title": "AI Tech News (English) - 2026-12-05",
+  "lang": "en",
+  "hms": "08:35:30",
+  "duration": 72,
+  "length": 602255,
+  "headlines": [
+   {
+    "title_zh": "輝達在新提交的SEC文件中檢討高層，黃仁勳調查持續進行",
+    "title_en": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+   },
+   {
+    "title_zh": "華倫指黃仁勳對國會說謊，應遭起訴",
+    "title_en": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+    "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
+   },
+   {
+    "title_zh": "OpenAI年化營收傳維持在500億美元左右",
+    "title_en": "OpenAI's annualized revenue reportedly hovers at $50B",
+    "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+   },
+   {
+    "title_zh": "台積電加碼1000億美元投資亞利桑那廠",
+    "title_en": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+    "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+   },
+   {
+    "title_zh": "DoorDash遭駭客以「自動化AI工具」入侵",
+    "title_en": "DoorDash systems were hacked using 'automated AI tools'",
+    "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+   }
+  ],
+  "script": "This is AI Tech News for December 5, 2026. Nvidia is under mounting pressure. In a new SEC filing explaining its late quarterly report, the company pointed to a problem with the tone at the top, as the probe involving CEO Jensen Huang continues. During two days before the Senate Banking Committee, senators from both parties challenged Huang's credibility on chip smuggling to China. Senator Elizabeth Warren said Huang lied to Congress and should be prosecuted, and she will discuss a possible Justice Department referral. President Trump, meanwhile, said he saw nothing criminal. Turning to OpenAI, its annualized revenue reportedly hovers around fifty billion dollars. Revenue was reportedly flat for the quarter, though the company cited a billing issue with its two new frontier models and ad revenue may be improving. In chipmaking, TSMC will pour another one hundred billion dollars into its Arizona factory as demand for chips keeps surging. And in security, DoorDash disclosed a November breach in which hackers used automated AI tools to access its systems, exposing users' addresses and contact information. Affected users have been contacted directly. That's all for today's AI Tech News. Thanks for listening."
+ },
+ {
+  "file": "intl_zh.m4a",
+  "title": "國際新聞（繁中） - 2026-12-05",
+  "lang": "zh",
+  "hms": "08:40:00",
+  "duration": 99,
+  "length": 819756,
+  "headlines": [
+   {
+    "title_zh": "輝達執行長黃仁勳參院聽證坦承AI晶片曾被走私至中國",
+    "title_en": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+    "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "美軍戰機在荷莫茲海峽墜落，飛行員獲救",
+    "title_en": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+    "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "俄羅斯核武研究中心爆炸，五人死亡",
+    "title_en": "Five killed in explosion at Russian nuclear centre, officials say",
+    "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "中國福建高速公路隧道火災釀26死，貨車司機被捕",
+    "title_en": "Truck driver arrested in China after traffic tunnel fire kills 26 people",
+    "link": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26?traffic_source=rss"
+   },
+   {
+    "title_zh": "武裝分子襲擊巴基斯坦礦場，挾持數十名人質含澳洲人",
+    "title_en": "Militants attack Pakistan mine and seize dozens of hostages including Australians",
+    "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "今天是二零二六年十二月五日，歡迎收聽國際新聞。首先關注美國，輝達執行長黃仁勳在參議院聽證會上遭到議員嚴厲質詢，他坦承人工智慧晶片曾被走私到中國。議員也追問國家安全疑慮，以及他與一名涉嫌中國間諜者的婚外情。另外，最新公開的閉門作證紀錄顯示，他在將近十二小時的作證中，說了一百三十八次我不記得，以及一百二十二次我不知道。美國總統川普隔天出面力挺，形容晶片是全世界最強大的武器，並表示必須保護黃仁勳。接著是中東，一架美軍戰鬥機在荷莫茲海峽墜落，所幸飛行員已經獲救。川普表示，飛行員狀況良好，但目前沒有人確切知道戰機發生了什麼事。在俄羅斯，官方表示一處核武研發與研究設施發生爆炸，造成五人死亡，緊急應變單位強調事件不構成威脅。在中國福建省，一輛貨車在高速公路隧道內起火，火勢延燒到其他車輛，造成二十六人罹難，官方媒體報導貨車司機已經被逮捕。最後是巴基斯坦，武裝分子襲擊西南部的雷科迪克銅礦，據報約有三十人遭到挾持，其中包括澳洲人。以上是今天的國際新聞，感謝您的收聽。"
+ },
+ {
+  "file": "intl_en.m4a",
+  "title": "International News (English) - 2026-12-05",
+  "lang": "en",
+  "hms": "08:40:30",
+  "duration": 67,
+  "length": 552814,
+  "headlines": [
+   {
+    "title_zh": "輝達執行長黃仁勳參院聽證坦承AI晶片曾被走私至中國",
+    "title_en": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+    "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "美軍戰機在荷莫茲海峽墜落，飛行員獲救",
+    "title_en": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+    "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "俄羅斯核武研究中心爆炸，五人死亡",
+    "title_en": "Five killed in explosion at Russian nuclear centre, officials say",
+    "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "中國福建高速公路隧道火災釀26死，貨車司機被捕",
+    "title_en": "Truck driver arrested in China after traffic tunnel fire kills 26 people",
+    "link": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26?traffic_source=rss"
+   },
+   {
+    "title_zh": "武裝分子襲擊巴基斯坦礦場，挾持數十名人質含澳洲人",
+    "title_en": "Militants attack Pakistan mine and seize dozens of hostages including Australians",
+    "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "It's December fifth, 2026, and this is International News. Nvidia chief Jensen Huang faced an intense grilling in the US Senate, admitting that AI chips were smuggled into China. Lawmakers also pressed him on national security and his affair with an alleged Chinese spy. Newly released transcripts show he said I don't recall or I don't know more than 250 times in closed-door testimony. President Trump defended him, calling chips the most powerful weapon in the world. In the Strait of Hormuz, a US fighter jet was downed, but the pilot was rescued. Trump says the pilot is in great shape and nobody knows exactly what happened to the plane. In Russia, officials say five people were killed in an explosion at a nuclear weapons research facility, though emergency services insist there is no threat. In China's Fujian province, a lorry fire inside a highway tunnel spread to other vehicles and killed 26 people. The truck driver has been arrested. And in southwestern Pakistan, militants attacked the Reko Diq copper mine, reportedly taking around 30 people hostage, including Australians. That's International News for today."
+ }
+]
