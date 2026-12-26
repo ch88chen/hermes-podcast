@@ -1,0 +1,146 @@
+[
+ {
+  "file": "ai_zh.m4a",
+  "title": "AI 科技新聞（繁中） - 2026-12-23",
+  "lang": "zh",
+  "hms": "08:35:00",
+  "duration": 124,
+  "length": 1025498,
+  "headlines": [
+   {
+    "title_zh": "Anthropic 推出 Claude Opus 5.6 與 Sonnet 5.6，並對 AI 研究設下具爭議的限制",
+    "title_en": "Anthropic debuts new models with controversial restrictions on AI research",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+   },
+   {
+    "title_zh": "輝達醜聞促使美國國會加強晶片出口管制",
+    "title_en": "Nvidia scandal propels Congress to crack down on chip exports",
+    "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+   },
+   {
+    "title_zh": "微軟執行長痛批 AI 實驗室製造資安危機又從中獲利",
+    "title_en": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis — then cashing in on it",
+    "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+   },
+   {
+    "title_zh": "Google 承認 AI 搜尋讓造訪網站的人「大幅減少」",
+    "title_en": "Google admits AI search is making 'far fewer people' visit websites",
+    "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+   },
+   {
+    "title_zh": "Meta 的 Muse 代理人現在可以彼此對話協作",
+    "title_en": "Meta Muses can now talk to each other",
+    "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
+   }
+  ],
+  "script": "今天是二零二六年十二月二十三日，歡迎收聽 AI 科技新聞。首先，Anthropic 推出兩款新模型 Claude Opus 5.6 與 Claude Sonnet 5.6，定位為更聰明的日常程式開發與專業工作模型，並強化了 3D 能力，價格維持不變。不過，更受關注的是 Anthropic 稍早宣布，將封鎖模型協助更多類型的 AI 研究，引發不少爭議。接著來看政策面。輝達爆發大規模資安醜聞，讓美國國會兩黨在年底團結一致。眾議院週一以三百三十一票對零票，通過包含 AI OVERWATCH 法案與 MATCH 法案在內的三項晶片出口管制法案，送交川普總統簽署。資安議題方面，微軟執行長納德拉在個人部落格發文，痛批 AI 實驗室不僅製造了資安危機，還從自己造成的危機中獲利。同一時間，OpenAI 因應企業客戶抱怨，放寬對資安專業人士的限制，推出新的資安模型，協助防禦方更快修補系統。再來，Google 在一篇已刪除的 Google Cloud 部落格文章中坦承，AI 搜尋功能讓點進原始網站的人「大幅減少」。Google 事後表示這是編輯疏失，文章說法過於廣泛，並不代表搜尋團隊的官方立場。最後，Meta 宣布推出 Muse Network，讓你的個人 AI 代理人 Muse 可以和家人、朋友與同事的 Muse 互相溝通，在背景協調資訊，例如一起安排行程。不過 Muse 才剛上線幾天，印度就有非營利組織向競爭主管機關提出申請，要求除非開放對手的 AI 助理，否則應禁止 Muse 在 WhatsApp 上運作。以上就是今天的 AI 科技新聞，感謝您的收聽，我們明天見。"
+ },
+ {
+  "file": "ai_en.m4a",
+  "title": "AI Tech News (English) - 2026-12-23",
+  "lang": "en",
+  "hms": "08:35:30",
+  "duration": 76,
+  "length": 637979,
+  "headlines": [
+   {
+    "title_zh": "Anthropic 推出 Claude Opus 5.6 與 Sonnet 5.6，並對 AI 研究設下具爭議的限制",
+    "title_en": "Anthropic debuts new models with controversial restrictions on AI research",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+   },
+   {
+    "title_zh": "輝達醜聞促使美國國會加強晶片出口管制",
+    "title_en": "Nvidia scandal propels Congress to crack down on chip exports",
+    "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+   },
+   {
+    "title_zh": "微軟執行長痛批 AI 實驗室製造資安危機又從中獲利",
+    "title_en": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis — then cashing in on it",
+    "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+   },
+   {
+    "title_zh": "Google 承認 AI 搜尋讓造訪網站的人「大幅減少」",
+    "title_en": "Google admits AI search is making 'far fewer people' visit websites",
+    "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+   },
+   {
+    "title_zh": "Meta 的 Muse 代理人現在可以彼此對話協作",
+    "title_en": "Meta Muses can now talk to each other",
+    "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
+   }
+  ],
+  "script": "Today is December 23, 2026, and this is AI Tech News. Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, calling them smarter models for everyday coding and professional work, with pricing unchanged. But the bigger story is Anthropic's new restrictions blocking its models from helping with more forms of AI research. In Washington, a massive security scandal at Nvidia has united lawmakers. The House voted 331 to 0 to send three chip export control bills, including the AI OVERWATCH Act and the MATCH Act, to President Trump's desk. Microsoft CEO Satya Nadella, in a personal blog essay, criticized AI labs for creating a cybersecurity crisis and then cashing in on it. Meanwhile, OpenAI released a new cybersecurity model to help defenders patch systems faster. Google acknowledged in a since-deleted Cloud blog post that AI search features mean far fewer people click through to source websites. The company later blamed an editorial lapse. And Meta launched Muse Network, letting your personal Muse agent coordinate with the Muses of friends, family, and colleagues. In India, a nonprofit has already asked regulators to block Muse on WhatsApp unless rival assistants are allowed. That's AI Tech News for today."
+ },
+ {
+  "file": "intl_zh.m4a",
+  "title": "國際新聞（繁中） - 2026-12-23",
+  "lang": "zh",
+  "hms": "08:40:00",
+  "duration": 116,
+  "length": 965179,
+  "headlines": [
+   {
+    "title_zh": "川普會晤以色列新總理艾森科特，稱目前無對伊朗進一步軍事行動計畫",
+    "title_en": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+    "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "聖誕停火前夕，俄羅斯空襲烏克蘭至少七死",
+    "title_en": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+    "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "塞爾維亞爆炸死亡人數升至二十人，俄羅斯否認涉入",
+    "title_en": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+    "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "SpaceX首度成功雙重回收星艦火箭",
+    "title_en": "SpaceX makes historic double catch of Starship rocket",
+    "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "奧斯卡得主、好萊塢導演克林伊斯威特辭世，享壽九十六歲",
+    "title_en": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
+    "link": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss"
+   }
+  ],
+  "script": "今天是二零二六年十二月二十三日，歡迎收聽國際新聞。首先關注中東情勢。以色列新任總理艾森科特飛往美國佛羅里達州，首度與美國總統川普會面，伊朗議題是雙方討論的重點。會後川普表示，目前沒有對伊朗採取進一步軍事行動的立即計畫。艾森科特則形容川普是以色列最好的朋友，這次會面也被視為將為兩人未來的關係定調。接著來看俄烏戰爭。就在三次各四十八小時的聖誕停火中，第一次停火即將生效的前幾個小時，俄羅斯對烏克蘭發動空襲，造成至少七人死亡。同時，雙方也加強了對橋梁的攻擊，讓停火前夕的局勢更加緊繃。歐洲方面，塞爾維亞日前發生的爆炸事件，死亡人數已經上升到二十人。塞爾維亞當局並未排除人為破壞的可能，而俄羅斯克里姆林宮則持續否認涉入，表示相關指控毫無根據。太空科技方面，SpaceX締造歷史，成功回收星艦第十六次試飛的上節火箭，完成雙重回收。這是首次有軌道級火箭的兩節都被成功回收，是火箭重複使用的重要里程碑。最後是一則令人惋惜的消息。好萊塢傳奇演員、奧斯卡得獎導演克林伊斯威特辭世，享壽九十六歲。他以電影《緊急追捕令》和《殺無赦》等作品聞名，在加州的牧場因自然原因過世，許多影迷都表達哀悼與懷念。以上是今天的國際新聞，感謝您的收聽，我們明天再會。"
+ },
+ {
+  "file": "intl_en.m4a",
+  "title": "International News (English) - 2026-12-23",
+  "lang": "en",
+  "hms": "08:40:30",
+  "duration": 65,
+  "length": 538212,
+  "headlines": [
+   {
+    "title_zh": "川普會晤以色列新總理艾森科特，稱目前無對伊朗進一步軍事行動計畫",
+    "title_en": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+    "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "聖誕停火前夕，俄羅斯空襲烏克蘭至少七死",
+    "title_en": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+    "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "塞爾維亞爆炸死亡人數升至二十人，俄羅斯否認涉入",
+    "title_en": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+    "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "SpaceX首度成功雙重回收星艦火箭",
+    "title_en": "SpaceX makes historic double catch of Starship rocket",
+    "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "奧斯卡得主、好萊塢導演克林伊斯威特辭世，享壽九十六歲",
+    "title_en": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
+    "link": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss"
+   }
+  ],
+  "script": "It's December 23rd, 2026, and this is International News. US President Donald Trump says there is no immediate plan for further military action in Iran, after his first meeting with Israel's new prime minister, Gadi Eisenkot, in Florida. Eisenkot described Trump as the best friend of Israel. In Ukraine, Russian air strikes killed at least seven people just hours before the first of three forty-eight-hour Christmas ceasefires was due to begin. Both sides also stepped up attacks on bridges. In Serbia, the death toll from a blast has risen to twenty. Serbian authorities have not ruled out sabotage, while the Kremlin calls accusations of Russian involvement baseless. In space news, SpaceX has made a historic double catch. Recovering the upper stage of Starship Flight sixteen marks the first time both stages of an orbital rocket have been recovered. And Hollywood is mourning Clint Eastwood, the legendary actor and Oscar-winning director known for Dirty Harry and Unforgiven. He died of natural causes on his ranch in California at the age of ninety-six. That's International News for today. Thanks for listening."
+ }
+]

@@ -1,0 +1,146 @@
+[
+ {
+  "file": "ai_zh.m4a",
+  "title": "AI 科技新聞（繁中） - 2026-12-12",
+  "lang": "zh",
+  "hms": "08:35:00",
+  "duration": 104,
+  "length": 865395,
+  "headlines": [
+   {
+    "title_zh": "黃仁勳國會作證：輝達將「保留所有權」以防晶片走私",
+    "title_en": "Jensen Huang says Nvidia will 'retain ownership' of AI cloud systems to combat chip smuggling",
+    "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+   },
+   {
+    "title_zh": "輝達緊縮效應：Nscale 暫停為 Anthropic 興建的資料中心",
+    "title_en": "Nscale's Anthropic data center on hold as Nvidia's austerity bites",
+    "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+   },
+   {
+    "title_zh": "華倫磨刀霍霍，準備嚴管 AI 產業",
+    "title_en": "Elizabeth Warren is sharpening her knives for the AI industry",
+    "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
+   },
+   {
+    "title_zh": "Google 工程師因「魯莽的 AI 發展速度」辭職",
+    "title_en": "Google engineer resigns over 'reckless pace of AI development'",
+    "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+   },
+   {
+    "title_zh": "Windows 重大漏洞遭駭客大規模利用",
+    "title_en": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+    "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
+   }
+  ],
+  "script": "今天是二零二六年十二月十二日，歡迎收聽 AI 科技新聞。首先來看輝達。執行長黃仁勳本月第三度到美國國會作證。在為眾議院情報委員會閉門聽證準備的發言中，他表示輝達將對提供給區域雲端業者的電腦系統「保留所有權」，藉此防止晶片走私。不過國會議員顯然不買單，眾議員法倫直言，不知道這是犯罪行為，還是難以置信的疏失，總之沒有一件好事。輝達股價也幾乎吐回了十一月底黃仁勳風光亮相後的全部漲幅。輝達的緊縮效應也開始擴散。資料中心業者 Nscale 表示，正在為 Anthropic 興建的資料中心已經暫停施工。政策方面，即將接任參議院銀行委員會主席的參議員華倫表示，AI 公司和高層不應逃避自家模型造成傷害的民事與刑事責任，甚至不排除以坐牢相威脅，準備對 AI 產業祭出重手。在 Google 內部，任職十四年的工程師克林格公開辭職，他批評公司背離了過去不開發 AI 武器的立場，並指出 AI 發展速度過於魯莽。最後是資安警訊。一個名為 NemesIIS 的 Windows 重大漏洞，正遭到大批駭客大規模利用，已經有數千個組織受害，而且很多單位可能還不知道自己已經中招，建議相關單位盡快檢查系統。以上就是今天的 AI 科技新聞，感謝您的收聽，我們明天見。"
+ },
+ {
+  "file": "ai_en.m4a",
+  "title": "AI Tech News (English) - 2026-12-12",
+  "lang": "en",
+  "hms": "08:35:30",
+  "duration": 72,
+  "length": 605729,
+  "headlines": [
+   {
+    "title_zh": "黃仁勳國會作證：輝達將「保留所有權」以防晶片走私",
+    "title_en": "Jensen Huang says Nvidia will 'retain ownership' of AI cloud systems to combat chip smuggling",
+    "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+   },
+   {
+    "title_zh": "輝達緊縮效應：Nscale 暫停為 Anthropic 興建的資料中心",
+    "title_en": "Nscale's Anthropic data center on hold as Nvidia's austerity bites",
+    "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+   },
+   {
+    "title_zh": "華倫磨刀霍霍，準備嚴管 AI 產業",
+    "title_en": "Elizabeth Warren is sharpening her knives for the AI industry",
+    "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
+   },
+   {
+    "title_zh": "Google 工程師因「魯莽的 AI 發展速度」辭職",
+    "title_en": "Google engineer resigns over 'reckless pace of AI development'",
+    "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+   },
+   {
+    "title_zh": "Windows 重大漏洞遭駭客大規模利用",
+    "title_en": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+    "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
+   }
+  ],
+  "script": "It's December 12, 2026, and this is AI Tech News. Nvidia CEO Jensen Huang testified in Congress for the third time this month. In remarks for a closed-door House Intelligence Committee hearing, he said Nvidia will retain ownership of the systems it supplies to regional cloud providers to combat chip smuggling. Lawmakers weren't impressed, with one calling the situation either criminal activity or incredible negligence, and Nvidia's stock has given back nearly all its recent gains. Nvidia's austerity is also rippling outward: Nscale says it is halting construction of a data center being built for Anthropic. On the policy front, Senator Elizabeth Warren, incoming chair of the Senate Banking Committee, says AI companies and executives should face civil and criminal accountability for harms their models cause, even prison. At Google, engineer Jeff Klingner resigned after fourteen years, citing the company's break with its stance on AI weapons and its reckless pace of AI development. Finally, a critical Windows vulnerability called NemesIIS is under mass exploitation by many attackers, and thousands of organizations have already been hit, many possibly without knowing it. That's AI Tech News for today. Thanks for listening."
+ },
+ {
+  "file": "intl_zh.m4a",
+  "title": "國際新聞（繁中） - 2026-12-12",
+  "lang": "zh",
+  "hms": "08:40:00",
+  "duration": 116,
+  "length": 962546,
+  "headlines": [
+   {
+    "title_zh": "基輔市中心汽車炸彈爆炸，三名烏克蘭高階軍官喪生",
+    "title_en": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+    "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "艾森柯特就任以色列總理，川普致賀，納坦雅胡誓言再戰",
+    "title_en": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+    "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "黃仁勳國會作證惹議員不滿，儘管承諾整頓輝達晶片銷售",
+    "title_en": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+    "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "剛果民主共和國伊波拉病例突破一萬三千例",
+    "title_en": "DR Congo Ebola cases top 13,000 as insecurity plagues affected areas",
+    "link": "https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas?traffic_source=rss"
+   },
+   {
+    "title_zh": "加拿大總理卡尼：加國秘密籌建首個對外情報機構",
+    "title_en": "Canada has been quietly building its first ever foreign spy service, Carney says",
+    "link": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "今天是二零二六年十二月十二日，歡迎收聽國際新聞。首先關注烏克蘭。首都基輔市中心發生汽車炸彈爆炸，造成四人死亡，其中包括三名烏克蘭高階軍官。罹難者之一的准將瑟爾琴科，是十二年來陣亡官階最高的烏克蘭軍人。這起事件看來是針對性攻擊，也是烏克蘭近期一連串致命攻擊之一。接著來看中東。以色列新政府正式上路，前軍方將領艾森柯特就任總理，結束納坦雅胡長期掌權的局面。美國總統川普向他致賀，並邀請他訪問白宮；不過納坦雅胡表示，自己將繼續奮戰。科技方面，輝達執行長黃仁勳在美國國會作證，雖然承諾全面整頓公司的晶片銷售，仍引發議員不滿。就在幾天前，他才承認輝達的人工智慧晶片曾被走私到中國，加深外界對國家安全的疑慮。非洲方面，剛果民主共和國的伊波拉疫情持續擴大，病例已經突破一萬三千例。當地暴力衝突升溫，加上本迪布焦病毒株目前沒有疫苗，讓防疫工作困難重重。最後來看加拿大。總理卡尼表示，加拿大一直在低調籌建該國第一個對外情報機構。加拿大是七大工業國中，唯一沒有類似美國中情局或英國軍情六處這種專責對外情報單位的國家，過去主要仰賴盟友提供情報。分析人士認為，與川普政府的關係緊張，促使渥太華減少對美國情報的依賴。以上是今天的國際新聞，感謝您的收聽。"
+ },
+ {
+  "file": "intl_en.m4a",
+  "title": "International News (English) - 2026-12-12",
+  "lang": "en",
+  "hms": "08:40:30",
+  "duration": 76,
+  "length": 630526,
+  "headlines": [
+   {
+    "title_zh": "基輔市中心汽車炸彈爆炸，三名烏克蘭高階軍官喪生",
+    "title_en": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+    "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "艾森柯特就任以色列總理，川普致賀，納坦雅胡誓言再戰",
+    "title_en": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+    "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "黃仁勳國會作證惹議員不滿，儘管承諾整頓輝達晶片銷售",
+    "title_en": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+    "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "剛果民主共和國伊波拉病例突破一萬三千例",
+    "title_en": "DR Congo Ebola cases top 13,000 as insecurity plagues affected areas",
+    "link": "https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas?traffic_source=rss"
+   },
+   {
+    "title_zh": "加拿大總理卡尼：加國秘密籌建首個對外情報機構",
+    "title_en": "Canada has been quietly building its first ever foreign spy service, Carney says",
+    "link": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "It's December 12, 2026, and this is International News. A car bomb in central Kyiv has killed four people, including three senior Ukrainian military figures. Among them was Brigadier General Serhiy Sirchenko, the highest-ranking Ukrainian soldier killed in 12 years, in what appears to be a targeted attack. In Israel, Gadi Eisenkot has taken office as prime minister, ending Benjamin Netanyahu's long grip on power. US President Donald Trump congratulated him and invited him to the White House, while Netanyahu vowed to fight on. In Washington, Nvidia chief Jensen Huang angered lawmakers with his testimony, despite pledging to overhaul the company's chip sales. It comes days after he admitted the firm's AI chips were smuggled into China, raising national security concerns. In the Democratic Republic of Congo, Ebola cases have topped 13,000. Escalating violence and the lack of a vaccine for the Bundibugyo strain are hampering efforts to contain the outbreak. And Prime Minister Mark Carney says Canada has been quietly building its first ever foreign spy service. Canada is the only G7 nation without one, and analysts say strained ties with the United States are pushing Ottawa to rely less on American intelligence. That's International News for today."
+ }
+]

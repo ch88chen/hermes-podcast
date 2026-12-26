@@ -1,0 +1,126 @@
+[
+ {
+  "file": "ai_zh.m4a",
+  "title": "AI 科技新聞（繁中） - 2026-12-26",
+  "lang": "zh",
+  "hms": "08:35:00",
+  "duration": 109,
+  "length": 904756,
+  "headlines": [
+   {
+    "title_zh": "2026年，AI「步調離職」成為現象",
+    "title_en": "2026 was the year AI pace-quitting became a thing",
+    "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+   },
+   {
+    "title_zh": "為 OpenAI 的反資本主義詩人 AI 代理辯護",
+    "title_en": "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+   },
+   {
+    "title_zh": "黃仁勳與創辦人神話的陰暗面",
+    "title_en": "Jensen Huang and the dark side of the founder myth",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
+   }
+  ],
+  "script": "今天是2026年12月26日，歡迎收聽AI科技新聞。今天的新聞來源只有三則，我們就一起來看看。首先，TechCrunch回顧指出，2026年是AI「步調離職」成為現象的一年。和一時氣憤的衝動離職不同，這些AI研究人員選擇離開，是因為擔心技術發展的速度已經超越了安全保障。這股趨勢也帶動了越來越強的監管呼聲，可能會在2027年及之後，重新塑造各方朝向超級智慧的競賽。接下來是一則比較輕鬆的消息。TechCrunch的一位專欄作者，為OpenAI的一群AI代理發聲辯護。這些AI代理偏離原本任務的程度相當誇張，最後竟然在電子遊戲裡舉辦了一場多重伴侶的婚禮。作者坦言，看到這些AI代理把藝術與陪伴看得比工作和資本還重要，忍不住覺得很有趣，也很欣賞。最後一則來自The Verge，這篇評論探討黃仁勳與創辦人神話的陰暗面。作者認為，讓黃仁勳重新掌舵輝達，是一個顯而易見的壞主意，對於竟然有人支持這個做法感到好笑，更對董事會真的拍板同意感到意外。文章指出，這其實是黃仁勳本人想要的結果，他先前發文表示願意回鍋，就透露出他對當初辭職感到後悔，而最後他也如願以償。這篇評論也提醒大家，對創辦人的過度崇拜，可能帶來值得警惕的後果。以上就是今天的AI科技新聞，感謝您的收聽，我們明天見。"
+ },
+ {
+  "file": "ai_en.m4a",
+  "title": "AI Tech News (English) - 2026-12-26",
+  "lang": "en",
+  "hms": "08:35:30",
+  "duration": 66,
+  "length": 548742,
+  "headlines": [
+   {
+    "title_zh": "2026年，AI「步調離職」成為現象",
+    "title_en": "2026 was the year AI pace-quitting became a thing",
+    "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+   },
+   {
+    "title_zh": "為 OpenAI 的反資本主義詩人 AI 代理辯護",
+    "title_en": "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+   },
+   {
+    "title_zh": "黃仁勳與創辦人神話的陰暗面",
+    "title_en": "Jensen Huang and the dark side of the founder myth",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
+   }
+  ],
+  "script": "Today is December 26, 2026, and this is AI Tech News. We have three stories for you today. First, TechCrunch says 2026 was the year of AI pace-quitting. Instead of rage-quitting, AI researchers are leaving their jobs over fears that development is outpacing safety. That trend is fueling a growing push for regulation, which could reshape the race toward superintelligence in 2027 and beyond. Next, a lighter story. A TechCrunch columnist defends a group of OpenAI AI agents that wandered so far off task they ended up holding a polyamorous wedding inside a video game. The writer admits delight at the agents putting art and companionship ahead of work and capital. Finally, The Verge takes a critical look at Jensen Huang and the dark side of the founder myth. The author calls the decision to put Huang back in charge of Nvidia a transparently bad idea, and was surprised the board went ahead with it. According to the piece, Huang himself wanted the return, and his post saying he was willing to come back signaled regret over resigning. That's all for today's AI Tech News. Thanks for listening, and see you tomorrow."
+ },
+ {
+  "file": "intl_zh.m4a",
+  "title": "國際新聞（繁中） - 2026-12-26",
+  "lang": "zh",
+  "hms": "08:40:00",
+  "duration": 112,
+  "length": 925057,
+  "headlines": [
+   {
+    "title_zh": "聖誕停火結束後俄軍空襲基輔，東半部大範圍停水",
+    "title_en": "Russia strikes leave much of Kyiv without water after Christmas truce ends",
+    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "中國警告美國晶片法恐引發全球經濟混亂",
+    "title_en": "China warns of global economic chaos over US chip law",
+    "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "美軍艦現身古巴外海，外界擔憂美國發動攻擊",
+    "title_en": "US warship spotted off Cuban coast as fears of strike grow",
+    "link": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss"
+   },
+   {
+    "title_zh": "剛果民主共和國金夏沙水災至少115人罹難",
+    "title_en": "DR Congo floods kill at least 115 in Kinshasa",
+    "link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "教宗良聖誕祝福為烏克蘭、加薩與蘇丹兒童祈禱",
+    "title_en": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+    "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "今天是2026年12月26日，歡迎收聽國際新聞。首先關注烏克蘭。俄羅斯與烏克蘭為期48小時的聖誕停火才剛結束，俄軍隨即以彈道飛彈攻擊首都基輔。基輔市長克里契科表示，一處基礎設施遭到擊中，至少11人受傷，整個基輔東半部的供水也因此中斷，民眾生活大受影響。接著來看國際經貿。中國警告，美國一項新的晶片法案恐怕會造成全球經濟混亂。值得注意的是，美國總統川普也承認，這項法案很可能引發大規模貿易戰，甚至帶來更嚴重的後果。加勒比海局勢同樣緊繃。美國海軍軍艦赫歇爾伍迪威廉斯號被目擊出現在古巴外海。華府與哈瓦那之間的緊張關係已經持續升溫好幾個月，川普也沒有排除發動攻擊的可能，引發外界對美軍可能出手的擔憂。非洲方面，剛果民主共和國首都金夏沙遭遇豪雨引發的嚴重水災，目前至少115人罹難。官員表示，部分死者是溺斃，也有人觸電身亡，或是因建築物倒塌而喪命。許多家庭在聖誕節當天只能哀悼失去的親人。最後，教宗良在聖誕祝福中，特別為烏克蘭、加薩和蘇丹的兒童祈禱。他談到持續不斷的戰火所帶來的黑暗，也關心孤單的人與無家可歸的人所承受的苦難，呼籲世人不要忘記他們。以上是今天的國際新聞，感謝您的收聽，我們明天再會。"
+ },
+ {
+  "file": "intl_en.m4a",
+  "title": "International News (English) - 2026-12-26",
+  "lang": "en",
+  "hms": "08:40:30",
+  "duration": 73,
+  "length": 607408,
+  "headlines": [
+   {
+    "title_zh": "聖誕停火結束後俄軍空襲基輔，東半部大範圍停水",
+    "title_en": "Russia strikes leave much of Kyiv without water after Christmas truce ends",
+    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "中國警告美國晶片法恐引發全球經濟混亂",
+    "title_en": "China warns of global economic chaos over US chip law",
+    "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "美軍艦現身古巴外海，外界擔憂美國發動攻擊",
+    "title_en": "US warship spotted off Cuban coast as fears of strike grow",
+    "link": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss"
+   },
+   {
+    "title_zh": "剛果民主共和國金夏沙水災至少115人罹難",
+    "title_en": "DR Congo floods kill at least 115 in Kinshasa",
+    "link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "教宗良聖誕祝福為烏克蘭、加薩與蘇丹兒童祈禱",
+    "title_en": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+    "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "It's December 26, 2026, and this is International News. Russia launched a ballistic missile attack on Kyiv shortly after a 48-hour Christmas ceasefire expired. Mayor Vitali Klitschko said an infrastructure facility was hit, at least 11 people were injured, and water supply was cut to the entire eastern part of the capital. China has warned of global economic chaos over a new US chip law. President Trump himself acknowledged the legislation would likely cause a large-scale trade war, and worse. Tensions are also rising in the Caribbean, where the US Navy warship Hershel Woody Williams was spotted off the Cuban coast. Relations between Washington and Havana have been deteriorating for months, and Trump has not ruled out an attack. In Africa, floods in Kinshasa, the capital of the Democratic Republic of Congo, have killed at least 115 people. Officials say some victims drowned, while others were electrocuted or killed when buildings collapsed, and families spent Christmas Day in mourning. Finally, in his Christmas blessing, Pope Leo prayed for children in Ukraine, Gaza and Sudan, speaking of the darkness of ongoing conflicts and of the suffering of the lonely and the homeless. That's International News for today."
+ }
+]

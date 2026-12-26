@@ -1,0 +1,146 @@
+[
+ {
+  "file": "ai_zh.m4a",
+  "title": "AI 科技新聞（繁中） - 2026-12-20",
+  "lang": "zh",
+  "hms": "08:35:00",
+  "duration": 111,
+  "length": 922881,
+  "headlines": [
+   {
+    "title_zh": "Anthropic 限制 AI 研究，是為了安全還是為了打壓對手？",
+    "title_en": "Is Anthropic restricting AI research for safety — or to 'kneecap' its competitors?",
+    "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+   },
+   {
+    "title_zh": "FAA 吹哨者：AI 系統倉促上線，讓航管人員困惑又挫折",
+    "title_en": "FAA whistleblower says AI rollout is leaving air traffic controllers 'confused and frustrated'",
+    "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+   },
+   {
+    "title_zh": "FTC 與司法部：反向收購人才交易須接受反壟斷審查",
+    "title_en": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+    "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+   },
+   {
+    "title_zh": "EFF 呼籲 Google 讓所有人關閉搜尋中的 AI，並推出移除 AI 摘要的擴充功能",
+    "title_en": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+    "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+   },
+   {
+    "title_zh": "ChatGPT 的 Skydive 語音控制登上 Windows",
+    "title_en": "ChatGPT's Skydive voice control is now on Windows",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+   }
+  ],
+  "script": "今天是 2026 年 12 月 20 日，歡迎收聽 AI 科技新聞。首先來看 Anthropic。這家公司宣布限制部分 AI 研究，並坦言預期這個做法會不受歡迎。外界質疑，這究竟是出於安全考量，還是想藉此打壓競爭對手。另一方面，就在 Anthropic、安全研究人員和立法者呼籲放慢強大 AI 模型的發展腳步時，華爾街卻預估這家公司未來營收可達上兆美元，押注的是加速發展。接下來是航空安全。美國聯邦航空總署一位航管人員出面爆料，表示一套名為 SMART 的 AI 工具被倉促導入，讓他的同事感到困惑又挫折。政策方面，美國聯邦貿易委員會和司法部發布政策聲明，指出所謂的反向收購人才交易，也就是大公司同時吸收新創的人才與技術，仍然必須申報並接受反壟斷審查。這類交易在 AI 時代相當常見，這項聲明值得科技巨頭留意。數位權利組織電子前哨基金會則呼籲 Google，讓所有使用者都能關閉搜尋裡的 AI 功能，同時推出一款免費的瀏覽器擴充功能，可以移除 Google 和 Bing 上由 AI 產生的摘要。最後是產品消息。OpenAI 本週稍早才在 macOS 推出 Skydive 語音控制模式，現在 Windows 版的 ChatGPT 桌面應用程式也能使用了。這項功能原本只開放給 Pro 方案，現在也暫時開放給價格較親民的方案。以上就是今天的 AI 科技新聞，感謝您的收聽，我們明天見。"
+ },
+ {
+  "file": "ai_en.m4a",
+  "title": "AI Tech News (English) - 2026-12-20",
+  "lang": "en",
+  "hms": "08:35:30",
+  "duration": 75,
+  "length": 625890,
+  "headlines": [
+   {
+    "title_zh": "Anthropic 限制 AI 研究，是為了安全還是為了打壓對手？",
+    "title_en": "Is Anthropic restricting AI research for safety — or to 'kneecap' its competitors?",
+    "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+   },
+   {
+    "title_zh": "FAA 吹哨者：AI 系統倉促上線，讓航管人員困惑又挫折",
+    "title_en": "FAA whistleblower says AI rollout is leaving air traffic controllers 'confused and frustrated'",
+    "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+   },
+   {
+    "title_zh": "FTC 與司法部：反向收購人才交易須接受反壟斷審查",
+    "title_en": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+    "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+   },
+   {
+    "title_zh": "EFF 呼籲 Google 讓所有人關閉搜尋中的 AI，並推出移除 AI 摘要的擴充功能",
+    "title_en": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+    "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+   },
+   {
+    "title_zh": "ChatGPT 的 Skydive 語音控制登上 Windows",
+    "title_en": "ChatGPT's Skydive voice control is now on Windows",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+   }
+  ],
+  "script": "It's December 20, 2026, and this is AI Tech News. First, Anthropic is facing questions over new restrictions on AI research. The company says it expects the approach to be unpopular, and critics wonder whether it's about safety or about kneecapping competitors. Meanwhile, Wall Street is still projecting trillion-dollar revenues for the company, betting on acceleration even as Anthropic and lawmakers push to pace development. Next, a Federal Aviation Administration air traffic controller has blown the whistle, saying the hasty integration of an AI tool called the SMART system has left colleagues confused and frustrated. In Washington, the FTC and the Justice Department issued a policy statement saying reverse acquihires, where a company takes both talent and technology from a startup, still need to be reported for antitrust review. The digital rights group EFF is calling on Google to let everyone turn off AI in Search, and has launched a free browser extension that removes AI-generated summaries from Google and Bing. Finally, OpenAI's Skydive voice control mode, launched on macOS earlier this week, is now on the ChatGPT Windows desktop app, and is temporarily opening to more affordable plans. That's AI Tech News. Thanks for listening."
+ },
+ {
+  "file": "intl_zh.m4a",
+  "title": "國際新聞（繁中） - 2026-12-20",
+  "lang": "zh",
+  "hms": "08:40:00",
+  "duration": 93,
+  "length": 770674,
+  "headlines": [
+   {
+    "title_zh": "以色列反政府抗議爆發衝突，29名警員受傷",
+    "title_en": "Police officers injured as Israel anti-government protests turn violent",
+    "link": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss"
+   },
+   {
+    "title_zh": "羅馬尼亞指控俄羅斯在其海域攻擊三艘貨輪",
+    "title_en": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+    "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "俄方稱烏克蘭攻擊克里米亞大橋",
+    "title_en": "Ukraine strikes Russian bridge to Crimea, Russia says",
+    "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "日本通過大幅增加國防支出，視中國為最大戰略挑戰",
+    "title_en": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+    "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "塞爾維亞工廠爆炸釀16死，尋求國際協助調查",
+    "title_en": "Serbia seeks international help to investigate factory explosion",
+    "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "今天是2026年12月20日，歡迎收聽國際新聞。首先來看以色列。數千名民眾在前總理納坦雅胡號召下走上特拉維夫街頭，這是目前針對新政府規模最大的一次抗議。警方表示，示威者點燃火堆、封鎖高速公路，衝突中有29名警員受傷，超過20人被逮捕。接著是歐洲。羅馬尼亞指控俄羅斯在其海域攻擊三艘貨輪。羅馬尼亞是北約成員國，近來歐洲各國對俄羅斯針對支持烏克蘭國家的行動，憂慮持續升高。俄烏戰事方面，俄羅斯表示，烏克蘭攻擊了連接克里米亞的大橋。俄國交通部指出，鐵路服務一度暫停，但損害程度目前還不清楚。亞洲方面，日本政府通過大幅增加國防支出的計畫，理由是面臨強烈的危機感。計畫中將中國列為日本最大的戰略挑戰，北京隨即指責東京威脅區域和平。最後來看塞爾維亞。當地一座工廠發生爆炸，造成16人死亡，塞爾維亞正尋求國際協助調查。官方表示不排除任何可能原因，另外也有說法指出，美國官員認為俄羅斯間諜涉案。以上是今天的國際新聞，感謝您的收聽。"
+ },
+ {
+  "file": "intl_en.m4a",
+  "title": "International News (English) - 2026-12-20",
+  "lang": "en",
+  "hms": "08:40:30",
+  "duration": 66,
+  "length": 551694,
+  "headlines": [
+   {
+    "title_zh": "以色列反政府抗議爆發衝突，29名警員受傷",
+    "title_en": "Police officers injured as Israel anti-government protests turn violent",
+    "link": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss"
+   },
+   {
+    "title_zh": "羅馬尼亞指控俄羅斯在其海域攻擊三艘貨輪",
+    "title_en": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+    "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "俄方稱烏克蘭攻擊克里米亞大橋",
+    "title_en": "Ukraine strikes Russian bridge to Crimea, Russia says",
+    "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "日本通過大幅增加國防支出，視中國為最大戰略挑戰",
+    "title_en": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+    "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "塞爾維亞工廠爆炸釀16死，尋求國際協助調查",
+    "title_en": "Serbia seeks international help to investigate factory explosion",
+    "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "Today is December 20th, 2026. This is International News. In Israel, thousands joined the biggest protest yet against the new government in Tel Aviv, following calls from former prime minister Benjamin Netanyahu. Police say 29 officers were injured and more than 20 people arrested as demonstrators lit bonfires and blocked a highway. Romania has accused Russia of attacking three cargo ships in its waters, adding to growing concern across Europe over Russian moves against countries backing Ukraine. Meanwhile, Russia says Ukraine struck its bridge to Crimea. Train services were temporarily suspended, though the extent of the damage is unclear. In Asia, Japan has approved a major boost in defence spending, citing a strong sense of crisis. The plan calls China Japan's greatest strategic challenge, prompting Beijing to accuse Tokyo of threatening regional peace. And Serbia is seeking international help to investigate a factory explosion that killed 16 people. Officials say no cause is being ruled out, while it is alleged that US officials blame Russian spies. That's International News for today. Thank you for listening."
+ }
+]

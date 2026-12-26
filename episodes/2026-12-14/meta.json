@@ -1,0 +1,136 @@
+[
+ {
+  "file": "ai_zh.m4a",
+  "title": "AI 科技新聞（繁中） - 2026-12-14",
+  "lang": "zh",
+  "hms": "08:35:00",
+  "duration": 106,
+  "length": 881636,
+  "headlines": [
+   {
+    "title_zh": "Claude 使用者最大的期待是 AI 安全",
+    "title_en": "Claude users' biggest request is AI safety",
+    "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+   },
+   {
+    "title_zh": "研究發現俄羅斯方塊等電玩可阻礙 AI 網路攻擊",
+    "title_en": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+    "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+   },
+   {
+    "title_zh": "2027 年蘋果可能推出智慧眼鏡與多款 iPhone",
+    "title_en": "In 2027, Apple could launch smart glasses and so many iPhones",
+    "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
+   },
+   {
+    "title_zh": "網路瘋傳的 AI 維京垃圾影片背後另有隱情",
+    "title_en": "There's more to the AI viking slop that's circulating the internet",
+    "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
+   }
+  ],
+  "script": "今天是 2026 年 12 月 14 日，歡迎收聽 AI 科技新聞。今天為您帶來四則重要消息。首先來看 Anthropic 的最新調查。Anthropic 詢問了四十九萬零七十四位 Claude 和 Claude Code 的使用者，了解 AI 如何影響他們的生活，以及他們希望公司做些什麼。結果顯示，使用者最大的期待就是 AI 安全。這代表大家在意的不只是 AI 有多強大，更在意它是不是值得信任。接下來是一則資安領域的有趣發現。隨著 AI 驅動的網路攻擊威脅日益增加，研究人員找到了一個意想不到的對抗工具，那就是像俄羅斯方塊這樣的電玩遊戲。研究指出，這類遊戲可以阻礙 AI 發動的網路攻擊，為資安防禦提供了全新的思考方向。再來看消費科技。明年是 iPhone 問世二十週年，蘋果預計會推出一連串新產品來慶祝。其中可能包括智慧眼鏡，以及好幾款新的 iPhone。對果粉來說，二零二七年可能會是非常精彩的一年。最後，我們來關注網路上瘋傳的 AI 維京人影片。這些由 AI 生成的影片乍看之下只是粗製濫造的內容，但報導指出，影片中的維京風格意象，其實和極右派政治運動長期使用的圖像相互呼應。這也提醒我們，AI 生成的內容可能在不知不覺中傳遞特定訊息，觀看時需要多一分警覺。以上就是今天的 AI 科技新聞，感謝您的收聽，我們明天見。"
+ },
+ {
+  "file": "ai_en.m4a",
+  "title": "AI Tech News (English) - 2026-12-14",
+  "lang": "en",
+  "hms": "08:35:30",
+  "duration": 79,
+  "length": 658916,
+  "headlines": [
+   {
+    "title_zh": "Claude 使用者最大的期待是 AI 安全",
+    "title_en": "Claude users' biggest request is AI safety",
+    "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+   },
+   {
+    "title_zh": "研究發現俄羅斯方塊等電玩可阻礙 AI 網路攻擊",
+    "title_en": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+    "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+   },
+   {
+    "title_zh": "2027 年蘋果可能推出智慧眼鏡與多款 iPhone",
+    "title_en": "In 2027, Apple could launch smart glasses and so many iPhones",
+    "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
+   },
+   {
+    "title_zh": "網路瘋傳的 AI 維京垃圾影片背後另有隱情",
+    "title_en": "There's more to the AI viking slop that's circulating the internet",
+    "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
+   }
+  ],
+  "script": "It's December 14, 2026, and this is AI Tech News. We have four stories for you today. First, Anthropic surveyed 490,074 users of Claude and Claude Code, asking how AI has affected their lives and what they want from the company. The biggest request? AI safety. It's a clear signal that users care not just about capability, but about trust. Next, a surprising finding in cybersecurity. Researchers have identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks: video games like Tetris. The research suggests such games can hinder attacks carried out by AI, offering a creative new angle on defense. In consumer tech, Apple is expected to mark the twentieth anniversary of the iPhone in 2027 with a barrage of new products. That could include smart glasses and a whole lineup of new iPhones, making next year a potentially big one for Apple fans. Finally, a closer look at the AI-generated Viking videos spreading across the internet. These clips may look like harmless slop, but reporting notes they echo Viking-inspired imagery that lingers around far-right political movements, raising questions about what messages AI content can quietly carry. That's all for today's AI Tech News. Thanks for listening, and see you tomorrow."
+ },
+ {
+  "file": "intl_zh.m4a",
+  "title": "國際新聞（繁中） - 2026-12-14",
+  "lang": "zh",
+  "hms": "08:40:00",
+  "duration": 101,
+  "length": 842698,
+  "headlines": [
+   {
+    "title_zh": "中國甘肅地震至少61人罹難，救援人員冒嚴寒搜救",
+    "title_en": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+    "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "以色列新內閣批准調查2023年10月7日襲擊事件",
+    "title_en": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+    "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "印度煤礦爆炸，逾50名工人恐受困地底",
+    "title_en": "Race to find survivors as dozens feared trapped in India coal mine",
+    "link": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "伊朗為何再度攻擊科威特空軍基地？",
+    "title_en": "Why has Iran struck Kuwait's airbase again?",
+    "link": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again?traffic_source=rss"
+   },
+   {
+    "title_zh": "英國指控俄羅斯今夏對能源部門發動網路攻擊",
+    "title_en": "UK accuses Russia of cyberattack on energy sector this summer",
+    "link": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss"
+   }
+  ],
+  "script": "今天是2026年12月14日，歡迎收聽國際新聞。首先關注中國，甘肅省發生規模5.8的地震，目前已造成至少61人罹難，還有數十人被困在倒塌的建築和房屋中，數千戶住宅受損。當地天氣嚴寒，又下著雪，救援人員正在冰天雪地中爭分奪秒搜救倖存者。接著來看中東，以色列新內閣批准成立國家調查委員會，調查2023年10月7日哈瑪斯主導的襲擊事件中，當局有哪些失誤。這是以色列首次針對這起致命襲擊展開調查，預料將聚焦襲擊發生前幾年的決策過程。在印度，西孟加拉邦一座煤礦發生爆炸，超過50名工人恐怕受困地底，救援行動正全力展開。波斯灣方面，伊朗再度攻擊科威特的空軍基地。專家分析，德黑蘭的目標是美國軍事設施，意在阻撓外界繞過伊朗對荷莫茲海峽所設限制的努力。最後是歐洲，英國指控俄羅斯今年夏天對英國能源部門發動網路攻擊，並制裁俄羅斯情報機構旗下專門負責網路行動的單位作為回應。英國三軍總長奈頓也警告，俄羅斯很可能加強對歐洲的混合戰，情報也顯示，俄羅斯明年極可能加大對烏克蘭的壓力。以上是今天的國際新聞，感謝您的收聽。"
+ },
+ {
+  "file": "intl_en.m4a",
+  "title": "International News (English) - 2026-12-14",
+  "lang": "en",
+  "hms": "08:40:30",
+  "duration": 71,
+  "length": 596228,
+  "headlines": [
+   {
+    "title_zh": "中國甘肅地震至少61人罹難，救援人員冒嚴寒搜救",
+    "title_en": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+    "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "以色列新內閣批准調查2023年10月7日襲擊事件",
+    "title_en": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+    "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "印度煤礦爆炸，逾50名工人恐受困地底",
+    "title_en": "Race to find survivors as dozens feared trapped in India coal mine",
+    "link": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "伊朗為何再度攻擊科威特空軍基地？",
+    "title_en": "Why has Iran struck Kuwait's airbase again?",
+    "link": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again?traffic_source=rss"
+   },
+   {
+    "title_zh": "英國指控俄羅斯今夏對能源部門發動網路攻擊",
+    "title_en": "UK accuses Russia of cyberattack on energy sector this summer",
+    "link": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss"
+   }
+  ],
+  "script": "Today is December 14, 2026, and this is International News. In China, a magnitude 5.8 earthquake in Gansu province has killed at least 61 people. Dozens are believed trapped under collapsed buildings, and rescuers are working in snowy, freezing conditions, with thousands of homes damaged. In Israel, the new cabinet has approved a state inquiry into the failures that enabled the Hamas-led attack of October 7, 2023. It is the first such investigation, and it is expected to focus on decision-making in the years before the attack. In India, more than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal, as rescuers race to find survivors. In the Gulf, Iran has struck a Kuwaiti airbase again. Experts say Tehran is targeting US military infrastructure to disrupt efforts to bypass its restrictions on the Strait of Hormuz. And Britain has accused Russia of a cyberattack on its energy sector this summer, sanctioning a Russian intelligence unit dedicated to cyber operations. The UK armed forces chief also warned that Russia is likely to step up hybrid warfare against Europe. That's International News for today. Thank you for listening."
+ }
+]

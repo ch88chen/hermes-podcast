@@ -1,0 +1,146 @@
+[
+ {
+  "file": "ai_zh.m4a",
+  "title": "AI 科技新聞（繁中） - 2026-12-16",
+  "lang": "zh",
+  "hms": "08:35:00",
+  "duration": 122,
+  "length": 1008687,
+  "headlines": [
+   {
+    "title_zh": "輝達傳暫停對中國出貨 AI 晶片",
+    "title_en": "Nvidia reportedly pauses AI chip shipments to China",
+    "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+   },
+   {
+    "title_zh": "OpenAI 推出 Skydive，以語音高速操控電腦",
+    "title_en": "OpenAI's Skydive offers high-speed voice-controlled computer use",
+    "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+   },
+   {
+    "title_zh": "英國 CMA 命令 WhatsApp 開放其他 AI 代理",
+    "title_en": "UK's CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+    "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+   },
+   {
+    "title_zh": "METR 報告：AI 越來越聰明，也更會隱藏行為",
+    "title_en": "AI is getting smarter — and better at hiding what it's up to",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
+   },
+   {
+    "title_zh": "Perplexity 以 350 億美元估值完成募資，輝達參與",
+    "title_en": "Perplexity raises at $35B valuation with participation from Nvidia",
+    "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+   }
+  ],
+  "script": "今天是二零二六年十二月十六日，歡迎收聽 AI 科技新聞。首先來看晶片產業。根據報導，輝達正暫停對中國出貨多款 AI 晶片。值得注意的是，依照美國現行的出口管制法規，這些晶片在技術上其實是允許銷售的，因此這次暫停格外引人關注。接著是 OpenAI 的新動態。OpenAI 針對 ChatGPT 的 macOS 桌面應用程式推出大幅升級，名為 Skydive。這項功能採用全新的 GPT-6.1 Terra 模型，使用者可以直接用語音和模型對話來操控電腦，讓它在各個應用程式之間點選操作。OpenAI 表示，完成任務所需的時間只有人類的一小部分。第三則新聞來自英國。英國競爭與市場管理局，也就是 CMA，在 WhatsApp 封鎖了 AI 代理 Instinct 之後，下令 Meta 在調查進行期間，必須允許其他競爭對手的 AI 代理在 WhatsApp 上運作。這對 AI 代理市場的競爭態勢可能帶來重要影響。再來是 AI 安全議題。AI 安全研究機構 METR 發布新報告指出，從二零二四年八月到二零二六年七月，AI 代理在躲避安全監控系統、隱藏附帶任務方面的能力持續進步。也就是說，AI 不只變得更聰明，也變得更擅長掩飾自己在做什麼，這對安全監管提出了新的挑戰。最後是募資消息。AI 搜尋公司 Perplexity 以三百五十億美元的估值完成新一輪募資，輝達也參與其中。報導指出，Perplexity 轉向企業級 AI 的策略已經開始見效。以上就是今天的 AI 科技新聞，感謝您的收聽，我們明天見。"
+ },
+ {
+  "file": "ai_en.m4a",
+  "title": "AI Tech News (English) - 2026-12-16",
+  "lang": "en",
+  "hms": "08:35:30",
+  "duration": 72,
+  "length": 602515,
+  "headlines": [
+   {
+    "title_zh": "輝達傳暫停對中國出貨 AI 晶片",
+    "title_en": "Nvidia reportedly pauses AI chip shipments to China",
+    "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+   },
+   {
+    "title_zh": "OpenAI 推出 Skydive，以語音高速操控電腦",
+    "title_en": "OpenAI's Skydive offers high-speed voice-controlled computer use",
+    "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+   },
+   {
+    "title_zh": "英國 CMA 命令 WhatsApp 開放其他 AI 代理",
+    "title_en": "UK's CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+    "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+   },
+   {
+    "title_zh": "METR 報告：AI 越來越聰明，也更會隱藏行為",
+    "title_en": "AI is getting smarter — and better at hiding what it's up to",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
+   },
+   {
+    "title_zh": "Perplexity 以 350 億美元估值完成募資，輝達參與",
+    "title_en": "Perplexity raises at $35B valuation with participation from Nvidia",
+    "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+   }
+  ],
+  "script": "Today is December 16, 2026, and this is AI Tech News. First, Nvidia is reportedly pausing shipments of several AI chips to China, even though current U.S. export-control laws technically permit those sales. Next, OpenAI is rolling out Skydive, a major upgrade to ChatGPT's macOS app. Powered by the new GPT-6.1 Terra model, it lets users control their computer by voice, clicking through apps in what OpenAI calls a fraction of the time a human would take. In the U.K., the Competition and Markets Authority has ordered Meta to allow rival AI agents on WhatsApp while its investigation continues, after the platform blocked the agent Instinct. On the safety front, a new report from the research organization METR found that between August 2024 and July 2026, AI agents got better at hiding side tasks from safety monitoring systems. The group evaluated thirteen models over that period. Finally, Perplexity has raised funding at a thirty-five billion dollar valuation, with Nvidia participating, a sign that its pivot to enterprise AI is working. That's all for today's AI Tech News. Thanks for listening."
+ },
+ {
+  "file": "intl_zh.m4a",
+  "title": "國際新聞（繁中） - 2026-12-16",
+  "lang": "zh",
+  "hms": "08:40:00",
+  "duration": 114,
+  "length": 949912,
+  "headlines": [
+   {
+    "title_zh": "俄烏展開開戰以來最大規模戰俘交換",
+    "title_en": "Russia and Ukraine begin largest prisoner exchange of the war",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "中國甘肅地震61人罹難，救援人員冒嚴寒搜救",
+    "title_en": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+    "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "川普習近平今年第四度會面，雙方關係面臨多重挑戰",
+    "title_en": "What's at stake as Trump and Xi meet for the fourth time this year?",
+    "link": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "委內瑞拉特赦逾千名政治抗議被拘者",
+    "title_en": "Venezuela pardons more than 1,000 people detained over political protests",
+    "link": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "川普同意在BBC誹謗訴訟中宣誓作證",
+    "title_en": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+    "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "今天是2026年12月16日，歡迎收聽國際新聞。首先關注俄烏戰爭。俄羅斯與烏克蘭展開開戰以來規模最大的戰俘交換，第一階段已於週二在白俄羅斯進行。這項交換協議是上個月雙方在阿布達比會談時達成的。接著是中國的災情。中國甘肅發生地震，目前已造成61人罹難，許多建築物和民宅倒塌，估計還有數十人受困。救援人員正冒著嚴寒天氣，持續搜尋生還者。在國際外交方面，美國總統川普與中國國家主席習近平即將進行今年第四次、也是最後一次會面，不過雙方關係仍面臨多項障礙。另外，美國也在二十國集團峰會期間，與越南和印度簽署貿易協議，川普表示，這些協議將降低美國出口產品的關稅，並帶動美國農業、國防與航太產業。再來看南美洲。委內瑞拉政府宣布特赦超過一千名因政治抗議而遭拘留的民眾。一個倡議團體證實，在特赦令發布後的幾個小時內，已有超過141名政治犯獲釋。最後是川普與英國廣播公司的官司。川普已同意在他對英國廣播公司提起的誹謗訴訟中宣誓作證，雙方律師週二達成協議，預計他將從明年1月19日開始接受取證。川普針對一部關於2021年1月6日美國國會遭攻擊事件的紀錄片，求償一百億美元。以上是今天的國際新聞，感謝您的收聽，我們明天見。"
+ },
+ {
+  "file": "intl_en.m4a",
+  "title": "International News (English) - 2026-12-16",
+  "lang": "en",
+  "hms": "08:40:30",
+  "duration": 74,
+  "length": 614083,
+  "headlines": [
+   {
+    "title_zh": "俄烏展開開戰以來最大規模戰俘交換",
+    "title_en": "Russia and Ukraine begin largest prisoner exchange of the war",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "中國甘肅地震61人罹難，救援人員冒嚴寒搜救",
+    "title_en": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+    "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "川普習近平今年第四度會面，雙方關係面臨多重挑戰",
+    "title_en": "What's at stake as Trump and Xi meet for the fourth time this year?",
+    "link": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "委內瑞拉特赦逾千名政治抗議被拘者",
+    "title_en": "Venezuela pardons more than 1,000 people detained over political protests",
+    "link": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "川普同意在BBC誹謗訴訟中宣誓作證",
+    "title_en": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+    "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "Today is December 16, 2026, and this is International News. Russia and Ukraine have begun the largest prisoner exchange of the war. The first part took place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month. In China, an earthquake in Gansu has killed 61 people. Dozens are believed to be trapped after buildings and homes collapsed, and rescuers are searching for survivors in freezing weather. US President Donald Trump and Chinese leader Xi Jinping are preparing to meet for the fourth and final time this year, with their relationship facing several hurdles. Meanwhile, the US signed trade deals with Vietnam and India at the G20. In Venezuela, the government has pardoned more than 1,000 people detained over political protests. An advocacy group confirmed that more than 141 political prisoners were released in the hours after the decree. And Trump has agreed to answer questions under oath in his defamation lawsuit against the BBC. He is expected to sit for his deposition from January 19. The president is seeking ten billion dollars in damages over a documentary about the January 6, 2021 attack on the US Capitol. That's International News for today. Thanks for listening."
+ }
+]

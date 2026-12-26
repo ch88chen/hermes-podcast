@@ -1,0 +1,146 @@
+[
+ {
+  "file": "ai_zh.m4a",
+  "title": "AI 科技新聞（繁中） - 2026-12-13",
+  "lang": "zh",
+  "hms": "08:35:00",
+  "duration": 116,
+  "length": 966942,
+  "headlines": [
+   {
+    "title_zh": "OpenAI 推出 GPT-6.3 Astra，原生理解影片與音訊",
+    "title_en": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+   },
+   {
+    "title_zh": "黃仁勳在國會又度過糟糕的一天",
+    "title_en": "Jensen Huang had another bad day in Congress",
+    "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
+   },
+   {
+    "title_zh": "華倫參議員磨刀霍霍，準備管制 AI 產業",
+    "title_en": "Elizabeth Warren is sharpening her knives for the AI industry",
+    "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
+   },
+   {
+    "title_zh": "性、毒品與安全許可：AI 國有化的難題",
+    "title_en": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+    "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
+   },
+   {
+    "title_zh": "受 SpaceX 啟發的熱泵新創募資 3.2 億美元，為資料中心降溫",
+    "title_en": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+    "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+   }
+  ],
+  "script": "今天是 2026 年 12 月 13 日，歡迎收聽 AI 科技新聞。首先，OpenAI 正式推出新一代旗艦模型 GPT-6.3 Astra。官方表示，這是第一次能原生感知音訊和影片的模型。過去的做法是先把動態畫面拆成靜態圖片、把聲音轉成文字稿，現在 Astra 可以直接處理這些資訊，效率也更好。接著來看美國政壇。輝達執行長黃仁勳在國會又度過了不太順利的一天。眾議員帕特法倫對記者表示，他不知道這是犯罪行為，還是極度的疏失，總之沒有一件是好事。另一方面，即將接任參議院銀行委員會主席的民主黨參議員伊莉莎白華倫，也準備對 AI 產業出手。她在演講中強調，企業和高層主管不應該逃避 AI 模型造成傷害的民事與刑事責任，甚至不排除以牢獄之災施壓。此外，美國官員正在研究所謂 AI 的軟性國有化，但問題來了，矽谷許多炙手可熱的前沿 AI 研究人員，可能因為外國國籍、用藥紀錄或非傳統的生活方式，而難以取得安全許可，讓這項構想面臨挑戰。最後來看資料中心基礎建設。受 SpaceX 啟發的熱泵新創公司 Karman，完成三億兩千萬美元的募資，要幫資料中心降溫。Karman 宣稱，它的熱泵單元可以搬移十百萬瓦的熱能，一台就能取代五台傳統冰水機，而且用電還少百分之十。隨著 AI 運算需求暴增，散熱技術也成為投資熱點。以上就是今天的 AI 科技新聞，感謝您的收聽，我們明天見。"
+ },
+ {
+  "file": "ai_en.m4a",
+  "title": "AI Tech News (English) - 2026-12-13",
+  "lang": "en",
+  "hms": "08:35:30",
+  "duration": 75,
+  "length": 629969,
+  "headlines": [
+   {
+    "title_zh": "OpenAI 推出 GPT-6.3 Astra，原生理解影片與音訊",
+    "title_en": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+   },
+   {
+    "title_zh": "黃仁勳在國會又度過糟糕的一天",
+    "title_en": "Jensen Huang had another bad day in Congress",
+    "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
+   },
+   {
+    "title_zh": "華倫參議員磨刀霍霍，準備管制 AI 產業",
+    "title_en": "Elizabeth Warren is sharpening her knives for the AI industry",
+    "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
+   },
+   {
+    "title_zh": "性、毒品與安全許可：AI 國有化的難題",
+    "title_en": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+    "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
+   },
+   {
+    "title_zh": "受 SpaceX 啟發的熱泵新創募資 3.2 億美元，為資料中心降溫",
+    "title_en": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+    "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+   }
+  ],
+  "script": "It's December 13, 2026, and this is AI Tech News. OpenAI is rolling out GPT-6.3 Astra, a more efficient flagship model that the company says can perceive audio and video natively for the first time. Instead of breaking motion and sound into still images and transcripts, it processes them directly. In Washington, Nvidia CEO Jensen Huang had another rough day in Congress. Representative Pat Fallon told reporters, quote, I don't know if it's criminal activity or just incredible negligence. Meanwhile, Senator Elizabeth Warren, the incoming chair of the Senate Banking Committee, says she is ready to rein in AI, arguing companies and executives shouldn't escape civil and criminal accountability for harms their models cause. U.S. officials are also exploring a so-called soft nationalization of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some top frontier AI researchers. And in infrastructure, startup Karman raised 320 million dollars for a SpaceX-inspired heat pump to cool data centers. It claims one unit can move 10 megawatts of heat, replacing five conventional chillers while using 10 percent less power. That's all for today's AI Tech News."
+ },
+ {
+  "file": "intl_zh.m4a",
+  "title": "國際新聞（繁中） - 2026-12-13",
+  "lang": "zh",
+  "hms": "08:40:00",
+  "duration": 95,
+  "length": 791301,
+  "headlines": [
+   {
+    "title_zh": "塞爾維亞炸藥工廠爆炸，至少11死逾1600傷",
+    "title_en": "Serbia explosion survivor describes waking to screams as blasts rocked homes",
+    "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "烏俄表態支持川普推動的聖誕與新年停火",
+    "title_en": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+    "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "加薩醫師救出空襲罹難孕婦腹中嬰兒",
+    "title_en": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+    "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "美國參議院通過撥款法案，避免政府關門",
+    "title_en": "Senate passes funding bill to avert US government shutdown",
+    "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "氣旋卡尼襲擊馬爾地夫，先前已在斯里蘭卡釀災",
+    "title_en": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+    "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "今天是2026年12月13日，歡迎收聽國際新聞。首先來看塞爾維亞，當地一座炸藥工廠發生爆炸，根據緊急救援單位的說法，目前至少造成11人死亡、超過1600人受傷。一名倖存者描述，自己在睡夢中被尖叫聲驚醒，接連的爆炸震撼了附近的住家。接著是俄烏戰爭的最新發展。烏克蘭和俄羅斯都表態支持由美國總統川普推動的聖誕節與新年停火。俄羅斯總統普丁和烏克蘭總統澤倫斯基分別與川普通話，討論停火提案以及一項規劃中的戰俘交換。中東方面，加薩一名懷孕婦女在以色列空襲中喪生，她的丈夫也同樣罹難，醫師緊急進行剖腹產，成功救出腹中的男嬰。這波最新攻擊，打破了以色列新總理艾森科特上任後，外界原本抱持的審慎樂觀。美國方面，參議院表決通過了眾議院先前已經通過的撥款法案，避免聯邦政府關門，法案現在已經送交川普總統。最後來看南亞，氣旋卡尼在斯里蘭卡引發水災之後，正猛烈侵襲馬爾地夫，馬爾地夫政府已經宣布進入全國災難狀態。以上是今天的國際新聞，感謝您的收聽，我們明天見。"
+ },
+ {
+  "file": "intl_en.m4a",
+  "title": "International News (English) - 2026-12-13",
+  "lang": "en",
+  "hms": "08:40:30",
+  "duration": 70,
+  "length": 589065,
+  "headlines": [
+   {
+    "title_zh": "塞爾維亞炸藥工廠爆炸，至少11死逾1600傷",
+    "title_en": "Serbia explosion survivor describes waking to screams as blasts rocked homes",
+    "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "烏俄表態支持川普推動的聖誕與新年停火",
+    "title_en": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+    "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "加薩醫師救出空襲罹難孕婦腹中嬰兒",
+    "title_en": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+    "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "美國參議院通過撥款法案，避免政府關門",
+    "title_en": "Senate passes funding bill to avert US government shutdown",
+    "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "氣旋卡尼襲擊馬爾地夫，先前已在斯里蘭卡釀災",
+    "title_en": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+    "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "Today is December 13, 2026, and this is International News. In Serbia, blasts at an explosives factory have killed at least 11 people and injured more than 1,600, according to emergency services. One survivor described waking to screams as the explosions rocked nearby homes. Turning to the war in Ukraine, both Kyiv and Moscow have signaled support for Christmas and New Year ceasefires backed by President Trump. Vladimir Putin and Volodymyr Zelensky held separate calls with Trump to discuss the ceasefire proposals and a planned prisoner swap. In Gaza, doctors delivered a baby by emergency caesarean section after his pregnant mother was killed in an Israeli air strike; his father was also killed. The latest attacks have shattered cautious optimism that followed the arrival of Israel's new prime minister, Gadi Eisenkot. In Washington, the Senate has passed spending legislation already approved by the House, averting a government shutdown and sending the bill to President Trump. And in South Asia, Cyclone Kaani is lashing the Maldives after triggering floods in Sri Lanka. The Maldives has declared a state of national disaster. That's International News for today. Thanks for listening."
+ }
+]
