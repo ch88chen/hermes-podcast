@@ -1,0 +1,146 @@
+[
+ {
+  "file": "ai_zh.m4a",
+  "title": "AI 科技新聞（繁中） - 2026-12-29",
+  "lang": "zh",
+  "hms": "08:35:00",
+  "duration": 124,
+  "length": 1030797,
+  "headlines": [
+   {
+    "title_zh": "川普拒簽更嚴格的AI晶片出口管制法案，但將讓其成為法律",
+    "title_en": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+   },
+   {
+    "title_zh": "Google表示將加入防護機制，防止Gemini削弱加密技術",
+    "title_en": "Google says it's adding guardrails to prevent Gemini from weakening cryptography",
+    "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+   },
+   {
+    "title_zh": "2026年是AI永遠改變資安的一年",
+    "title_en": "2026 was the year that AI changed security forever",
+    "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/"
+   },
+   {
+    "title_zh": "當OpenAI推出你的產品藍圖：給2027年AI創業者的五堂課",
+    "title_en": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+    "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+   },
+   {
+    "title_zh": "AI動搖了我們對文字世界信任的一年",
+    "title_en": "The year AI broke our faith in the written world",
+    "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
+   }
+  ],
+  "script": "今天是2026年12月29日，歡迎收聽AI科技新聞。首先是晶片出口管制。美國總統川普表示，他不會簽署限制中國取得先進AI晶片的出口管制法案，但會讓這項法案自動成為法律。他在Truth Social上發文，批評這項立法是被誤導的，並且會嚴重傷害美中關係。另外據報導，一則代表川普發送給國會共和黨人的訊息警告，新的晶片出口管制可能讓台灣遭受攻擊變得無可避免，甚至可能演變成第三次世界大戰。接下來，Google表示將替Gemini加入防護機制，防止模型被用來削弱加密技術。不過，科技公司以安全為名限制AI模型能力，一直是相當棘手的決定。說到資安，Ars Technica回顧指出，2026年是AI永遠改變資安的一年，文章探討了AI在資安領域的優點、缺點與炒作。另有分析認為，AI目前還沒有造成工作大崩潰，但正在擠壓初階工程師的機會，2027年反而可能帶來更多需要修補的資安漏洞，以及防禦網路威脅的人力需求。在創業方面，隨著OpenAI和Anthropic持續擴展到新市場，一位創投家與兩位科技主管分享了五個建議，幫助AI新創在2027年保持競爭力。最後，The Verge回顧今年AI寫作無所不在的現象，從同人小說網站到大型報紙的評論版，都能看到它的蹤跡。出版社開始下架被可信指控使用AI的書籍，甚至有文學獎頒給可能由大型語言模型生成或協助完成的作品，動搖了大家對文字的信任。以上就是今天的AI科技新聞，感謝您的收聽，我們明天見。"
+ },
+ {
+  "file": "ai_en.m4a",
+  "title": "AI Tech News (English) - 2026-12-29",
+  "lang": "en",
+  "hms": "08:35:30",
+  "duration": 75,
+  "length": 622072,
+  "headlines": [
+   {
+    "title_zh": "川普拒簽更嚴格的AI晶片出口管制法案，但將讓其成為法律",
+    "title_en": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+   },
+   {
+    "title_zh": "Google表示將加入防護機制，防止Gemini削弱加密技術",
+    "title_en": "Google says it's adding guardrails to prevent Gemini from weakening cryptography",
+    "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+   },
+   {
+    "title_zh": "2026年是AI永遠改變資安的一年",
+    "title_en": "2026 was the year that AI changed security forever",
+    "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/"
+   },
+   {
+    "title_zh": "當OpenAI推出你的產品藍圖：給2027年AI創業者的五堂課",
+    "title_en": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+    "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+   },
+   {
+    "title_zh": "AI動搖了我們對文字世界信任的一年",
+    "title_en": "The year AI broke our faith in the written world",
+    "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
+   }
+  ],
+  "script": "Today is December 29, 2026, and this is AI Tech News. President Donald Trump says he will not sign a bill tightening limits on China's access to advanced AI chips, but will allow it to become law. On Truth Social he called the legislation misguided and said it would seriously damage relations with China. A message sent on his behalf reportedly warned Republicans the controls could make an attack on Taiwan inevitable. Next, Google says it is adding guardrails to stop Gemini from weakening cryptography, highlighting how fraught it is for companies to restrict model capabilities in the name of safety. Looking back, Ars Technica argues 2026 was the year AI changed security forever, weighing the good, the bad, and the hype. Relatedly, analysts suggest AI may bring workers more security holes to patch in 2027, even as it squeezes junior programmers. For startups, a venture capitalist and two tech executives share five lessons for founders competing as OpenAI and Anthropic expand into new markets. Finally, The Verge reflects on a year when AI writing spread everywhere, from fanfiction to major newspapers, with publishers pulling books and literary prizes going to likely AI-assisted stories. That's all for today."
+ },
+ {
+  "file": "intl_zh.m4a",
+  "title": "國際新聞（繁中） - 2026-12-29",
+  "lang": "zh",
+  "hms": "08:40:00",
+  "duration": 117,
+  "length": 973599,
+  "headlines": [
+   {
+    "title_zh": "美軍空襲古巴後，民主黨推動戰爭權力決議",
+    "title_en": "Democrats push war powers measure after Trump's strikes on Cuba",
+    "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "普丁承認俄羅斯巡弋飛彈進入芬蘭領空",
+    "title_en": "Putin admits Russian cruise missile entered Finnish airspace",
+    "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "卡達運氣船在荷莫茲海峽遭不明物體擊中",
+    "title_en": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
+    "link": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss"
+   },
+   {
+    "title_zh": "蘇丹邊境戰火致數千人逃離，與衣索比亞緊張升高",
+    "title_en": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+    "link": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss"
+   },
+   {
+    "title_zh": "塞爾維亞學生運動宣布贏得總統大選",
+    "title_en": "Serbia's student-led movement declares victory in presidential election",
+    "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "今天是2026年12月29日，歡迎收聽國際新聞。首先關注美國空襲古巴的後續發展。美軍在週一凌晨轟炸古巴一處軍事基地後，美國民主黨重量級人士表示，對川普政府提出的理由並不滿意，正推動戰爭權力決議，並威脅要限縮軍事經費。古巴總統狄亞士卡奈爾率領數千名民眾在哈瓦那遊行抗議，世界各地也有民眾聚集在美國大使館外聲援古巴。中國外交部長王毅在年終演說中也批評美國對古巴的攻擊是恣意妄為。接著來看歐洲。俄羅斯總統普丁承認，一枚俄羅斯巡弋飛彈曾進入芬蘭領空。他在與芬蘭總統斯圖布通話後表示，這起事件是技術失誤造成的。中東方面，卡達一艘名為布薩姆拉的天然氣運輸船，在荷莫茲海峽遭到不明物體擊中，船東表示船員無人受傷。同時，伊朗外交部長阿拉格齊批評美國是對全球和平重大且迫切的威脅。非洲方面，蘇丹與衣索比亞邊境附近爆發戰鬥，已有數千人逃離家園。聯合國人道事務負責人對傷亡情況表示憂心，聯合國秘書長也警告，如果蘇丹、衣索比亞與區域強權無法停止敵對行動，將造成毀滅性後果。最後來看塞爾維亞。由學生主導的社會運動宣布在總統大選中獲勝。根據民調機構CRTA的初步數據，學生名單候選人薩伊契奇拿下百分之八十三點七的選票。以上是今天的國際新聞，感謝您的收聽。"
+ },
+ {
+  "file": "intl_en.m4a",
+  "title": "International News (English) - 2026-12-29",
+  "lang": "en",
+  "hms": "08:40:30",
+  "duration": 77,
+  "length": 644845,
+  "headlines": [
+   {
+    "title_zh": "美軍空襲古巴後，民主黨推動戰爭權力決議",
+    "title_en": "Democrats push war powers measure after Trump's strikes on Cuba",
+    "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "普丁承認俄羅斯巡弋飛彈進入芬蘭領空",
+    "title_en": "Putin admits Russian cruise missile entered Finnish airspace",
+    "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "卡達運氣船在荷莫茲海峽遭不明物體擊中",
+    "title_en": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
+    "link": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss"
+   },
+   {
+    "title_zh": "蘇丹邊境戰火致數千人逃離，與衣索比亞緊張升高",
+    "title_en": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+    "link": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss"
+   },
+   {
+    "title_zh": "塞爾維亞學生運動宣布贏得總統大選",
+    "title_en": "Serbia's student-led movement declares victory in presidential election",
+    "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "It's December 29, 2026, and this is International News. Fallout continues from US strikes on a Cuban military base. Top Democrats say they are unsatisfied with the Trump administration's justification and are pushing a war powers measure, threatening to curb military funding. Thousands marched in Havana with President Miguel Díaz-Canel, protests erupted outside US embassies worldwide, and China's foreign minister Wang Yi criticized the attack. In Europe, Russian President Vladimir Putin admitted a Russian cruise missile entered Finnish airspace, blaming a technical error after a call with Finnish President Alexander Stubb. In the Gulf, the Qatari gas carrier Bu Samra was struck by unidentified objects in the Strait of Hormuz. Operator Nakilat reports no crew injuries. Meanwhile, Iran's foreign minister called the US a significant and urgent threat to global peace. In Africa, thousands are fleeing fighting near Sudan's border with Ethiopia. The UN warns of alarming reports and devastating consequences if hostilities do not end. And in Serbia, the student-led movement has declared victory in the presidential election. Preliminary data from pollster CRTA show Student List candidate Radomir Saičić winning 83.7 percent of the vote. That's International News for today."
+ }
+]

@@ -1,0 +1,126 @@
+[
+ {
+  "file": "ai_zh.m4a",
+  "title": "AI 科技新聞（繁中） - 2027-01-01",
+  "lang": "zh",
+  "hms": "08:35:00",
+  "duration": 113,
+  "length": 942288,
+  "headlines": [
+   {
+    "title_zh": "AI 提出連專家都覺得奇特的數學",
+    "title_en": "AI is coming up with math that even experts find strange",
+    "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+   },
+   {
+    "title_zh": "AI 墓園：未能成功的專案與新創清單",
+    "title_en": "The AI graveyard: a running list of projects and startups that didn't make it",
+    "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+   },
+   {
+    "title_zh": "2026 年最大的電力角力",
+    "title_en": "2026's biggest power play",
+    "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+   }
+  ],
+  "script": "今天是 2027 年 1 月 1 日，歡迎收聽 AI 科技新聞。過去一天我們整理了三則重要消息，新年第一天就帶大家一起回顧與展望。第一則，根據 TechCrunch 報導，AI 現在可能開始產生屬於自己的想法，其中包括一種全新而且奇特的數學，連專家看了都覺得陌生。這代表 AI 的角色，或許正從單純的運算工具，慢慢走向能提出原創概念的方向，也讓人好奇未來人類和機器在研究上會如何合作。第二則，同樣來自 TechCrunch，他們整理了一份名為 AI 墓園的持續更新清單，記錄那些沒能成功的 AI 專案與新創公司。清單裡包括已經關閉，或是表現不如預期的計畫，例如蘋果一再延後的 Siri AI，以及 OpenAI 推出過程相當混亂的超級應用程式。這份清單提醒大家，AI 熱潮之下，並不是每一個野心勃勃的計畫都能順利開花結果。第三則，The Verge 回顧了他們所說的 2026 年最大電力角力。今年年初，Meta 位於美國路易斯安那州鄉間、投資金額高達兩百七十億美元的全新 AI 資料中心，預計每年耗電量將是紐奧良市的三倍。當地電力公司 Entergy 原本打算興建三座新的天然氣發電廠，來滿足這座資料中心的用電需求。這篇報導深入探討 AI 資料中心如何影響能源與電網的發展，也讓外界更加關注 AI 背後龐大的電力成本。以上就是今天的 AI 科技新聞。祝大家新年快樂，感謝收聽，我們下次見。"
+ },
+ {
+  "file": "ai_en.m4a",
+  "title": "AI Tech News (English) - 2027-01-01",
+  "lang": "en",
+  "hms": "08:35:30",
+  "duration": 72,
+  "length": 602949,
+  "headlines": [
+   {
+    "title_zh": "AI 提出連專家都覺得奇特的數學",
+    "title_en": "AI is coming up with math that even experts find strange",
+    "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+   },
+   {
+    "title_zh": "AI 墓園：未能成功的專案與新創清單",
+    "title_en": "The AI graveyard: a running list of projects and startups that didn't make it",
+    "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+   },
+   {
+    "title_zh": "2026 年最大的電力角力",
+    "title_en": "2026's biggest power play",
+    "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+   }
+  ],
+  "script": "Today is January first, 2027, and this is AI Tech News. We have just three stories from the past day. First, TechCrunch reports that AI may now be coming up with ideas of its own, including a strange new kind of math that even experts find unusual. It raises the question of whether machines are starting to contribute original thinking, not just computation. Next, TechCrunch has also published what it calls the AI graveyard, a running list of projects and startups that did not make it. The list looks at AI efforts that shut down or missed expectations, from Apple's repeatedly delayed Siri AI to OpenAI's messy super app launch. It is a reminder that not every ambitious AI bet pays off. Finally, The Verge looks back at what it calls 2026's biggest power play. At the start of the year, Meta's new twenty seven billion dollar AI data center in rural Louisiana was expected to use three times as much electricity each year as the City of New Orleans. Local utility Entergy planned to build three new gas plants to meet that demand. The report examines how AI data centers are shaping energy and electricity grids. That's all for today. Happy New Year, and thanks for listening to AI Tech News."
+ },
+ {
+  "file": "intl_zh.m4a",
+  "title": "國際新聞（繁中） - 2027-01-01",
+  "lang": "zh",
+  "hms": "08:40:00",
+  "duration": 99,
+  "length": 820487,
+  "headlines": [
+   {
+    "title_zh": "傳川普考慮對伊朗發動大規模攻擊，伊朗警告已「嚴陣以待」",
+    "title_en": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+    "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "川普表示美國正設法撤離受困古巴的美國人",
+    "title_en": "Trump says US working to get stranded Americans out of Cuba",
+    "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "川普簽署法案，禁止中國汽車進入美國市場",
+    "title_en": "Trump signs legislation to ban Chinese cars from US market",
+    "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "俄烏新年停火大致維持，雙方再度交換戰俘",
+    "title_en": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "喀什米爾雪崩掩埋村莊，至少60人罹難",
+    "title_en": "At least 60 dead after avalanche buries Kashmir village",
+    "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "今天是2027年1月1日，歡迎收聽國際新聞。首先關注中東情勢。有報導指出，美國總統川普週三開會時討論恢復對伊朗的大規模軍事行動，伊朗隨即警告已經嚴陣以待。消息一出，國際油價大漲超過百分之六。美國與古巴的緊張關係也持續升高。在美國對古巴發動攻擊後，川普表示，美國正努力把受困古巴的美國人撤出。他還說，曾接獲以色列情報簡報，指古巴可能把他在佛羅里達州的莊園當作目標，不過以色列前總理否認知情。經貿方面，川普簽署法案，禁止中國汽車進入美國市場，這是華府數十年來對汽車產業最重大的措施之一，理由是國家安全與就業考量。此外，川普也提高對加拿大的汽車關稅，專家認為可能衝擊北美汽車產業。接著看俄烏戰爭。俄羅斯與烏克蘭再度交換戰俘，為期四十八小時的新年停火看來大致維持，但雙方都指控對方違規，烏克蘭表示，停火第一天有三人死亡。最後是災難消息。喀什米爾一座村莊遭雪崩掩埋，至少六十人罹難。當地部長表示，由於天候極端惡劣，遺體搜尋工作相當困難。以上是今天的國際新聞，感謝您的收聽。"
+ },
+ {
+  "file": "intl_en.m4a",
+  "title": "International News (English) - 2027-01-01",
+  "lang": "en",
+  "hms": "08:40:30",
+  "duration": 69,
+  "length": 570095,
+  "headlines": [
+   {
+    "title_zh": "傳川普考慮對伊朗發動大規模攻擊，伊朗警告已「嚴陣以待」",
+    "title_en": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+    "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "川普表示美國正設法撤離受困古巴的美國人",
+    "title_en": "Trump says US working to get stranded Americans out of Cuba",
+    "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "川普簽署法案，禁止中國汽車進入美國市場",
+    "title_en": "Trump signs legislation to ban Chinese cars from US market",
+    "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "俄烏新年停火大致維持，雙方再度交換戰俘",
+    "title_en": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "喀什米爾雪崩掩埋村莊，至少60人罹難",
+    "title_en": "At least 60 dead after avalanche buries Kashmir village",
+    "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "It's January first, 2027, and this is International News. Iran says it is locked and loaded, after reports that President Trump discussed resuming major combat operations at a meeting on Wednesday. Oil prices jumped more than six percent on the news. Tensions also remain high in Cuba following US strikes. Trump says Washington is working to get stranded Americans out of the country, and that he was briefed on Israeli intelligence that Cuba could target his Florida estate, though Israel's former prime minister has denied knowledge of this. On trade, Trump has signed legislation banning Chinese cars from the US market, one of Washington's biggest motor industry actions in decades, citing national security and jobs. He has also raised auto tariffs on Canada. In Europe, Russia and Ukraine exchanged more prisoners as a forty-eight hour new year truce appears to be largely holding, despite claims of violations from both sides. Ukraine says three people were killed on the first day. And in Kashmir, at least sixty people have died after an avalanche buried a village. A minister says recovering bodies is proving difficult because of extreme weather. That's International News for today."
+ }
+]

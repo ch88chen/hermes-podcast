@@ -1,0 +1,146 @@
+[
+ {
+  "file": "ai_zh.m4a",
+  "title": "AI 科技新聞（繁中） - 2027-01-02",
+  "lang": "zh",
+  "hms": "08:35:00",
+  "duration": 111,
+  "length": 918712,
+  "headlines": [
+   {
+    "title_zh": "Anthropic 坦承「無意間」將聊天標題與位置資料傳給第三方",
+    "title_en": "Anthropic says it 'unintentionally' sent chat and location data to a third party",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+   },
+   {
+    "title_zh": "Plaud 表示駭客可能已存取你的私人錄音與對話",
+    "title_en": "Plaud says a hacker may have accessed your private recordings and conversations",
+    "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+   },
+   {
+    "title_zh": "2027 年新科技法規上路",
+    "title_en": "Meet the new tech laws of 2027",
+    "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+   },
+   {
+    "title_zh": "AI 想出連專家都覺得奇特的數學",
+    "title_en": "AI is coming up with math that even experts find strange",
+    "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+   },
+   {
+    "title_zh": "AI 墓園：未能成功的專案與新創清單",
+    "title_en": "The AI graveyard: a running list of projects and startups that didn't make it",
+    "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+   }
+  ],
+  "script": "今天是二零二七年一月二日，歡迎收聽AI 科技新聞。首先來看隱私議題。Anthropic 表示，公司在超過兩年的時間裡，無意間把 Claude 的聊天標題和位置資料，傳送給第三方防詐騙平台 Sift。Anthropic 在週五的更新中坦承，Sift 並不需要這麼多資料，公司也不應該傳送這些資訊。接著，同樣是資安消息。熱門的獨立式 AI 錄音裝置品牌 Plaud 宣布發生資料外洩事件，而且駭客確實存取了資料。這代表如果有人曾經用 Plaud 錄下你的聲音，駭客可能已經取得完整的錄音、逐字稿，或是 AI 產生的摘要，影響範圍不只是裝置使用者本人。再來看政策面。隨著新年到來，美國許多州的新科技法規正式上路，目標是降低網路對心理健康的危害、因應不斷上升的能源成本，以及未揭露的 AI 深偽內容。相關法律包括禁止對兒童提供演算法推薦的社群動態、要求前沿 AI 模型公司提高透明度，並限制 AI 的部分使用方式。在研究領域，有報導指出，AI 現在可能開始提出自己的想法，其中包括一種全新的數學，就連專家都覺得相當奇特。最後，回顧過去一年，有媒體整理出一份 AI 墓園清單，列出那些關閉或未達預期的 AI 專案與新創，從蘋果一再延後的 Siri AI，到 OpenAI 混亂的超級應用程式發表，都名列其中。以上就是今天的AI 科技新聞，感謝您的收聽，我們明天見。"
+ },
+ {
+  "file": "ai_en.m4a",
+  "title": "AI Tech News (English) - 2027-01-02",
+  "lang": "en",
+  "hms": "08:35:30",
+  "duration": 71,
+  "length": 592511,
+  "headlines": [
+   {
+    "title_zh": "Anthropic 坦承「無意間」將聊天標題與位置資料傳給第三方",
+    "title_en": "Anthropic says it 'unintentionally' sent chat and location data to a third party",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+   },
+   {
+    "title_zh": "Plaud 表示駭客可能已存取你的私人錄音與對話",
+    "title_en": "Plaud says a hacker may have accessed your private recordings and conversations",
+    "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+   },
+   {
+    "title_zh": "2027 年新科技法規上路",
+    "title_en": "Meet the new tech laws of 2027",
+    "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+   },
+   {
+    "title_zh": "AI 想出連專家都覺得奇特的數學",
+    "title_en": "AI is coming up with math that even experts find strange",
+    "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+   },
+   {
+    "title_zh": "AI 墓園：未能成功的專案與新創清單",
+    "title_en": "The AI graveyard: a running list of projects and startups that didn't make it",
+    "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+   }
+  ],
+  "script": "It's January 2nd, 2027, and this is AI Tech News. First, Anthropic says it unintentionally sent Claude chat titles and location data to the fraud prevention platform Sift for more than two years. The company admitted that Sift didn't need all this data, and that it shouldn't have sent it. Next, Plaud, one of the most popular brands of standalone AI voice recorders, announced a data breach in which a hacker actually accessed user data. That could include recordings, transcriptions, or AI summaries of conversations. Turning to policy, new tech laws took effect in many US states as the year began. They include bans on algorithmic social media feeds for kids, transparency demands for frontier AI model companies, and rules addressing undisclosed AI deepfakes and rising energy costs. In research, AI may now be generating ideas of its own, including a strange new kind of math that even experts find unusual. Finally, a look back at the AI graveyard, a running list of projects that shut down or missed expectations, from Apple's repeatedly delayed Siri AI to OpenAI's messy super app launch. That's all for today's AI Tech News. Thanks for listening."
+ },
+ {
+  "file": "intl_zh.m4a",
+  "title": "國際新聞（繁中） - 2027-01-02",
+  "lang": "zh",
+  "hms": "08:40:00",
+  "duration": 113,
+  "length": 936583,
+  "headlines": [
+   {
+    "title_zh": "美以再度空襲伊朗，目標鎖定最高領袖及官員",
+    "title_en": "US-Israel strikes target Iran's supreme leader and other officials",
+    "link": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss"
+   },
+   {
+    "title_zh": "喀什米爾雪崩至少72人罹難",
+    "title_en": "Kashmir avalanches kill at least 72 people",
+    "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "川普調高對加拿大汽車關稅，貿易戰升級",
+    "title_en": "Trump raises US auto tariffs on Canada in trade war escalation",
+    "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "俄烏再度交換戰俘，新年停火大致維持",
+    "title_en": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "古巴稱遭美軍空襲的無人機僅供防禦用途",
+    "title_en": "Cuba says drones targeted in US strikes were for 'defensive' use",
+    "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "今天是2027年1月2日，歡迎收聽國際新聞。首先是中東局勢。美國和以色列再度空襲伊朗，伊朗前首席核談判代表賈利利在攻擊中喪生。美國媒體報導，以色列這次企圖暗殺伊朗最高領袖。伊朗隨即向以色列發射飛彈報復，波斯灣國家也嚴陣以待，伊拉克首都巴格達的綠區同樣傳出爆炸。美國國內方面，民主黨議員表示將在國會採取行動反制，包括提出彈劾條款，並考慮阻擋戰爭經費。接著看南亞。印度控制的喀什米爾地區發生雪崩，目前至少七十二人罹難，隨著搜救持續，死亡人數預料還會增加。當地村民表示，由於手機網路中斷、道路封閉，他們只能自己挖掘好幾天，尋找倖存者。經貿方面，美國總統川普調高對加拿大汽車的關稅，使雙方貿易戰進一步升級。專家指出，這項關稅可能衝擊北美汽車產業，而北美是僅次於中國的全球第二大汽車市場。俄烏戰爭方面，俄羅斯和烏克蘭再度交換戰俘。為期四十八小時的新年停火大致維持，不過雙方都指控對方違規，烏克蘭表示，停火第一天就有三人喪生。最後是加勒比海。古巴表示，日前遭美軍空襲的哈瓦那軍事設施，存放最多三十架空中無人機和五十艘海上無人艇，全都是防禦用途，並非用來攻擊。以上是今天的國際新聞，感謝您的收聽。"
+ },
+ {
+  "file": "intl_en.m4a",
+  "title": "International News (English) - 2027-01-02",
+  "lang": "en",
+  "hms": "08:40:30",
+  "duration": 74,
+  "length": 617116,
+  "headlines": [
+   {
+    "title_zh": "美以再度空襲伊朗，目標鎖定最高領袖及官員",
+    "title_en": "US-Israel strikes target Iran's supreme leader and other officials",
+    "link": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss"
+   },
+   {
+    "title_zh": "喀什米爾雪崩至少72人罹難",
+    "title_en": "Kashmir avalanches kill at least 72 people",
+    "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "川普調高對加拿大汽車關稅，貿易戰升級",
+    "title_en": "Trump raises US auto tariffs on Canada in trade war escalation",
+    "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "俄烏再度交換戰俘，新年停火大致維持",
+    "title_en": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "古巴稱遭美軍空襲的無人機僅供防禦用途",
+    "title_en": "Cuba says drones targeted in US strikes were for 'defensive' use",
+    "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "It is January 2nd, 2027, and this is International News. The United States and Israel have attacked Iran again. Iran's former chief nuclear negotiator Saeed Jalili was killed, and US media report Israel tried to assassinate Iran's supreme leader. Tehran has fired missiles at Israel, and Gulf states are bracing for attacks. In Washington, Democrats pledge a congressional push against the strikes, including impeachment articles and efforts to block war funding. In Indian-administered Kashmir, avalanches have killed at least 72 people, and the toll is expected to rise. Villagers say they dug for survivors on their own for days, with mobile networks down and roads blocked. President Trump has raised US auto tariffs on Canada, escalating the trade war. Experts warn the levies could disrupt North America's automotive sector, the second largest in the world. Russia and Ukraine have exchanged more prisoners as a forty-eight hour new year truce largely holds, although both sides claim violations and Ukraine says three people were killed on the first day. And Cuba says the drones hit in recent US strikes on a Havana military complex were for defensive use only. The complex reportedly housed up to thirty aerial and fifty naval drones. That's International News."
+ }
+]

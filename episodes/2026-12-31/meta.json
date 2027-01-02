@@ -1,0 +1,146 @@
+[
+ {
+  "file": "ai_zh.m4a",
+  "title": "AI 科技新聞（繁中） - 2026-12-31",
+  "lang": "zh",
+  "hms": "08:35:00",
+  "duration": 128,
+  "length": 1064373,
+  "headlines": [
+   {
+    "title_zh": "FBI 調查 Google Gemini AI 程式碼遭竊事件",
+    "title_en": "Google's Gemini AI code breach is being investigated by the FBI",
+    "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+   },
+   {
+    "title_zh": "Meta AI 長私下稱人類「愚蠢」，預言未來人類不需工作",
+    "title_en": "Meta's AI chief called humans 'stupid' and predicted a post-AI society where humans don't work",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+   },
+   {
+    "title_zh": "輝達扶植大批 AI 新雲端業者，如今可能撒手不管",
+    "title_en": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+   },
+   {
+    "title_zh": "小鵬執行長：人形機器人獲利可能超越汽車",
+    "title_en": "XPeng CEO says humanoid robots could become more profitable than its cars",
+    "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+   },
+   {
+    "title_zh": "Google 再度撤下發表時大力宣傳的 Pixel AI 功能",
+    "title_en": "Google pulls yet another Pixel AI feature that it hyped at launch",
+    "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
+   }
+  ],
+  "script": "今天是2026年12月31日，歡迎收聽AI 科技新聞。首先，根據金融時報引述知情人士的報導，美國聯邦調查局正在調查Google遭受的一起網路攻擊。駭客在這次事件中竊取了兩款近期才推出的Gemini AI模型的程式碼，Google目前正與聯邦調查局合作處理。接著是Meta的消息。紐約時報取得一段錄音，內容是Meta年僅29歲的AI長亞歷山大王，今年在一場私人活動中對新創創辦人表示，他們公司與其他業者開發的AI，總有一天顯然會超越人類能力。他在錄音中以相當不雅的字眼形容人類愚蠢，並預言未來會出現一個人類不需要工作的後AI社會。這與Meta對外描繪的樂觀AI願景形成明顯對比。再來看算力產業。所謂的新雲端業者，也就是購買輝達晶片、再把運算資源租給AI開發公司的業者，包括CoreWeave、Crusoe、Lambda和Nebius等，過去都獲得輝達大力支持與投資。不過報導指出，這個產業在2027年可能面臨動盪，輝達也可能不再全力撐腰。中國電動車廠小鵬方面，創辦人兼執行長何小鵬接受TechCrunch訪問時表示，他預期公司的人形機器人事業，將在三到四年內創造比汽車事業更多的獲利。最後，Google宣布將撤下Pixel手機上的相機教練功能。這項功能去年隨Pixel 10首次亮相，用來協助使用者拍出更好的照片，但將在1月31日自動從Pixel 10與Pixel 11的相機應用程式中移除。這也是Google又一次撤下發表時大力宣傳的AI功能。以上就是今天的AI 科技新聞，祝大家新年快樂，我們明年見。"
+ },
+ {
+  "file": "ai_en.m4a",
+  "title": "AI Tech News (English) - 2026-12-31",
+  "lang": "en",
+  "hms": "08:35:30",
+  "duration": 75,
+  "length": 624937,
+  "headlines": [
+   {
+    "title_zh": "FBI 調查 Google Gemini AI 程式碼遭竊事件",
+    "title_en": "Google's Gemini AI code breach is being investigated by the FBI",
+    "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+   },
+   {
+    "title_zh": "Meta AI 長私下稱人類「愚蠢」，預言未來人類不需工作",
+    "title_en": "Meta's AI chief called humans 'stupid' and predicted a post-AI society where humans don't work",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+   },
+   {
+    "title_zh": "輝達扶植大批 AI 新雲端業者，如今可能撒手不管",
+    "title_en": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+   },
+   {
+    "title_zh": "小鵬執行長：人形機器人獲利可能超越汽車",
+    "title_en": "XPeng CEO says humanoid robots could become more profitable than its cars",
+    "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+   },
+   {
+    "title_zh": "Google 再度撤下發表時大力宣傳的 Pixel AI 功能",
+    "title_en": "Google pulls yet another Pixel AI feature that it hyped at launch",
+    "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
+   }
+  ],
+  "script": "Today is December 31st, 2026, and this is AI Tech News. First, the FBI is reportedly investigating a cyberattack on Google that let hackers steal code from two recently released Gemini AI models. According to the Financial Times, Google is working with the agency to resolve the incident. Next, Meta's 29-year-old AI chief Alexandr Wang was recorded at a private event telling startup founders that AI would obviously outrun human capabilities, using harsh language about humans and predicting a post-AI society where people don't work. The New York Times obtained the recording, which contrasts with Meta's sunny public message. In the chip world, neoclouds such as CoreWeave, Crusoe, Lambda and Nebius, which rent out Nvidia compute and were built with heavy Nvidia support, are poised for a tumultuous 2027, as Nvidia may leave them hanging. Over in China, XPeng CEO He Xiaopeng told TechCrunch he expects the humanoid robotics business to out-earn its car business within three to four years. Finally, Google is scrapping the Camera Coach feature on Pixel 10 and Pixel 11 phones, removing it automatically on January 31st. That's AI Tech News for the final day of 2026. Happy New Year!"
+ },
+ {
+  "file": "intl_zh.m4a",
+  "title": "國際新聞（繁中） - 2026-12-31",
+  "lang": "zh",
+  "hms": "08:40:00",
+  "duration": 107,
+  "length": 889609,
+  "headlines": [
+   {
+    "title_zh": "川普簽署法案，禁止中國汽車進入美國市場",
+    "title_en": "Trump signs legislation to ban Chinese cars from US market",
+    "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "烏俄第二次48小時停火生效",
+    "title_en": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "古巴總統：古巴「不會向帝國下跪」",
+    "title_en": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+    "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "半島電視台攝影師在蘇丹飯店遭無人機攻擊身亡",
+    "title_en": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+    "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "美國退出聯合國教科文組織，留下7.57億美元未繳",
+    "title_en": "Inside the US exit from UNESCO and the $757m left unpaid",
+    "link": "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid?traffic_source=rss"
+   }
+  ],
+  "script": "今天是2026年12月31日，歡迎收聽國際新聞。首先來看美國。美國總統川普簽署法案，禁止中國汽車進入美國市場。這項措施是華府數十年來對汽車產業最重大的行動之一，背後的考量包括國家安全以及就業問題。接著是烏克蘭與俄羅斯。雙方第二次為期48小時的停火已經生效。這次新年休戰預計維持到1月1日晚間，而在停火之前，雙方都曾發動造成死傷的攻擊。再來看古巴。古巴總統狄亞士卡奈表示，古巴不會向帝國下跪。他發表這番強硬談話的兩天前，美軍才對哈瓦那的一處造船廠發動攻擊。這起事件也讓外界關注美國後續的對古巴政策走向。非洲方面，半島電視台表示，旗下攝影師塔耶布哈山在蘇丹一間飯店遭到無人機攻擊身亡。據報導，當時加達里夫市各地傳出多起爆炸。這起事件再次凸顯在衝突地區採訪的新聞工作者所面臨的危險。最後是國際組織的消息。美國正式退出聯合國教科文組織，並留下大約7億5700萬美元的款項沒有繳納。值得注意的是，美國當初在三年前重新加入這個聯合國機構，部分原因就是為了抗衡中國的影響力，如今卻再度離開。以上就是今天的國際新聞。今天是今年的最後一天，感謝您的收聽，也祝您新年快樂。"
+ },
+ {
+  "file": "intl_en.m4a",
+  "title": "International News (English) - 2026-12-31",
+  "lang": "en",
+  "hms": "08:40:30",
+  "duration": 66,
+  "length": 550892,
+  "headlines": [
+   {
+    "title_zh": "川普簽署法案，禁止中國汽車進入美國市場",
+    "title_en": "Trump signs legislation to ban Chinese cars from US market",
+    "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "烏俄第二次48小時停火生效",
+    "title_en": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "古巴總統：古巴「不會向帝國下跪」",
+    "title_en": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+    "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "半島電視台攝影師在蘇丹飯店遭無人機攻擊身亡",
+    "title_en": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+    "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "美國退出聯合國教科文組織，留下7.57億美元未繳",
+    "title_en": "Inside the US exit from UNESCO and the $757m left unpaid",
+    "link": "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid?traffic_source=rss"
+   }
+  ],
+  "script": "It's December 31st, 2026, and this is International News. President Trump has signed legislation banning Chinese cars from the US market. The measure is one of Washington's biggest motor industry actions in decades, driven by concerns over national security and jobs. In Europe, a second 48-hour ceasefire between Ukraine and Russia has taken effect. The New Year truce is due to last until the evening of January 1st, and follows deadly strikes from both sides. Cuban President Miguel Díaz-Canel says his country will not kneel before the empire. His defiant remarks came two days after the US military attacked a shipyard in Havana. In Sudan, Al Jazeera says its cameraman Al-Tayeb Hassan was killed in a drone strike on a hotel, amid reports of multiple explosions across the city of Gedaref. And the United States has left UNESCO, leaving 757 million dollars unpaid. The departure comes just three years after Washington rejoined the UN agency, partly to counter China's influence. That's International News for this final day of the year. Thanks for listening, and happy New Year."
+ }
+]

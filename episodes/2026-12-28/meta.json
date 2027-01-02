@@ -1,0 +1,136 @@
+[
+ {
+  "file": "ai_zh.m4a",
+  "title": "AI 科技新聞（繁中） - 2026-12-28",
+  "lang": "zh",
+  "hms": "08:35:00",
+  "duration": 112,
+  "length": 925675,
+  "headlines": [
+   {
+    "title_zh": "川普警告共和黨：晶片出口法案恐使台灣遭攻擊「無可避免」",
+    "title_en": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+    "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+   },
+   {
+    "title_zh": "Google 表示將加入防護機制，防止 Gemini 削弱加密技術",
+    "title_en": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+    "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+   },
+   {
+    "title_zh": "亞太地區在高度資安警戒中結束 2026 年",
+    "title_en": "Asia-Pacific ends 2026 on high cyber alert",
+    "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+   },
+   {
+    "title_zh": "傳北韓加密貨幣駭客攻擊借助 AI 與社交工程",
+    "title_en": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+   }
+  ],
+  "script": "今天是 2026 年 12 月 28 日，歡迎收聽 AI 科技新聞。今天為您帶來四則重要消息。首先是晶片與地緣政治。根據報導，一則代表美國總統川普發出的訊息，向國會共和黨議員提出警告，指出新的晶片出口管制法案，可能讓台灣遭受攻擊變得無可避免，甚至可能真的演變成第三次世界大戰。這項表態讓晶片出口管制的討論再度升溫，也和台灣息息相關。第二則新聞，Google 表示，正在為旗下 AI 模型 Gemini 加入防護機制，避免它被用來削弱加密技術。以安全為由限制 AI 模型的能力，對科技公司來說一向是兩難的決定，這次 Google 的做法也再次凸顯這樣的拉扯。接著來看區域資安。亞太地區在高度資安警戒中結束 2026 年。中國的支付產業疑似遭到 AI 輔助的攻擊，同時區域內接連發生多起資料外洩事件，讓數以百萬計民眾的個人資料面臨風險。最後一則，報導指出北韓駭客的加密貨幣攻擊，背後借助了 AI 與社交工程手法。今年秋天，一起高達 63 億美元的駭客事件，迫使幣安暫停提領好幾天；而在那之前，北韓駭客據報就已經入侵了至少五名幣安員工的電腦。從這些消息可以看出，AI 一方面帶來新的防護需求，另一方面也正被用來強化攻擊，資安挑戰在新的一年恐怕只會更加嚴峻。以上就是今天的 AI 科技新聞，感謝您的收聽，我們下次見。"
+ },
+ {
+  "file": "ai_en.m4a",
+  "title": "AI Tech News (English) - 2026-12-28",
+  "lang": "en",
+  "hms": "08:35:30",
+  "duration": 70,
+  "length": 587864,
+  "headlines": [
+   {
+    "title_zh": "川普警告共和黨：晶片出口法案恐使台灣遭攻擊「無可避免」",
+    "title_en": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+    "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+   },
+   {
+    "title_zh": "Google 表示將加入防護機制，防止 Gemini 削弱加密技術",
+    "title_en": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+    "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+   },
+   {
+    "title_zh": "亞太地區在高度資安警戒中結束 2026 年",
+    "title_en": "Asia-Pacific ends 2026 on high cyber alert",
+    "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+   },
+   {
+    "title_zh": "傳北韓加密貨幣駭客攻擊借助 AI 與社交工程",
+    "title_en": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+   }
+  ],
+  "script": "Today is December 28, 2026, and this is AI Tech News. We have four stories today. First, a message sent on behalf of President Donald Trump reportedly warned congressional Republicans that a new chip export control bill would make an attack on Taiwan inevitable, and could end up, literally, in World War Three. Next, Google says it is adding guardrails to prevent its Gemini AI model from weakening cryptography. Restricting AI capabilities in the name of safety can be a fraught decision for tech companies, and this move highlights that tension. In regional security news, Asia-Pacific is ending 2026 on high cyber alert. A suspected AI-assisted attack hit China's payment sector, while a string of data breaches has put millions of people's personal information at risk across the region. Finally, North Korean crypto hacks are reportedly powered by AI and social engineering. Even before a 6.3 billion dollar hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the exchange. That's all for today's AI Tech News. Thanks for listening, and see you next time."
+ },
+ {
+  "file": "intl_zh.m4a",
+  "title": "國際新聞（繁中） - 2026-12-28",
+  "lang": "zh",
+  "hms": "08:40:00",
+  "duration": 110,
+  "length": 910527,
+  "headlines": [
+   {
+    "title_zh": "川普宣布美國對古巴發動攻擊，摧毀哈瓦那軍事設施與海軍船廠",
+    "title_en": "Trump says US launched strike against Cuba",
+    "link": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss"
+   },
+   {
+    "title_zh": "學生運動支持的教授當選塞爾維亞總統，終結武契奇長期掌權",
+    "title_en": "Political earthquake: Serbia elects student-backed professor as president",
+    "link": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss"
+   },
+   {
+    "title_zh": "川普表示不會簽署嚴格限制AI晶片出口法案，但將讓其生效",
+    "title_en": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+    "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "真主黨指揮官遭以色列空襲身亡，舉行葬禮",
+    "title_en": "Funeral held for Hezbollah commander killed in Israeli strike",
+    "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "澤倫斯基讚揚僅用烏克蘭自製彈道與巡弋飛彈攻擊俄羅斯",
+    "title_en": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+    "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "今天是2026年12月28日，歡迎收聽國際新聞。首先是美國與古巴的最新情勢。美國總統川普宣布，美國已對古巴發動攻擊，摧毀首都哈瓦那的一處軍事設施和一座海軍船廠。現場可以看到濃煙升起，也傳出爆炸聲。在此之前，外界已經猜測美國可能對這個加勒比海鄰國採取軍事行動，美國駐聯合國大使華爾茲也曾形容古巴政權搖搖欲墜。接下來看歐洲。塞爾維亞總統大選出現政治大地震，由學生運動支持、主打反貪腐的教授薩伊契奇勝選。根據民調機構的初步數據，他拿下百分之八十三點七的選票，終結了武契奇長期掌權的局面。科技與貿易方面，川普表示，他不會簽署一項嚴格限制人工智慧晶片出口的法案，認為這會傷害美中關係，不過他仍會讓法案在沒有他簽名的情況下繼續推進。中東方面，黎巴嫩真主黨為遭以色列空襲身亡的最高軍事指揮官舉行葬禮，大批群眾參加送葬隊伍。這是以色列總理艾森柯特本月上任以來，對真主黨最重大的一次攻擊。最後是俄烏戰爭。烏克蘭總統澤倫斯基讚揚一次完全使用烏克蘭自製彈道飛彈和巡弋飛彈對俄羅斯發動的攻擊，並表示烏克蘭已經達成目標，在年底前讓國產彈道飛彈正式投入實戰。以上是今天的國際新聞，感謝您的收聽。"
+ },
+ {
+  "file": "intl_en.m4a",
+  "title": "International News (English) - 2026-12-28",
+  "lang": "en",
+  "hms": "08:40:30",
+  "duration": 74,
+  "length": 621095,
+  "headlines": [
+   {
+    "title_zh": "川普宣布美國對古巴發動攻擊，摧毀哈瓦那軍事設施與海軍船廠",
+    "title_en": "Trump says US launched strike against Cuba",
+    "link": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss"
+   },
+   {
+    "title_zh": "學生運動支持的教授當選塞爾維亞總統，終結武契奇長期掌權",
+    "title_en": "Political earthquake: Serbia elects student-backed professor as president",
+    "link": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss"
+   },
+   {
+    "title_zh": "川普表示不會簽署嚴格限制AI晶片出口法案，但將讓其生效",
+    "title_en": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+    "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "真主黨指揮官遭以色列空襲身亡，舉行葬禮",
+    "title_en": "Funeral held for Hezbollah commander killed in Israeli strike",
+    "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "澤倫斯基讚揚僅用烏克蘭自製彈道與巡弋飛彈攻擊俄羅斯",
+    "title_en": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+    "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "script": "It's December 28, 2026, and this is International News. US President Donald Trump says the United States has launched a strike against Cuba, destroying a military facility and a naval shipyard in Havana. Smoke and explosions were reported above the island, after weeks of speculation about possible US military action. In Serbia, anticorruption candidate Radomir Saicic, backed by the student-led movement, has won the presidential election with 83.7 percent of the vote according to preliminary data, ending Aleksandar Vucic's long grip on power. Back in Washington, Trump says he will not sign a bill placing tight limits on AI chip exports, warning it would damage relations with China, but he will let it move forward without his signature. In Lebanon, crowds gathered for the funeral of Hezbollah's top military commander, killed in an Israeli air strike south of Beirut. It is the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month. And Ukrainian President Volodymyr Zelensky has hailed a strike on Russia using only Ukrainian-made ballistic and cruise missiles, saying the country met its goal of putting home-made ballistic missiles into operational use before year's end. That's International News for today."
+ }
+]

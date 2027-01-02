@@ -1,0 +1,146 @@
+[
+ {
+  "file": "ai_zh.m4a",
+  "title": "AI 科技新聞（繁中） - 2026-12-30",
+  "lang": "zh",
+  "hms": "08:35:00",
+  "duration": 113,
+  "length": 942358,
+  "headlines": [
+   {
+    "title_zh": "Meta AI 長汪滔私下錄音曝光：稱人類「愚蠢」，預言人類不再工作的後 AI 社會",
+    "title_en": "Meta's AI chief called humans 'stupid' and predicted a post-AI society where humans don't work",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+   },
+   {
+    "title_zh": "Anthropic 移除 Claude 桌面版暗中掃描裝置的功能",
+    "title_en": "Anthropic removes Claude feature that silently scanned your devices",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+   },
+   {
+    "title_zh": "PlayStation 數個月來用你的個人資料訓練 AI",
+    "title_en": "PlayStation has been training AI on your personal data for months",
+    "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+   },
+   {
+    "title_zh": "小鵬執行長：人形機器人獲利可望超越汽車",
+    "title_en": "XPeng CEO says humanoid robots could become more profitable than its cars",
+    "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+   },
+   {
+    "title_zh": "2027 年 AI 使用更便宜、打造更昂貴",
+    "title_en": "AI will get cheaper to use, and pricier to build, in 2027",
+    "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
+   }
+  ],
+  "script": "今天是 2026 年 12 月 30 日，歡迎收聽 AI 科技新聞。首先來看 Meta。根據紐約時報報導，一段私下錄音顯示，Meta 年僅 29 歲的 AI 長汪滔，今年在一場新創創辦人的私人活動上表示，他們正在開發的 AI 在某個時間點「顯然」會超越人類能力，還用貶低的字眼形容人類很笨，並預言未來會出現人類不必工作的後 AI 社會。這和 Meta 對外描繪的樂觀說法形成強烈對比。接著是 Anthropic。該公司已從 Claude 桌面版應用程式中，移除一個未曾公開、名為 Umber Finch 的模組。一位中國開發者發現，這個模組會對他的電腦執行 153 項系統查詢，暗中蒐集裝置資訊，引發外界批評是間諜軟體，Anthropic 隨後將它拿掉。隱私爭議也延燒到遊戲界。Sony 可能已經用 PlayStation 帳號自動蒐集的個人資料訓練 AI 長達數個月，但直到上週才通知使用者，更新後的隱私政策允許這樣的做法。機器人方面，小鵬汽車創辦人暨執行長何小鵬接受 TechCrunch 訪問時表示，他預期公司的人形機器人業務，在三到四年內獲利將超越汽車業務。最後展望明年，AI 投資人與創辦人預測，2027 年 AI 會變得更便宜好用，但打造的成本更高，基礎設施將走向整併，前沿實驗室的定價能力也會面臨壓力，進而改變 AI 公司的競爭方式與投資人的下注方向。以上就是今天的 AI 科技新聞，感謝您的收聽，我們明天見。"
+ },
+ {
+  "file": "ai_en.m4a",
+  "title": "AI Tech News (English) - 2026-12-30",
+  "lang": "en",
+  "hms": "08:35:30",
+  "duration": 74,
+  "length": 620279,
+  "headlines": [
+   {
+    "title_zh": "Meta AI 長汪滔私下錄音曝光：稱人類「愚蠢」，預言人類不再工作的後 AI 社會",
+    "title_en": "Meta's AI chief called humans 'stupid' and predicted a post-AI society where humans don't work",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+   },
+   {
+    "title_zh": "Anthropic 移除 Claude 桌面版暗中掃描裝置的功能",
+    "title_en": "Anthropic removes Claude feature that silently scanned your devices",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+   },
+   {
+    "title_zh": "PlayStation 數個月來用你的個人資料訓練 AI",
+    "title_en": "PlayStation has been training AI on your personal data for months",
+    "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+   },
+   {
+    "title_zh": "小鵬執行長：人形機器人獲利可望超越汽車",
+    "title_en": "XPeng CEO says humanoid robots could become more profitable than its cars",
+    "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+   },
+   {
+    "title_zh": "2027 年 AI 使用更便宜、打造更昂貴",
+    "title_en": "AI will get cheaper to use, and pricier to build, in 2027",
+    "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
+   }
+  ],
+  "script": "Today is December 30th, 2026, and this is AI Tech News. First, Meta. According to The New York Times, a recording shows Meta's 29-year-old AI chief Alexandr Wang telling startup founders at a private event that AI would obviously outrun human capabilities, using a slur to describe humans and predicting a post-AI society where people don't work. It contrasts sharply with the sunny story Meta tells in public. Next, Anthropic has removed an undisclosed module called Umber Finch from the Claude Desktop app. A Chinese developer found it ran 153 native system queries on his PC, and critics called it spyware. Privacy concerns also hit Sony. PlayStation may have been using automatically collected account data to train AI for months, though users were only notified last week. In robotics, XPeng CEO He Xiaopeng told TechCrunch he expects the company's humanoid robot business to earn more profit than its cars within three to four years. Finally, looking ahead, investors and founders predict AI will get cheaper to use but pricier to build in 2027, with infrastructure consolidation and pressure on frontier labs' pricing power. That's all for today's AI Tech News. Thanks for listening."
+ },
+ {
+  "file": "intl_zh.m4a",
+  "title": "國際新聞（繁中） - 2026-12-30",
+  "lang": "zh",
+  "hms": "08:40:00",
+  "duration": 118,
+  "length": 979611,
+  "headlines": [
+   {
+    "title_zh": "美國空襲古巴遭聯合國批評，川普暗示伊朗可能向古巴提供武器",
+    "title_en": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "美國民主黨推動戰爭權力法案，回應川普空襲古巴",
+    "title_en": "Democrats push war powers measure after Trump's strikes on Cuba",
+    "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "Google證實駭客在聖誕節期間竊取Gemini AI模型程式碼",
+    "title_en": "Google says hackers stole code from Gemini AI models",
+    "link": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss"
+   },
+   {
+    "title_zh": "南韓情報機構：北韓2026年竊取創紀錄70億美元加密貨幣",
+    "title_en": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
+    "link": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss"
+   },
+   {
+    "title_zh": "蘇丹戰爭一年數據：無人機、流離失所與飢荒",
+    "title_en": "Sudan's year of war in numbers: Drones, displacement and hunger",
+    "link": "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger?traffic_source=rss"
+   }
+  ],
+  "script": "今天是2026年12月30日，歡迎收聽國際新聞。首先關注美國空襲古巴的後續發展。美國總統川普暗示，伊朗可能曾向古巴提供武器，試圖為週一空襲哈瓦那一處造船廠的行動辯護。聯合國秘書長表示，這次空襲違反國際法，而聯合國緊急會議也顯示，美國與歐洲盟友之間出現距離。川普另外表示，國務卿盧比歐正與古巴官員密集會談，傳達美方條件，不過古巴否認雙方有任何談判，也駁斥川普指控古巴正在發展攻擊性武器的說法。當地民眾則表示，對接下來可能發生的事情感到焦慮不安。在美國國內，民主黨高層表示，對川普政府提出的空襲理由並不滿意，正推動戰爭權力法案，並揚言要限制軍事經費。接著是科技新聞。Google表示，駭客在聖誕節期間入侵，竊取了Gemini人工智慧模型的程式碼，外界呼籲Google進一步說明這起事件的性質。這起事件也是近來與先進人工智慧系統興起有關的一連串網路攻擊之一。另外，南韓情報機構指出，北韓在2026年竊取了創紀錄的70億美元加密貨幣，其中包括十月的幣安遭駭事件，並警告明年可能出現由人工智慧驅動的攻擊。最後關注蘇丹。回顧這一年的戰爭，無人機造成的平民死亡人數在已確認案例中最多，糧食價格上漲將近四倍，全國有3370萬人需要人道援助。以上是今天的國際新聞，感謝您的收聽。"
+ },
+ {
+  "file": "intl_en.m4a",
+  "title": "International News (English) - 2026-12-30",
+  "lang": "en",
+  "hms": "08:40:30",
+  "duration": 77,
+  "length": 645861,
+  "headlines": [
+   {
+    "title_zh": "美國空襲古巴遭聯合國批評，川普暗示伊朗可能向古巴提供武器",
+    "title_en": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "美國民主黨推動戰爭權力法案，回應川普空襲古巴",
+    "title_en": "Democrats push war powers measure after Trump's strikes on Cuba",
+    "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title_zh": "Google證實駭客在聖誕節期間竊取Gemini AI模型程式碼",
+    "title_en": "Google says hackers stole code from Gemini AI models",
+    "link": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss"
+   },
+   {
+    "title_zh": "南韓情報機構：北韓2026年竊取創紀錄70億美元加密貨幣",
+    "title_en": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
+    "link": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss"
+   },
+   {
+    "title_zh": "蘇丹戰爭一年數據：無人機、流離失所與飢荒",
+    "title_en": "Sudan's year of war in numbers: Drones, displacement and hunger",
+    "link": "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger?traffic_source=rss"
+   }
+  ],
+  "script": "It's December 30, 2026, and this is International News. US President Donald Trump has suggested Iran could have supplied weaponry to Cuba, as he seeks to justify Monday's strike on a Havana shipyard. The UN chief says the strike violated international law, and an emergency UN meeting appeared to put distance between Washington and its European allies. Trump also says Secretary of State Marco Rubio is holding talks with Cuban officials, but Cuba denies any talks and rejects claims it has been developing offensive weapons. In Washington, top Democrats are pushing a war powers measure, saying they are unsatisfied with the administration's justification and threatening to curb military funding. In technology, Google says hackers stole code from its Gemini AI models in a Christmas breach, prompting calls for more clarity. The attack adds to a wave of cyber-attacks linked to advanced AI systems. Meanwhile, South Korea's spy agency says North Korea stole a record seven billion dollars in cryptocurrency this year, including October's Binance heist, and warns of AI-driven attacks next year. And in Sudan, a year of war has seen drones cause the most confirmed civilian deaths, food costs nearly quadruple, and 33.7 million people in need of aid. That's International News."
+ }
+]
